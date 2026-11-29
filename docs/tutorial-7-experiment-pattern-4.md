@@ -5,7 +5,6 @@
 In this tutorial, we will finish our work on "Test-1.hurpsyexp"
 in the **HurPsyDesign** interface.
 We will add some sample questionnaire trials
-that will get some info from participants
 and finally add an end-of-session trial
 to fix the warnings that have been nagging us.
 
@@ -157,8 +156,8 @@ or the session ends, and maybe let them rest between the blocks.
 
 We could take care of that by adding a questionnaire trial
 displaying some instructions from an HTML page.
-However, a session (but fixed) trial pattern displays
-a text message is good enough.
+However, a regular session trial pattern (a fixed one)
+which displays a text message is good enough.
 We just need to set the step duration to 0
 to make the trial pattern wait for participant's response,
 which may be pressing any key on the keyboard.
