@@ -7,7 +7,7 @@ in the **HurPsyDesign** interface.
 We will add some sample questionnaire trials
 that will get some info from participants
 and finally add an end-of-session trial
-to fix the validation errors that have been nagging us.
+to fix the warnings that have been nagging us.
 
 ## Questionnaire items
 
@@ -108,3 +108,60 @@ HurpsyDesign does not let us to delete an auto-generated button,
 but we can at least modify some of its properties:
 
 ![](images/tutorial-7/modifying-questionnaire-buttons.png)
+
+## Adding instructions stimuli
+
+Giving instructions to a participant is even more important than
+getting some info from the participant.
+With HurPsyDesign, an experiment designer can import some HTML pages
+as visual stimuli with instructions as their contents.
+
+*A Text Stimulus can also help display short instructions,
+but an HTMl page serves better because it can display
+the instructions with some proper formatting*.
+
+We go into the "Stimuli" list and add some prepared HTML pages 
+by choosing the "Html Stimulus" item from the dropdown menu
+of the button which adds stimuli.
+
+On the file picker dialog that we see, we can locate
+files with .html extension and pick the ones 
+with the instructions we want.
+
+![](images/tutorial-7/adding-html-stimuli.png)
+
+We can set properties like font size and dimensions
+and preview them on full screen:
+
+![](images/tutorial-7/first-instructions.png)
+
+The next step is to add questionnaire trials
+which will display those instructions,
+probably at the beginning, maybe right after
+the other questionnaire trials asdking for info.
+
+For example, this is the questionnaire trial
+displaying instuct3.html which tells the participant
+to press key 2 when a step has two copies of the target stimulus:
+
+![](images/tutorial-7/previewing-instruct3.png)
+
+## Adding a patterm for an end-of-session trial
+
+We have shown the warnings about the absence of any end-of-block
+or end-of-session trial patterns.
+They were not going to prevent us from creating and running sessions
+based on this experiment pattern, but it is a good practice
+for researchers to inform participants when a block
+or the session ends, and maybe let them rest between the blocks.
+
+We could take care of that by adding a questionnaire trial
+displaying some instructions from an HTML page.
+However, a session (but fixed) trial pattern displays
+a text message is good enough.
+We just need to set the step duration to 0
+to make the trial pattern wait for participant's response,
+which may be pressing any key on the keyboard.
+
+*We did that and we didn't see any more warnings
+the next time we opened the same file*.
