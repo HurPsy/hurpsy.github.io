@@ -140,5 +140,7 @@ in the HurPsyDesign interface.
 - [Tutorial 6: Building the experiment pattern - Part 3](tutorial-6-experiment-pattern-3.md),
   continuing to build the experiment pattern with key response definitions
   and specifying accepted and correct keys in trial patterns.
+- [Tutorial 7: Building the experiment pattern - Part 4](tutorial-7-experiment-pattern-4.md),
+  finishing the experiment pattern by adding questionnaire trials.
 
 More pages, each on one idea above, are on their way.
