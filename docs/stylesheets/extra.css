@@ -9,13 +9,37 @@
   display: none;
 }
 
-/* These rules keep the left navigation pane folded away on the home page of a wide screen, whose title carries the home-page class. The menu button at the left of the header stays visible there, and clicking it opens or closes the pane. Narrow screens keep the theme's own sliding menu. */
-@media screen and (min-width: 76.25em) {
-  body:has(h1.home-page) .md-header__button[for="__drawer"] {
-    display: inline-block;
+/* The theme shows the left navigation pane only on screens at least 1220 pixels wide, and hides it behind the menu button on narrower ones. These rules keep the pane open beside the page on landscape screens from 1000 pixels up, such as tablets held sideways and laptops with display scaling. Portrait screens and phones keep the theme's own sliding menu. */
+@media screen and (min-width: 62.5em) and (max-width: 76.234375em) and (orientation: landscape) {
+  /* The menu button is hidden, because the pane is always open. */
+  .md-header__button[for="__drawer"] {
+    display: none;
   }
 
-  body:has(h1.home-page) #__drawer:not(:checked) ~ .md-container .md-sidebar--primary {
+  /* The pane sits below the header, slid fully into view, with a thin line between it and the page. */
+  .md-sidebar--primary,
+  [data-md-toggle="drawer"]:checked ~ .md-container .md-sidebar--primary {
+    top: 2.4rem;
+    z-index: 3;
+    height: calc(100% - 2.4rem);
+    box-shadow: none;
+    transform: translateX(12.1rem);
+    border-right: 0.05rem solid var(--md-default-fg-color--lightest);
+  }
+
+  /* The pane's own site-name bar is hidden, because the header above already shows the site name. */
+  .md-nav--primary > .md-nav__title[for="__drawer"] {
+    display: none;
+  }
+
+  /* The page content and the footer move right, so that the pane does not cover them. */
+  .md-main,
+  .md-footer {
+    padding-left: 12.1rem;
+  }
+
+  /* The dimming overlay is never shown, because the pane does not open over the page. */
+  .md-overlay {
     display: none;
   }
 }
