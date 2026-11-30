@@ -23,12 +23,12 @@ on the keyboard.
 ![](images/tutorial-5/tooltip-CTRL-drag.png)
 
 We will make use of this feature to easily create 
-two more trial patterns which will also a single target image
+two more trial patterns which will also show a single target image
 on their steps, but on the other two point locators.
 
 ![](images/tutorial-5/two-more-single-target-trials.png)
 
-Well, renaming the new trial patterns will not be of much
+Well, renaming the new trial patterns will not be of much use
 until we also rename the single steps they contain.
 We also need to modify the locator-stimulus pairings
 to fit the names we chose for the step patterns.
@@ -49,6 +49,6 @@ by using the - and + buttons that appear when the mouse pointer
 hovers on the number box. Those numbers specify how many session
 trials must be produced based on these patterns.
 *Yes, setting these numbers before cloning trial patterns
-would have made job easier*.
+would have made the job easier*.
 
 

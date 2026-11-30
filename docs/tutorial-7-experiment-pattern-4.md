@@ -18,9 +18,9 @@ of their current mood.
 The latter items can be checked for correlations 
 with their performance on the experiment sessions.
 
-Designers of computerized experiment will prefer to get such info
+Designers of computerized experiments will prefer to get such info
 right in the sessions, on the computers, rather than
-on written forms which has to be matched to session records.
+on written forms which have to be matched to session records.
 They can do that by adding certain familiar interactive controls
 often used in visual applications of most operating systems.
 
@@ -30,13 +30,13 @@ Let's add a textbox item to demonstrate this:
 
 ![](images/tutorial-7/adding-textbox.png)
 
-and turn into a textbox where the participant can type a name.
+and turn it into a textbox where the participant can type a name.
 
 ![](images/tutorial-7/modifying-textbox.png)
 
 *We are asking just "a name" not necessarily the participant's name*.
 
-We can preview how this textbow will look on the full screen mode,
+We can preview how this textbox will look on the full screen mode,
 by clicking on the eye-shaped preview button:
 
 ![](images/tutorial-7/previewing-textbox.png)
@@ -56,13 +56,13 @@ This is how that one looks when previewed:
 *We set its background color as white to demonstrate
 the use of colors on questionnaire items.*
 
-Since this experiment is abut colored circles,
+Since this experiment is about colored circles,
 we can add a listbox for the participants
 to indicate a color preference:
 
 ![](images/tutorial-7/adding-listbox.png)
 
-It turns out its  default height was too short
+It turns out its default height was too short
 to display all the choices:
 
 ![](images/tutorial-7/previewing-listbox.png)
@@ -82,7 +82,7 @@ and paired the questionnaire items with that locator
 in every one of these trial patterns.
 
 
-Since we thought of these questionnaire trial
+Since we thought of these questionnaire trials
 after we already added the actual session trials,
 we had to move them from the end to the beginning
 by dragging their icon images:
@@ -103,7 +103,7 @@ with its auto-generated button:
 
 ![](images/tutorial-7/choose-color-trial.png)
 
-HurpsyDesign does not let us to delete an auto-generated button,
+HurPsyDesign does not let us delete an auto-generated button,
 but we can at least modify some of its properties:
 
 ![](images/tutorial-7/modifying-questionnaire-buttons.png)
@@ -116,7 +116,7 @@ With HurPsyDesign, an experiment designer can import some HTML pages
 as visual stimuli with instructions as their contents.
 
 *A Text Stimulus can also help display short instructions,
-but an HTMl page serves better because it can display
+but an HTML page serves better because it can display
 the instructions with some proper formatting*.
 
 We go into the "Stimuli" list and add some prepared HTML pages 
@@ -137,17 +137,17 @@ and preview them on full screen:
 The next step is to add questionnaire trials
 which will display those instructions,
 probably at the beginning, maybe right after
-the other questionnaire trials asdking for info.
+the other questionnaire trials asking for info.
 
 For example, this is the questionnaire trial
-displaying instuct3.html which tells the participant
+displaying instruct3.html which tells the participant
 to press key 2 when a step has two copies of the target stimulus:
 
 ![](images/tutorial-7/previewing-instruct3.png)
 
-## Adding a patterm for an end-of-session trial
+## Adding a pattern for an end-of-session trial
 
-We have shown the warnings about the absence of any end-of-block
+We have seen the warnings about the absence of any end-of-block
 or end-of-session trial patterns.
 They were not going to prevent us from creating and running sessions
 based on this experiment pattern, but it is a good practice

@@ -54,14 +54,14 @@ and Y grows upward, as on a sheet of graph paper.
 All locations and sizes are given in **millimeters**, never in pixels,
 so a 20 mm circle that sits 0 mm from the middle is the same size
 and in the same place on any lab screen,
-*provided that screen calibration are done properly*.
+*provided that screen calibration is done properly*.
 The apps turn millimeters into the pixels of the screen at hand only
 when the sessions are prepared and run.
 
 ## Sets: letting the session choose
 
 An experiment will ask the participant to perform a task,
-like keeping track or counting of a visual stimulus
+like keeping track of or counting a visual stimulus
 designated as the target.
 In HurPsyDesign a target stimulus will be picked
 from a **stimulus set**.
@@ -74,7 +74,7 @@ being the target all the time.
 Once we add some stimulus objects to an experiment pattern,
 the ones of the same type automatically form parent sets
 named "All images", "All HTML pages", etc.
-We can then define a selection set as a subset of that a parent set.
+We can then define a selection set as a subset of that parent set.
 
 In this case, we defined our "target" set under the parent set "All images".
 Thus, it came with all the image stimuli available as pick choices.
@@ -118,7 +118,7 @@ one questionnaire screen to the next.*
 
 On HurPsyDesign we do not build a session directly;
 instead, we build an **experiment pattern**,
-a description of what a sessions should contain.
+a description of what a session should contain.
 The actual sessions are made from it later,
 following the experiment designer's decisions
 on what will be picked from the sets and when.

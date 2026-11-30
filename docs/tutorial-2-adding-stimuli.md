@@ -2,10 +2,10 @@
 
 --8<-- "version-warning.md"
 
-On this page, we will tahe the first step towards building
+On this page, we will take the first step towards building
 the test experiment **Colored Circles**
 that we toured on the first tutorial.
-e will add the colored circles as the image stimuli. 
+We will add the colored circles as the image stimuli.
 
 The **HurPsyDesign** interface starts out with an empty experiment
 that has a suggested temporary name and an empty description.

@@ -8,11 +8,11 @@ We will define the key responses the participants can give
 and specify which ones will be accepted
 and deemed correct in session trials.
 
-*Yes, we are still ignoring the persisting validation errors.*.
+*Yes, we are still ignoring the persisting validation errors.*
 
 ## Participant's responses
 
-When a psychology experiments is running on a computer,
+When a psychology experiment is running on a computer,
 the participant is often expected to respond in some way
 to what is put up on the screen.
 
@@ -35,11 +35,11 @@ We click on the definitions list of "Responses" on the left column.
 
 We see the pre-defined **AnyKey** key response definition there.
 That one, if accepted as an answer, will let the participant
-to end a trial by pressing any key on the keybaord.
+end a trial by pressing any key on the keyboard.
 
 ![](images/tutorial-6/adding-key-response.png)
 
-We can add the key responses we want by pressing small + button
+We can add the key responses we want by pressing the small + button
 right next to the "Key responses" category title.
 
 We click on that three times and we will have added
@@ -53,7 +53,7 @@ correspond to any physical key on the keyboard.
 It will also be a good idea to give them names we can remember.
 Right after we set the name of a key response,
 we click on the textbox on the right column
-and click on to specify the physical key it corresponds to:
+and click on it to specify the physical key it corresponds to:
 
 ![](images/tutorial-6/specifying-names-keys.png)
 
@@ -62,7 +62,7 @@ and click on to specify the physical key it corresponds to:
 	HurPsy apps rely on automatically incrementing key codes
 	starting from 1 to identify key responses.
 	*AnyKey has key code 0*.
-	This provides and extra layer of security against
+	This provides an extra layer of security against
 	incompatible operating systems and different keyboard layouts.
 	If HurPsyDesign simply used the physical key code
 	assigned by the OS it runs on,

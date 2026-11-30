@@ -125,13 +125,13 @@ in the HurPsyDesign interface.
 - [Tutorial 1: Introduction with a test experiment](tutorial-1-introduction.md),
   a tour of the app with the ready-made Colored Circles experiment.
 - [Tutorial 2: Adding stimuli](tutorial-2-adding-stimuli.md),
-  starting to build Colored circles experiment on the designer interface
+  starting to build the Colored Circles experiment on the designer interface
   by adding the circle images as stimuli.
 - [Tutorial 3: Adding locators](tutorial-3-adding-locators.md),
-  continuing on building Colored circles experiment
+  continuing on building the Colored Circles experiment
   with the adding of locators.
 - [Tutorial 4: Building the experiment pattern - Part 1](tutorial-4-experiment-pattern-1.md),
-  starting to build the experiment pattern of Colored circles
+  starting to build the experiment pattern of Colored Circles
   by adding stimulus sets and constructing the first step pattern
   with locator-stimulus pairs.
 - [Tutorial 5: Building the experiment pattern - Part 2](tutorial-5-experiment-pattern-2.md),

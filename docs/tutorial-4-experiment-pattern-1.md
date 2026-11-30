@@ -33,8 +33,8 @@ We could build a step pattern by pairing
 each point locator with a specific colored circle,
 but then we would be building
 all possible session steps, one by one.
-Instead, we should pair the locators with **stimulus set**s.
-Then one step pattern can describe 2,4,10, or even more
+Instead, we should pair the locators with **stimulus sets**.
+Then one step pattern can describe 2, 4, 10 or even more
 lineups of circles, all built with random selections
 from the sets we define.
 
@@ -47,7 +47,7 @@ the image stimuli we have added so far.
 
 ![We create the selection set as a subset of the parent set "All images"](images/tutorial-4/creating-stimulus-set.png)
 
-We create ther stimulus set named **target**
+We create the stimulus set named **target**
 as a subset of this parent set,
 by pressing the first button on the right of its label.
 The target image which will be tracked by participants
@@ -57,7 +57,7 @@ circle images already selected.
 
 They are automatically the candidates for the target image.
 We could select only a few of them to serve as the target,
-if your experiment design required a smaller set of choices.
+if our experiment design required a smaller set of choices.
 We will leave them as they are.
 We leave **Stimuli to pick** at 1,
 and we set **Pick renewal** to **Session**,
@@ -76,8 +76,8 @@ Next we need a special set that holds all the image stimuli
 other than the one selected as the target for the whole session.
 This requires creating an **exclusion set**
 attached to the target set.
-We add by pressing the first button
-on the right of the target set's label',
+We add it by pressing the first button
+on the right of the target set's label,
 the one whose tooltip is shown on the picture below.
 
 ![The notarget set under the target set in the Stimulus Sets column, the dimmed exclusion set button with a red cross on the target set's row, and the Pick order of notarget set to Random](images/tutorial-4/notarget-set.png)
@@ -100,7 +100,7 @@ and sometimes two different circles may appear on them.
 
 We now switch to "Experiment pattern" view
 and add a block pattern by pressing the button
-with b and pattern lines next to it.
+with a b and pattern lines next to it.
 
 ![The first step in building the experiment pattern: adding a block pattern](images/tutorial-4/adding-block-pattern.png)
 
