@@ -67,3 +67,8 @@ It will even allow some random jitter while locating the stimuli.
 Here is how it has placed some geometric shapes:
 
 ![Twenty black polygons placed in the cells of a grid of four rows and five columns.](images/tutorial-3/grid-locator-preview.png)
+
+!!! info "Previews of session steps"
+    The screenshots of stimuli on the screen come from previews of session steps.
+    That is why they display extra details, like the stimulus names,
+    which would not appear in actual run sessions.
