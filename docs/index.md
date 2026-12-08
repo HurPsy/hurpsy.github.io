@@ -1,113 +1,90 @@
 # HurPsy { .home-page }
 
-**HurPsy is a family of three desktop apps for designing
-and running computerized psychology experiments, without writing code.**
+**HurPsy is a group of C# projects for building and running
+computerized psychology experiments.
+It has evolved from a class library for building experiments in code
+to a trio of desktop apps.**
 
-A researcher builds an experiment on screen out of stimuli, screen locations
-and patterns, saves ready-made sessions from it,
-and runs those sessions with participants.
-Each stage has its own app, so the person who designs an experiment,
-the person who prepares the lab computer
-and the participant in front of the screen each see only what they need.
+## :material-pencil-ruler: HurPsyDesign
 
-<div class="grid cards" markdown>
+**HurPsyDesign** is the design app,
+which helps a researcher build an experiment pattern without writing code.
 
--   :material-pencil-ruler:{ .lg .middle } **HurPsyDesign**
+- An experiment design starts with the definitions of the stimuli and locators
+  that will be used in the experiment pattern.
+- There can also be definitions of color, rotation and scaling modifiers,
+  which can be applied to visual stimuli.
+- Lastly, the responses expected from participants can be defined.
 
-    ---
+An experiment pattern is a collection of block patterns,
+which are, in turn, made up of trial patterns,
+and trial patterns consist of step patterns.
 
-    This is the design app.
-    Here you define what participants will see and where it appears,
-    arrange it into blocks, trials and steps,
-    and decide which responses count as correct.
-    You can preview stimuli and whole sessions on the full screen
-    at their true size, and save the sessions you need.
+- All these patterns describe how many steps, trials and blocks
+  there will be in the experiment sessions, and how they will be built.
+- A step pattern, for example, pairs visual stimuli with locators,
+  which will assign their locations.
+  It also specifies how long the visual stimuli will appear together
+  in their assigned locations.
+- A trial pattern, on the other hand, specifies how many steps
+  a session trial will have, which responses it will accept,
+  and which responses will be counted correct.
 
--   :material-clipboard-check-outline:{ .lg .middle } **HurPsySession**
+## :material-clipboard-check-outline: HurPsySession
 
-    ---
+**HurPsySession** is the lab app,
+which opens the sessions packaged together by the design app.
 
-    This is the lab app.
-    It opens the saved sessions, checks them before a run,
-    keeps track of participants and runs,
-    and collects each trial's results as soon as the trial ends.
+- It lets session managers check the integrity of the session packages
+  before any of the sessions is run.
+- It allows managers to make modifications
+  according to the capabilities of the lab computers.
+- The app also keeps track of participants and the number of runs
+  allowed under the rules set by experiment designers.
 
--   :material-monitor-eye:{ .lg .middle } **HurPsyRun**
+## :material-monitor-eye: HurPsyRun
 
-    ---
+**HurPsyRun** is the app which actually runs the sessions.
 
-    This is the runner app.
-    It shows each step full screen for an exact number of screen refreshes,
-    records the participant's response and its timing,
-    and reports the moments it showed every picture.
-
-</div>
+- It shows each step full screen for an exact number of screen refreshes,
+  and records the participants' responses and the timing of those responses.
+- It also keeps records of the exact stimulus combinations and locations
+  that it displayed during the run.
+- It sends a session's run records back to HurPsySession,
+  which then gives the option to format the output
+  in the way researchers want to analyze it.
 
 ## From an idea to a data file
 
 ```mermaid
 flowchart LR
-    A["HurPsyDesign<br/>design the experiment"] -- "saved sessions" --> B["HurPsySession<br/>check and start a run"]
-    B -- "run plan and pictures" --> C["HurPsyRun<br/>show and record"]
-    C -- "one record per trial" --> B
-    B --> D[("results file")]
+    subgraph desk ["At the researcher's desk"]
+        A(["<span style='color:#ffffff'><b>HurPsyDesign</b><br/>design the patterns<br/>and build the sessions</span>"])
+    end
+    subgraph lab ["In the lab"]
+        B(["<span style='color:#ffffff'><b>HurPsySession</b><br/>check the packages<br/>and track participants</span>"])
+        C(["<span style='color:#ffffff'><b>HurPsyRun</b><br/>show the steps<br/>and record responses</span>"])
+    end
+    A == "session packages" ==> B
+    B == "a session to run" ==> C
+    C -. "run records" .-> B
+    B == "formatted output" ==> D[("<span style='color:#ffffff'>results<br/>for analysis</span>")]
+
+    classDef design fill:#3f51b5,stroke:#1a237e,stroke-width:2px,color:#ffffff
+    classDef session fill:#00897b,stroke:#004d40,stroke-width:2px,color:#ffffff
+    classDef run fill:#ef6c00,stroke:#bf360c,stroke-width:2px,color:#ffffff
+    classDef data fill:#546e7a,stroke:#263238,stroke-width:2px,color:#ffffff
+    class A design
+    class B session
+    class C run
+    class D data
+    style desk fill:#3f51b51a,stroke:#3f51b5,stroke-width:1px,stroke-dasharray:6 4
+    style lab fill:#00897b1a,stroke:#00897b,stroke-width:1px,stroke-dasharray:6 4
+    linkStyle 0 stroke:#3f51b5,stroke-width:3px
+    linkStyle 1 stroke:#00897b,stroke-width:3px
+    linkStyle 2 stroke:#ef6c00,stroke-width:2px
+    linkStyle 3 stroke:#546e7a,stroke-width:3px
 ```
-
-1. **Design.** You describe the experiment once, in HurPsyDesign,
-   by combining building blocks rather than writing scripts.
-2. **Build sessions.** HurPsyDesign turns the design into sessions:
-   every random choice, such as which picture appears where and in what order,
-   is made at this point, and the sessions are saved as files.
-3. **Check and run.** HurPsySession opens a session on the lab computer,
-   checks it, and hands each run to HurPsyRun.
-4. **Record.** HurPsyRun shows the steps
-   and sends each trial's record back the moment the trial ends,
-   so a run that is cut short still keeps every finished trial.
-
-## The building blocks
-
-An experiment in HurPsy is made of a small number of ideas.
-Each of them will get a short illustrated page of its own.
-
-| Idea | What it means |
-|---|---|
-| **Stimuli** | The things participants see: texts, pictures, shapes, frames and HTML pages. |
-| **Locators** | Where things may appear: a point, a rectangle, an arc, a grid or the whole screen. |
-| **Sets** | Groups of stimuli, locators or modifiers that a session picks from, so the same design can produce many different trials. |
-| **Modifiers** | Changes laid on a stimulus, such as a color, a backdrop behind it or an overlay on top of it. |
-| **Patterns** | The structure of an experiment: block patterns hold trial patterns, and trial patterns hold step patterns, the single screens of a trial. |
-| **Responses** | The keys and clicks a trial accepts, and which of them are correct. |
-
-Behind the apps, a shared library called **HurPsyLib** holds these ideas
-and saves them as plain JSON files.
-A later series of pages will introduce its main classes
-for readers who want to see how the model works.
-
-## How HurPsy began
-
-This family of projects started with HurPsyLib,
-the class library for building experiments in code.
-This library was the result of multiple programs
-written for some junior researchers' experiments.
-
-Then came HurPsyDesign, an easy-to-use design interface
-intended to help the researchers who were unfamiliar with,
-or not yet efficient in, the widely used experiment tools
-such as PsychoPy, OpenSesame, E-Prime, Presentation, Inquisit and jsPsych.
-
-## Why HurPsy
-
-- **No code.** Experiments are built by picking and arranging,
-  not by programming.
-- **Variety by design.** Sets and patterns let one design
-  produce many balanced sessions.
-- **Honest timing.** HurPsyRun counts screen refreshes
-  and writes down the actual display times instead of assuming them.
-- **Sealed sessions.** Sessions are built and checked before the lab day,
-  so a run never makes decisions on the fly.
-- **Customizable interface.** HurPsyDesign and HurPsySession let users change the interface language and the overall theme.
-  Only English and Turkish are available for now,
-  but other language choices will be added in time.
 
 !!! info "Where HurPsy stands"
     HurPsy is in active development and not released yet.
