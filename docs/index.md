@@ -101,5 +101,7 @@ in the HurPsyDesign interface.
 
 - [Tutorial 1: Overview of the interface](tutorial-1-overview.md),
   a first look at the HurPsyDesign window, its menus, views and settings.
+- [Tutorial 2: Stimulus definitions](tutorial-2-stimuli.md),
+  the image, shape, text and HTML stimuli an experiment is built from.
 
 More pages, each on one idea above, are on their way.

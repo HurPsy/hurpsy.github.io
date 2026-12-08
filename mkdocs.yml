@@ -52,3 +52,4 @@ nav:
   - Status and directions: status.md
   - Tutorials:
       - "1. Overview of the interface": tutorial-1-overview.md
+      - "2. Stimulus definitions": tutorial-2-stimuli.md
