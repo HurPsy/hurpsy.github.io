@@ -105,5 +105,7 @@ in the HurPsyDesign interface.
   the image, shape, text and HTML stimuli an experiment is built from.
 - [Tutorial 3: Locator definitions](tutorial-3-locators.md),
   the point, rectangle, arc and grid locators that place the stimuli on the screen.
+- [Tutorial 4: File operations](tutorial-4-file-operations.md),
+  saving, opening and starting experiment files, and why the app asks us to save first.
 
 More pages, each on one idea above, are on their way.
