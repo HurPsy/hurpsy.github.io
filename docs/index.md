@@ -103,5 +103,7 @@ in the HurPsyDesign interface.
   a first look at the HurPsyDesign window, its menus, views and settings.
 - [Tutorial 2: Stimulus definitions](tutorial-2-stimuli.md),
   the image, shape, text and HTML stimuli an experiment is built from.
+- [Tutorial 3: Locator definitions](tutorial-3-locators.md),
+  the point, rectangle, arc and grid locators that place the stimuli on the screen.
 
 More pages, each on one idea above, are on their way.
