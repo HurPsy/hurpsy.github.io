@@ -1,0 +1,49 @@
+# 1. Overview of the interface
+
+--8<-- "version-warning.md"
+
+Let's start our tour of the **HurPsyDesign** window.
+This is how the window looks when it isn't maximized.
+The Colored Circles test experiment is open in it.
+
+![The HurPsyDesign window with the Colored Circles experiment open. It shows the name and description boxes at the top, the File and Session menus, the Item Definitions and Experiment Pattern buttons, the toolbar buttons on the right, and the list of item definitions.](images/tutorial-1/design-window.png)
+
+## The name and description boxes
+
+We edit the experiment's name and description
+in the two text boxes at the top of the window.
+Like many of the text boxes that hold names and labels,
+they become editable when we double-click them.
+They turn back to read-only when we click somewhere else.
+
+## The menus
+
+The **File** menu has the file operations
+for the experiment pattern we're editing in this window.
+
+The **Session** menu is where we check the experiment pattern,
+build sessions from it and export them.
+
+## The two views
+
+The **Item Definitions** button shows the definitions used in the design,
+such as stimuli, locators and responses.
+
+The **Experiment Pattern** button shows the structure of the experiment design.
+
+## The toolbar buttons
+
+The first two buttons on the right undo and redo our changes.
+The next button builds sessions from the experiment pattern as it is right now,
+so we can preview them.
+
+The last button opens a panel
+where we can change some settings for how this window looks.
+
+![The Settings panel open on its Display tab, with font size, button size, the Edit item details in a popup option, the theme and language lists, and screen calibration. The language list is open and shows English and Türkçe.](images/tutorial-1/settings-panel.png)
+
+!!! info "More choices are coming"
+    The list of themes is short for now,
+    and it will grow when a theme customization editor becomes available.
+    The list of interface languages will also grow
+    as more translations become available.

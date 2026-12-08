@@ -99,25 +99,7 @@ Here are some short, illustrated pages
 that will walk you through building an experiment
 in the HurPsyDesign interface.
 
-- [Tutorial 1: Introduction with a test experiment](tutorial-1-introduction.md),
-  a tour of the app with the ready-made Colored Circles experiment.
-- [Tutorial 2: Adding stimuli](tutorial-2-adding-stimuli.md),
-  starting to build the Colored Circles experiment on the designer interface
-  by adding the circle images as stimuli.
-- [Tutorial 3: Adding locators](tutorial-3-adding-locators.md),
-  continuing on building the Colored Circles experiment
-  with the adding of locators.
-- [Tutorial 4: Building the experiment pattern - Part 1](tutorial-4-experiment-pattern-1.md),
-  starting to build the experiment pattern of Colored Circles
-  by adding stimulus sets and constructing the first step pattern
-  with locator-stimulus pairs.
-- [Tutorial 5: Building the experiment pattern - Part 2](tutorial-5-experiment-pattern-2.md),
-  continuing to build the experiment pattern by duplicating and modifying
-  more trial patterns.
-- [Tutorial 6: Building the experiment pattern - Part 3](tutorial-6-experiment-pattern-3.md),
-  continuing to build the experiment pattern with key response definitions
-  and specifying accepted and correct keys in trial patterns.
-- [Tutorial 7: Building the experiment pattern - Part 4](tutorial-7-experiment-pattern-4.md),
-  finishing the experiment pattern by adding questionnaire trials.
+- [Tutorial 1: Overview of the interface](tutorial-1-overview.md),
+  a first look at the HurPsyDesign window, its menus, views and settings.
 
 More pages, each on one idea above, are on their way.
