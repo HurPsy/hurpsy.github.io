@@ -107,5 +107,7 @@ in the HurPsyDesign interface.
   the point, rectangle, arc and grid locators that place the stimuli on the screen.
 - [Tutorial 4: File operations](tutorial-4-file-operations.md),
   saving, opening and starting experiment files, and why the app asks us to save first.
+- [Tutorial 5: Adding stimuli](tutorial-5-adding-stimuli.md),
+  adding image, shape and HTML stimuli from files, and copying values to other stimuli.
 
 More pages, each on one idea above, are on their way.

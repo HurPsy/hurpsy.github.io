@@ -55,3 +55,4 @@ nav:
       - "2. Stimulus definitions": tutorial-2-stimuli.md
       - "3. Locator definitions": tutorial-3-locators.md
       - "4. File operations": tutorial-4-file-operations.md
+      - "5. Adding stimuli": tutorial-5-adding-stimuli.md
