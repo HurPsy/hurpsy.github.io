@@ -37,6 +37,8 @@ The first two buttons on the right undo and redo our changes.
 The next button builds sessions from the experiment pattern as it is right now,
 so we can preview them.
 
+![The four toolbar buttons: undo and redo arrows, a monitor with an arrow for building sessions, and a gear for the settings.](images/tutorial-1/toolbar-buttons.png)
+
 The last button opens a panel
 where we can change some settings for how this window looks.
 
