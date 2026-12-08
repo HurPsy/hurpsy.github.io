@@ -40,7 +40,7 @@ so we can preview them.
 The last button opens a panel
 where we can change some settings for how this window looks.
 
-![The Settings panel open on its Display tab, with font size, button size, the Edit item details in a popup option, the theme and language lists, and screen calibration. The language list is open and shows English and Türkçe.](images/tutorial-1/settings-panel.png)
+![The Settings panel open on its Display tab, with font size, button size, the Edit item details in a popup option, and the theme and language lists. The language list is open and shows English and Türkçe.](images/tutorial-1/settings-panel.png)
 
 !!! info "More choices are coming"
     The list of themes is short for now,
