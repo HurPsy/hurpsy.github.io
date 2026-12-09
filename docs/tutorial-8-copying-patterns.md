@@ -56,10 +56,6 @@ to fit the names we chose for the step patterns.
 Here, for example, we are switching the stimulus
 paired with the point locator **right** from **no-target** to **target**:
 
-!!! info "Screenshot to be retaken"
-
-    This screenshot still shows the old set name **notarget** and the old set icons.
-
 ![The single-target-right step pattern with no-target on all three cards, and a set being dropped on the right card to replace no-target.](images/tutorial-8/changing-copied-step.png)
 
 We keep using the copying feature to also produce
@@ -68,11 +64,7 @@ while being extra careful with names and locator-stimulus pairs.
 
 We then decide on use counts for the trial patterns:
 
-!!! info "Screenshot to be retaken"
-
-    This screenshot still shows the old set name **notarget** and the old set icons.
-
-![Block-1 with seven trial patterns and their use counts, the triple-target-left-center-right step pattern pairing target with all three locators, and the tooltip of the button that raises the use count.](images/tutorial-8/trial-pattern-use-counts.png)
+![Block-1 with seven trial patterns and their use counts, the triple-target-left-center-right step pattern pairing target with all three locators.](images/tutorial-8/trial-pattern-use-counts.png)
 
 We can raise and lower the use counts of trial patterns
 with the − and + buttons that appear when the mouse pointer

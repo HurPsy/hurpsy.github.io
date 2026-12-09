@@ -28,17 +28,22 @@ that most applications on most operating systems use.
 
 Let's add a text box item to demonstrate this:
 
-!!! info "Screenshot to be retaken"
-
-    This screenshot still shows the old icons of the set lists in the **Item Definitions** column.
-
 ![The Item Definitions column with Questionnaire items selected, and the drop-down of the add button open with Text box, Check box, List box and Button.](images/tutorial-10/adding-textbox.png)
 
 Then we turn it into a text box where the participant can type a name.
 
-![The enter-name text box in the Questionnaire items list, with its label, placeholder and font settings in its details.](images/tutorial-10/modifying-textbox.png)
+![The enter-name text box in the Questionnaire items list, with its label, placeholder, answer rules and font settings in its details.](images/tutorial-10/modifying-textbox.png)
 
-*We are asking for just "a name", not necessarily the participant's name.*
+We are asking for just "a name", not necessarily the participant's name.
+
+!!! info "Answers the participant can't skip"
+
+    When **Answer required** is ticked,
+    the participant can't go on until the item is answered.
+    The box under it holds our own message for a missing or wrong answer,
+    and the app shows a general message that names the item if we leave it empty.
+    A text box can also limit its answers,
+    with **Fewest characters**, **Most characters** and **Numbers only**.
 
 We can preview how this text box will look in full screen mode,
 by clicking the eye-shaped preview button:
@@ -64,17 +69,22 @@ Since this experiment is about colored circles,
 we can add a list box for the participants
 to indicate a color preference:
 
-![The color-choice list box in the Questionnaire items list, with its label and its six color options in its details.](images/tutorial-10/adding-listbox.png)
+![The color-choice list box in the Questionnaire items list, with its label, its six color options and its answer rules in its details.](images/tutorial-10/adding-listbox.png)
+
+A list box also has **Answer required** and a box for our own message,
+and it lets the participant pick more than one choice
+when **Several picks allowed** is ticked.
 
 It turns out that its default height was too short
 to display all the choices:
 
-![The preview of the color-choice list box, showing only three of its options and a scroll bar.](images/tutorial-10/previewing-listbox.png)
+![The preview of the color-choice list box, showing only four of its options and a scroll bar.](images/tutorial-10/previewing-listbox.png)
 
-We then go back to the editing pane and raise the height
-to make all choices fit, displayed without a scroll bar.
-*However, we also made a note that the app could change the height
-to make the choices fit, instead of a user changing the height.*
+We then go back to the editing pane and click the **Fit** button
+next to the width and height.
+It writes the size that the choices are estimated to need,
+so all of them are displayed without a scroll bar.
+A size typed by hand never changes unless we click this button.
 
 ## Adding questionnaire trials
 
@@ -89,10 +99,6 @@ Since we thought of these questionnaire trials
 after we had already added the actual session trials,
 we had to move them from the end to the beginning
 by dragging their icons:
-
-!!! info "Screenshot to be retaken"
-
-    This screenshot still shows the old set name **notarget** and the old set icons.
 
 ![Block-1 with the questionnaire trials enter-name, check-student and color-choice above the other trial patterns, and the color-choice step pairing its list box and button with their locators.](images/tutorial-10/adding-questionnaire-trials.png)
 

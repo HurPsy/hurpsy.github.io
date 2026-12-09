@@ -37,10 +37,6 @@ We see the predefined **AnyKey** key response definition there.
 If it is accepted as an answer, it lets the participant
 end a trial by pressing any key on the keyboard.
 
-!!! info "Screenshot to be retaken"
-
-    This screenshot still shows the old icons of the set lists in the **Item Definitions** column.
-
 ![The Item Definitions column with Responses selected, the Responses list with AnyKey, and the tooltip of the button that adds a key response.](images/tutorial-9/adding-key-response.png)
 
 We can add the key responses we want by pressing the small + button
