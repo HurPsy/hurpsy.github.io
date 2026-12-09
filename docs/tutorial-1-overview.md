@@ -62,8 +62,10 @@ for the properties of some new experiment objects.
 ![The Settings panel open on its Library tab, with the controls for default values for certain experiment objects](images/tutorial-1/library-settings-panel.png)
 
 !!! info "Possible additions"
-    Other controls may be added in the future to manage more settings.
-    The list of themes will grow when a theme customization editor
-    becomes available.
-    The list of interface languages will also grow
-    as more translations become available.
+    The settings panels may grow in three ways:
+
+    - Other controls may be added in the future to manage more settings.
+    - The list of themes will grow when a theme customization editor
+      becomes available.
+    - The list of interface languages will also grow
+      as more translations become available.
