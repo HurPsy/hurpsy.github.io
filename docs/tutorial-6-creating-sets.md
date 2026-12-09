@@ -7,13 +7,16 @@ so the designer decides what will appear where.
 
 ## Why use sets?
 
-If the designer paired individual stimuli with locators, though,
-that would be more like building individual experiment sessions one by one.
+However, an experiment designer will probably not pair individual
+stimuli directly with locators.
+That would be more like building individual experiment sessions
+one by one.
 There wouldn't be much variation
-beyond shapes or images appearing at different points within a rectangle locator or a grid locator.
+beyond shapes or images appearing at different points
+within a rectangle locator or a grid locator.
 
-Classifying stimuli into sets and choosing individual stimuli randomly from those sets
-greatly increases the variation.
+Classifying stimuli into sets and choosing individual stimuli
+randomly from those sets greatly increases the variation.
 Besides, probably all experiments give the participants a task, in order to test a hypothesis.
 If this task is a visual search task, for example,
 not all participants should search for the same target object.
@@ -123,20 +126,15 @@ This is another source of confusion for those who use sets.
 As its tooltip says, it does not care if it picks the same member more than once for the same step.
 We use this choice because we don't mind multiple copies in the same step.
 
-*We would choose **Random, each once** or **Pick-in-Order**
+We would choose **Random, each once** or **Pick-in-Order**
 if we wanted to make sure that non-targets don't appear twice or more in one step.
 Then, however, we would also have to make sure
 that the required number of picks doesn't exceed the members of the set,
 or tick **Refresh when it runs out**, so that the set starts again when it runs out.
-With **Random**, that box is greyed out, because the set never runs out.*
+With **Random**, that box is greyed out, because the set never runs out.
 
 !!! info "More about sets later"
 
-    This page keeps to what the Colored Circles experiment needs,
-    so a few set features wait for later tutorials.
-    The T-L Shapes experiment will show how we add and remove members of a set,
-    how we make difference sets with the [−] button,
-    and how a set picker chooses a whole set for a session.
-    The letters experiment, with its letters along a circle,
-    will show locator sets and locator set pickers.
-    The other pick orders and pick renewal options will come up as those experiments need them.
+    We will show how to use the other pick orders and pick renewal options,
+    as well as the set operations,
+    in later tutorial pages that draw on other test experiments.
