@@ -109,5 +109,7 @@ in the HurPsyDesign interface.
   saving, opening and starting experiment files, and why the app asks us to save first.
 - [Tutorial 5: Adding stimuli](tutorial-5-adding-stimuli.md),
   adding image, shape and HTML stimuli from files, and copying values to other stimuli.
+- [Tutorial 6: Creating sets](tutorial-6-creating-sets.md),
+  making stimulus sets, turning one into a selection set with pick rules, and giving it an exclusion set.
 
 More pages, each on one idea above, are on their way.
