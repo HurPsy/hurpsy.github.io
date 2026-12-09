@@ -109,7 +109,15 @@ in the HurPsyDesign interface.
   saving, opening and starting experiment files, and why the app asks us to save first.
 - [Tutorial 5: Adding stimuli](tutorial-5-adding-stimuli.md),
   adding image, shape and HTML stimuli from files, and copying values to other stimuli.
-- [Tutorial 6: Creating sets](tutorial-6-creating-sets.md),
-  making stimulus sets, turning one into a selection set with pick rules, and giving it an exclusion set.
+- [Tutorial 6: Building the experiment pattern](tutorial-6-experiment-pattern.md),
+  adding locators, a block pattern, trial and step patterns, and pairing stimuli with locators.
+- [Tutorial 7: Creating sets](tutorial-7-creating-sets.md),
+  making stimulus sets, turning one into a selection set with pick rules, giving it an exclusion set, and using sets in step patterns.
+- [Tutorial 8: Previewing a session and copying patterns](tutorial-8-copying-patterns.md),
+  building a first session and copying trial and step patterns with a Ctrl+drag.
+- [Tutorial 9: Key responses](tutorial-9-key-responses.md),
+  defining key responses and choosing the accepted and correct responses of trial patterns.
+- [Tutorial 10: Questionnaire trials](tutorial-10-questionnaire-trials.md),
+  adding questionnaire items, instructions and an end-of-session trial.
 
 More pages, each on one idea above, are on their way.
