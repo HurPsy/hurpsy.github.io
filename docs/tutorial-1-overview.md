@@ -31,6 +31,14 @@ such as stimuli, locators and responses.
 
 The **Experiment Pattern** button shows the structure of the experiment design.
 
+The app interface has a sliding columns layout.
+When a type of item definitions is selected in the first column on the left,
+the list of those definitions appears in the second column.
+The details of the item selected in that list will be visible
+(and, if possible, editable) in the third column.
+
+![The Item Definitions view in its three columns: Stimuli selected in the first column, the image stimuli of Colored Circles listed in the second, and the details of the blue circle in the third.](images/tutorial-1/sliding-columns.png)
+
 ## The toolbar buttons
 
 The first two buttons on the right undo and redo our changes.
@@ -39,13 +47,23 @@ so we can preview them.
 
 ![The four toolbar buttons: undo and redo arrows, a monitor with an arrow for building sessions, and a gear for the settings.](images/tutorial-1/toolbar-buttons.png)
 
-The last button opens a panel
-where we can change some settings for how this window looks.
+The last button opens a set of tabbed panels
+where we can change some settings
+which will be preserved between design sessions.
 
-![The Settings panel open on its Display tab, with font size, button size, the Edit item details in a popup option, and the theme and language lists. The language list is open and shows English and Türkçe.](images/tutorial-1/settings-panel.png)
+This is the panel where a user can modify certain settings
+which apply to the visual layout and behavior of the app interface.
 
-!!! info "More choices are coming"
-    The list of themes is short for now,
-    and it will grow when a theme customization editor becomes available.
+![The Settings panel open on its Display tab, with font size, button size, the Edit item details in a popup option, and the theme and language lists. The language list is open and shows English and Türkçe.](images/tutorial-1/display-settings-panel.png)
+
+This is the panel where the user can specify some default values
+for the properties of some new experiment objects.
+
+![The Settings panel open on its Library tab, with the controls for default values for certain experiment objects](images/tutorial-1/library-settings-panel.png)
+
+!!! info "Possible additions"
+    Other controls may be added in the future to manage more settings.
+    The list of themes will grow when a theme customization editor
+    becomes available.
     The list of interface languages will also grow
     as more translations become available.

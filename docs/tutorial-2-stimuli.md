@@ -8,14 +8,6 @@ used in the first test experiment, "Colored Circles":
 
 ![The Item Definitions view with Stimuli selected in the first column, the image stimuli of Colored Circles listed in the second, and the details of the blue circle in the third.](images/tutorial-2/stimuli-colored-circles.png)
 
-!!! info "The sliding columns"
-    The app interface has a sliding columns layout.
-    When a type of item definitions is selected on the first column on the left,
-    the list of those definitions appears in the second column.
-
-    The details of the item selected in that list will be visible
-    (and, if possible, editable) on the third column.
-
 ## Visual stimuli
 
 The details of visual stimuli,

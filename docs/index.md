@@ -44,7 +44,7 @@ which opens the sessions packaged together by the design app.
 
 ## :material-monitor-eye: HurPsyRun
 
-**HurPsyRun** is the app which actually runs the sessions.
+**HurPsyRun** is the app that actually runs the sessions.
 
 - It shows each step full screen for an exact number of screen refreshes,
   and records the participants' responses and the timing of those responses.
@@ -120,4 +120,10 @@ in the HurPsyDesign interface.
 - [Tutorial 10: Questionnaire trials](tutorial-10-questionnaire-trials.md),
   adding questionnaire items, instructions and an end-of-session trial.
 
-More pages, each on one idea above, are on their way.
+## :material-forum-outline: Questions and comments
+
+We welcome questions, comments and suggestions about HurPsy and its tutorials.
+You can post them on the
+[HurPsy discussions page](https://github.com/HurPsy/hurpsy.github.io/discussions),
+where other visitors can read the answers too.
+Posting there needs a free GitHub account.
