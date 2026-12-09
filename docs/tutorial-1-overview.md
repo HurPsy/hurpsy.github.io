@@ -59,7 +59,7 @@ which apply to the visual layout and behavior of the app interface.
 This is the panel where the user can specify some default values
 for the properties of some new experiment objects.
 
-![The Settings panel open on its Library tab, with the controls for default values for certain experiment objects](images/tutorial-1/library-settings-panel.png)
+![The Settings panel open on its Library tab, with the controls for default values for certain experiment objects.](images/tutorial-1/library-settings-panel.png)
 
 !!! info "Possible additions"
     The settings panels may grow in three ways:

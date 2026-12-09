@@ -56,7 +56,7 @@ and then simply click the stimulus we want to pair with that locator.
     - A stimulus dropped on a blank row goes with that card's locator.
     - A stimulus dropped on the card's title bar is added as one more row.
       A point locator shows only one stimulus,
-      but an area locator or a multi-point locator can show several.
+      but rectangle, arc and grid locators can show several.
     - A stimulus dropped on a filled row replaces the stimulus already there.
     - Only a locator can start a new card,
       so the empty space below the cards does not take a stimulus.

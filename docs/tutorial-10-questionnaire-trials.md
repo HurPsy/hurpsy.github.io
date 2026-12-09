@@ -161,9 +161,33 @@ We could take care of that by adding a questionnaire trial
 that displays some instructions from an HTML page.
 However, a regular trial pattern (a fixed one)
 which displays a text message is good enough.
-We just need to set its step duration to 0
-to make the trial wait for the participant's response,
-which may be pressing any key on the keyboard.
+
+We add a trial pattern named **end-of-session** at the end of the block
+and tick **Fixed**,
+so that it stays at the end when the block's trials are shuffled.
+Its only accepted and correct response is **AnyKey**,
+and **Ends on response** lets the participant end the trial
+by pressing any key on the keyboard.
+Its single step pattern pairs **questionnaire-locator**
+with the **end-of-session** text stimulus,
+which we first saw in [Stimulus definitions](tutorial-2-stimuli.md).
+We just need to set the step's **Duration (ms)** to 0
+to make the step wait for the participant's response.
+
+![The end-of-session trial pattern at the end of Block-1, with its trial details, its single step pattern and the step's card pairing questionnaire-locator with the end-of-session text stimulus.](images/tutorial-10/end-of-session-trial.png)
+
+When we preview the step,
+we see only the message on the screen,
+and it stays there until a key is pressed:
+
+![The end-of-session message on a gray background, asking the participant to call the session supervisor and then leave after pressing any key.](images/tutorial-10/end-of-session-preview.png)
+
+!!! info "What the check looks for"
+    The app does not look at the name of the last trial or at what it shows.
+    It only checks that the last trial pattern of the block stays at the end,
+    because it is fixed or the block doesn't shuffle its trials,
+    and that one of its steps has no time limit,
+    so that it waits for the participant.
 
 *We did that, and we didn't see the warning anymore
 the next time we opened the same file.*
