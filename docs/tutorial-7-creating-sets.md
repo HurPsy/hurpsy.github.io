@@ -105,9 +105,3 @@ The target is one pick, kept all session,
 and each copy of no-target takes a random member of the set.
 
 ![The single-target-left step pattern pairing target with left and no-target with center and right, next to the Stimulus Sets in the Stimuli list.](images/tutorial-7/step-pattern-with-sets.png)
-
-!!! info "More about sets later"
-
-    We will show how to use the other pick orders and pick renewal options,
-    as well as the set operations,
-    in later tutorial pages that draw on other test experiments.

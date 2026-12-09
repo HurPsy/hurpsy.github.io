@@ -29,8 +29,8 @@ and add the first block pattern.
 
 ![The Experiment Pattern view with an empty Block patterns column and the tooltip of the Add a block pattern button.](images/tutorial-6/add-block-pattern.png)
 
-We give this block a rather generic name.
-That name is good enough until we think of a meaningful one
+We have given this block a rather generic name.
+It is good enough until we think of a meaningful one
 that gives an idea of the block's contents.
 Then we can add a trial pattern to this block.
 
@@ -49,6 +49,17 @@ and drag and drop the colored circle images
 we want to pair with the three point locators.
 We can also click a locator's card to make it the active card,
 and then simply click the stimulus we want to pair with that locator.
+
+!!! info "Dropping stimuli on a card"
+    Each card holds a locator and a row for each stimulus that goes with it.
+
+    - A stimulus dropped on a blank row goes with that card's locator.
+    - A stimulus dropped on the card's title bar is added as one more row.
+      A point locator shows only one stimulus,
+      but an area locator or a multi-point locator can show several.
+    - A stimulus dropped on a filled row replaces the stimulus already there.
+    - Only a locator can start a new card,
+      so the empty space below the cards does not take a stimulus.
 
 We can create more trial and step patterns
 and give them names that indicate their contents.

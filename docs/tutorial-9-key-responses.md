@@ -47,7 +47,7 @@ three key responses with temporary names:
 
 ![The Responses list with AnyKey and three new key responses marked no key, and the details of the first new one.](images/tutorial-9/three-key-responses.png)
 
-Understandably, our app warns us that none of them
+Understandably, the app warns us that none of them
 corresponds to any physical key on the keyboard.
 
 It will also be a good idea to give them names we can remember.

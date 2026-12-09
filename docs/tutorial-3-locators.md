@@ -2,7 +2,7 @@
 
 --8<-- "version-warning.md"
 
-A **locator** assigns a location to the stimulus paired with it.
+A **locator** gives a location to each stimulus paired with it.
 
 ## Point locators
 
