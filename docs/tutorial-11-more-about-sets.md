@@ -1,0 +1,114 @@
+# 11. More about sets
+
+--8<-- "version-warning.md"
+
+In our introduction to [creating sets](tutorial-7-creating-sets.md),
+we defined a set of colored circle images
+and turned it into a selection set to choose a target from.
+
+Now, we will create four alternative sets to choose targets from,
+and define a **set picker**,
+which will decide which set will be the actual target set for the whole session.
+
+We will also show how to build an experiment pattern
+with multiple steps in each session trial.
+
+## L-T Shapes stimuli
+
+These are the shape stimuli which we added to our designer-built experiment:
+
+![The Stimuli column of the Test-2 experiment with the eight L and T shape stimuli, and the details of T_lying_right.](images/tutorial-11/lt-shape-stimuli.png)
+
+We went ahead and defined four selection sets
+from the same forms of the L and T letter shapes:
+
+![The Stimulus Sets column with the four LT selection sets under All shapes, and the details of LT_lying-right with its two members and its pick rules.](images/tutorial-11/lt-selection-sets.png)
+
+Each set will give out one target shape per trial,
+first the L shape of the given form,
+then the T shape of the same form.
+Then the set will refresh and repeat the cycle.
+
+*No, a participant will not see the target shapes alternating in consecutive trials,
+because the order of session trials will be shuffled.*
+
+## Set picker
+
+One of these four sets will be the selection set to pick the targets from in any session.
+However, different sessions should have different target selection sets.
+In other words, we want to build a selection set of selection sets.
+
+We do this by clicking the add-set-operation button [+]
+and selecting the candidate sets to pick targets from.
+
+![The blue New set picker banner above the Stimulus Sets list, with the four LT sets marked and the tooltip of the set picker operation.](images/tutorial-11/new-set-picker.png)
+
+Then we give it a new name and finalize the process:
+
+![The new set picker being renamed target under Set pickers, and its details with its pick rules and the four sets it picks from.](images/tutorial-11/target-set-picker.png)
+
+We named it "target"
+because this set picker will act as the set to pick the target from.
+It will not directly pick the target, however;
+it will pick the set which will pick the target.
+
+*Yes, we had to lie down until our head stopped hurting.*
+Then we created the **opposite set** of this set picker,
+to be able to pick from the subsets which did not get to pick the targets,
+*which made our head hurt even more*.
+
+![The non-target opposite set under the target set picker, its details with its pick order, and the tooltip of the button that adds an opposite set.](images/tutorial-11/non-target-opposite-set.png)
+
+## Trial patterns with multiple steps
+
+Each session step of this experiment will display twelve shapes.
+One session trial will have 4, 6 or 8 steps.
+
+Some trials will not have any target appearing in any of their steps.
+Here is how we defined the 4-step trials which will not have targets:
+
+![Block-1 with the 4-step-trials-notarget trial pattern, its four no-target-step step patterns, and the step pattern's card pairing non-target with the rectangle locator.](images/tutorial-11/four-step-notarget-trials.png)
+
+*Yes, we took advantage of cloning step patterns with CTRL+drag-drop.*
+
+*Yes, we forgot to set use counts for shortening the trial pattern list.*
+
+Some trials will have one target appearing in one of their steps, but no more.
+Here is how we created a clone of the 4-step trial pattern
+with one target in one of its steps:
+
+![The 4-step-trials-withtarget trial pattern with the no-target-step and one-target-step step patterns, and the card of one-target-step pairing non-target and target with the rectangle locator.](images/tutorial-11/four-step-withtarget-trials.png)
+
+*Yes, the order of the session steps will be shuffled,
+meaning that the step with one target will not always be the last step.*
+
+Then we cloned these trial patterns and made the necessary modifications
+to create the patterns for 6-step and 8-step trials:
+
+![Block-1 with the six trial patterns for 4, 6 and 8 steps, and the step patterns of 8-step-trials-withtarget.](images/tutorial-11/six-and-eight-step-trials.png)
+
+## Instructions
+
+Sessions of this experiment will start by telling the participant
+which forms of the L and T shapes will be the targets:
+
+![The instruction page about the target form of the letter L, with the L shape shown under the page.](images/tutorial-11/instructions-L.png)
+
+![The instruction page about the target form of the letter T, with the T shape shown under the page.](images/tutorial-11/instructions-T.png)
+
+*Yes, in our case, the shapes lying left happened to be the targets,
+but in another preview, we could see the other forms picked as targets.*
+
+## Key responses
+
+We defined the LEFT SHIFT and RIGHT SHIFT keys as possible responses.
+
+![The Key responses list with AnyKey, Seen and NotSeen, and the details of NotSeen.](images/tutorial-11/seen-notseen-responses.png)
+
+*Yes, the key response names reflect their meaning,
+rather than the actual keys they correspond to.*
+
+We then associated them with the trial patterns,
+the correct one being indicated by the pattern names:
+
+![The details of the 6-step-trials-notarget trial pattern, with both key responses accepted and NotSeen ticked as the correct response.](images/tutorial-11/correct-response.png)

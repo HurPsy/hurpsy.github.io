@@ -119,6 +119,8 @@ in the HurPsyDesign interface.
   defining key responses and choosing the accepted and correct responses of trial patterns.
 - [Tutorial 10: Questionnaire trials](tutorial-10-questionnaire-trials.md),
   adding questionnaire items, instructions and an end-of-session trial.
+- [Tutorial 11: More about sets](tutorial-11-more-about-sets.md),
+  picking a target set for each session with a set picker and its opposite set, and building trials with several steps.
 
 ## :material-forum-outline: Questions and comments
 
