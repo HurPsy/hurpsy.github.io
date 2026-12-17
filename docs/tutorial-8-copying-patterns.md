@@ -8,33 +8,6 @@ in the **HurPsyDesign** interface.
 We will build a first session and then add more trial patterns
 to the experiment pattern.
 
-## Previewing a session
-
-Our experiment pattern now has just one trial pattern, **single-target-left**,
-with a single step, but that's enough to build a session.
-We click the button that builds sessions from the experiment,
-and the **Sessions of Test-1** window opens with **Session 1**.
-The tree shows the block, the trial and the step,
-together with the three images picked for the step.
-The notes above the tree say that the session has no
-end-of-session trial yet,
-and we will come back to fix that in a later tutorial.
-
-![The Sessions of Test-1 window with Session 1: a note about the missing end-of-session trial, and a tree of Block 1, Trial 1 single-target-left and Step 1 with yellow, orange and green.](images/tutorial-8/building-a-session.png)
-
-With **Click run**, we can see a step as a participant would see it,
-with the target circle (yellow) on the left and
-two non-target circles in the middle and on the right.
-
-![The yellow circle on the left, the orange circle in the middle and the green circle on the right, on a gray background.](images/tutorial-8/previewing-the-step.png)
-
-The same warning greets us in the list of validation problems
-when we open our file again.
-We will ignore it for now.
-*We promise, we will eventually add the missing trial, and fix it.*
-
-![The message listing the validation problem found when the experiment was opened: the session ends without an end-of-session trial.](images/tutorial-8/validation-problems.png)
-
 ## Copying trial and step patterns
 
 A trial pattern or a step pattern can easily be copied
@@ -73,3 +46,37 @@ Those numbers say how many session trials
 must be built from these patterns.
 *Yes, setting these numbers before copying the trial patterns
 would have made the job easier.*
+
+## Building a session
+
+When we check the experiment pattern,
+the validation panel warns us that the session ends
+without an end-of-session trial.
+We will ignore it for now.
+*We promise, we will eventually add the missing trial, and fix it.*
+
+![The validation panel with one warning about Block-1: the session ends without an end-of-session trial.](images/tutorial-8/validation-problems.png)
+
+After adding all our trial patterns with their step patterns,
+we can build a session with the relevant choice in the **Session** menu
+or by clicking the toolbar button.
+
+What we see is a dialog with the summary of a session.
+It opens on the **Overview** tab,
+under a note with the same warning about the missing end-of-session trial.
+
+![The Sessions of Test-1 window with Session 1: a note about the missing end-of-session trial, and the Overview tab with the screen, block, trial and stimulus counts and the picks of the target and no-target sets.](images/tutorial-8/building-session.png)
+
+By clicking the **Trials** tab,
+we can also preview the trials and steps
+built from the patterns we defined so far,
+and we see the warning about the end-of-session trial once more.
+
+![The Trials tab with the last trials of the session, each with the name of its trial pattern, and a highlighted line at the end saying that there is no end-of-session trial.](images/tutorial-8/previewing-session.png)
+
+The **Click run** button of the dialog lets us preview
+a whole session by clicking through the steps.
+Here is the preview of a step which shows the blue target
+on the left point:
+
+![A blue circle on the left, a yellow circle in the middle and a purple circle on the right, on a gray background.](images/tutorial-8/blue-target-left.png)
