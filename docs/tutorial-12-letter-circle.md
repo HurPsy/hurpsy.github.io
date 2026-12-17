@@ -51,11 +51,25 @@ We will use the Letters set only as a collection.
 From this set of letters, we extract four selection sets:
 target, pointed-letters, round-letters and straight-letters.
 
-| target | round-letters |
-|---|---|
-| ![The target selection set under Letters, with the letter A as its only member and its pick rules.](images/tutorial-12/target-set.png) | ![The round-letters selection set with its five letters and its pick rules.](images/tutorial-12/round-letters-set.png) |
-| **pointed-letters** | **straight-letters** |
-| ![The pointed-letters selection set with its five letters and its pick rules.](images/tutorial-12/pointed-letters-set.png) | ![The straight-letters selection set with its five letters and its pick rules.](images/tutorial-12/straight-letters-set.png) |
+![The target selection set under Letters, with the letter A as its only member and its pick rules.](images/tutorial-12/target-set.png)
+
+<div class="picture-row" markdown>
+<div markdown>
+**pointed-letters**
+
+![The pointed-letters selection set with its five letters and its pick rules.](images/tutorial-12/pointed-letters-set.png)
+</div>
+<div markdown>
+**round-letters**
+
+![The round-letters selection set with its five letters and its pick rules.](images/tutorial-12/round-letters-set.png)
+</div>
+<div markdown>
+**straight-letters**
+
+![The straight-letters selection set with its five letters and its pick rules.](images/tutorial-12/straight-letters-set.png)
+</div>
+</div>
 
 ## Click responses
 

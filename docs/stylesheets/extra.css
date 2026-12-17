@@ -43,3 +43,29 @@
     display: none;
   }
 }
+
+/* This rule sets pictures side by side in equal columns, with each picture's name above it. A page uses it with a block such as <div class="picture-row" markdown>, and the number of columns follows the number of pictures in the block. */
+.md-typeset .picture-row {
+  display: grid;
+  grid-auto-columns: 1fr;
+  grid-auto-flow: column;
+  gap: 1rem;
+  align-items: start;
+}
+
+/* Each picture fills the width of its column. */
+.md-typeset .picture-row img {
+  width: 100%;
+}
+
+/* The name above each picture sits close to it. */
+.md-typeset .picture-row p {
+  margin: 0 0 0.4rem;
+}
+
+/* On narrow screens, such as phones held upright, the pictures stack one under another, so that they stay readable. */
+@media screen and (max-width: 44.984375em) {
+  .md-typeset .picture-row {
+    grid-auto-flow: row;
+  }
+}
