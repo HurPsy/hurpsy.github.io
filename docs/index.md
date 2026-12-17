@@ -121,6 +121,8 @@ in the HurPsyDesign interface.
   adding questionnaire items, instructions and an end-of-session trial.
 - [Tutorial 11: More about sets](tutorial-11-more-about-sets.md),
   picking a target set for each session with a set picker and its opposite set, and building trials with several steps.
+- [Tutorial 12: Letters around a circle](tutorial-12-letter-circle.md),
+  placing letters on the points of an arc locator, choosing target locations from a set of its points, and defining click responses on stimulus sets.
 
 ## :material-forum-outline: Questions and comments
 
