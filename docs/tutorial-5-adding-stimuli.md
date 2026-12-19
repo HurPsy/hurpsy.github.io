@@ -28,7 +28,7 @@ The stimuli that we add may come with default values assigned to certain propert
 like the initial dimensions of image stimuli.
 We can manually assign new values to those properties and use the copy-to-others button
 
-![The yellow circle selected among the six image stimuli, with the tooltip of the copy-to-others button in its details column.](images/tutorial-5/copy-to-others-button.png)
+![The details column of the blue circle, with the tooltip of the copy-to-others button.](images/tutorial-5/copy-to-others-button.png)
 
 to apply the same values to other stimuli of the same type:
 

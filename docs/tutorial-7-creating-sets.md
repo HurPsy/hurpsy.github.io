@@ -20,50 +20,66 @@ not all participants should search for the same target object.
 
 ## How to create sets?
 
-Once some stimulus objects are imported into the experiment pattern or defined in it,
-the app automatically creates a "type set" for every different type of stimulus.
+This is how the **Stimulus Sets** panel looks before we create any sets:
 
-![The Stimulus Sets column with the type sets All images and All HTML pages, and the tooltip of the add-subset button on the All images row.](images/tutorial-7/type-sets.png)
+![The empty Stimulus Sets column, with the tooltip of the New set button in its header.](images/tutorial-7/before-creating-sets.png)
 
-However, type sets are dynamic collections of stimulus objects of the same type.
-We cannot use them directly as sets to choose from.
-Instead, we need to create our own sets from the type sets,
-by clicking the button shown above.
+The button **[ &middot; ]** is for creating a new set.
+We click on that one to create a set of all the circle images.
 
-The result is a collection that holds the current content of the type set we started from:
+![The New set pane with the name Circles typed in, the six image stimuli ticked, and the tooltip of the Make new set button.](images/tutorial-7/circles-collection.png)
 
-![The new Circles set under All images, with its six colored circles in the details panel and the button that turns it into a selection set.](images/tutorial-7/circles-collection.png)
+We now have an appropriately named collection of the circle images
+we will use in the test.
+
+!!! info "Why not pick from Circles directly?"
+
+    We could turn this collection into a selection set
+    to pick the target from,
+    but we should resist the temptation.
+    In case we add more images to serve as visual stimuli,
+    and/or we decide to limit the target options,
+    this intermediate collection of all stimuli
+    will make our set operations easier.
+
+Instead, we create a copy of this set, by clicking on the
+add-subset button **[ &middot; ]** of the **Circles** collection.
+We name this new subset **target**.
+
+![The Stimulus Sets column with the target set under Circles, and the details of target with its six circles and the button that turns it into a selection set.](images/tutorial-7/target-set.png)
 
 ## Adding selection behavior
 
-A set needs to have **pick rules**
-to help our experiment pattern produce a greater variety of sessions.
-We click the button with the [?] symbol at the bottom
-to turn this collection into a **selection set**.
+Now, we click on the button that will turn **target** into a **selection set**.
 
-![The details of the target set, with its six circles and its pick rules below them.](images/tutorial-7/target-pick-rules.png)
+![The details of the target set, with the tooltip of the button that turns it into a selection set.](images/tutorial-7/turn-target-into-selection-set.png)
 
-With this change, our set of "Circles" has turned into a set to pick a target from,
-so we renamed it **target**.
-**Stimuli to pick** says how many members the set picks at once.
-Our set picks one randomly selected colored circle
-and uses it as the target throughout a session.
-In the **Stimulus Sets** list, a grey [?] next to the set's name now shows that it is a selection set.
+With the pick rules **target** now has,
+it will instruct the session builder
+to pick one member randomly for each session.
+The set name **target** will substitute for that random pick
+throughout the experiment pattern definitions.
+
+![The details of the target selection set, with its six circles and its pick rules below them.](images/tutorial-7/target-pick-rules.png)
 
 ## Exclusion set, the collection of non-picks
 
-As soon as we name the object that is picked from a set,
-we need a way to reach the objects not picked from the same set.
-Only then can we make sure the other stimuli in the same step are not targets.
+Now, we just need another set name to substitute for the circle
+images not picked as the target.
+Then the sessions from our experiment pattern
+will have an even greater variety of stimulus combinations
+without us actually pairing locators with individual stimuli.
 
-This is the point where we create an **exclusion set** as a mirror of our selection set.
-The [−] button in the header of the **Stimulus Sets** panel helps us create it.
+For that, we use the set difference operation button **[]−[]**
+and create an **exclusion set** based on our set **target**:
 
-![The Stimulus Sets column with the target set selected, and the tooltip of the set operation buttons in its header.](images/tutorial-7/set-operations-buttons.png)
+![The Stimulus Sets column with the target set selected, and the tooltip of the difference or exclusion set button in its header.](images/tutorial-7/set-operations-buttons.png)
 
 We click our selection set **target** twice to create its exclusion set.
 
-![The blue banner of the difference or exclusion set operation above the Stimulus Sets list, with the target set highlighted.](images/tutorial-7/exclusion-set-banner.png)
+![The blue banner of the difference or exclusion set operation above the Stimulus Sets list, asking for the first click on a collection.](images/tutorial-7/exclusion-set-banner1.png)
+
+![The same banner after the first click on target, asking for a second click on it to make its exclusion set.](images/tutorial-7/exclusion-set-banner2.png)
 
 We have instinctively given this set a name that says it doesn't contain the target
 (but contains everything else).
@@ -89,7 +105,8 @@ That's why the **pick renewal** of **no-target** stays at **Use**,
 so the set gives a new pick any time one is needed.
 
 Its **pick order** is **Random**.
-As its tooltip says, it does not care if it picks the same member more than once for the same step.
+As its tooltip says, the same stimulus can come up again,
+and this may even happen within the same step.
 We use this choice because we don't mind multiple copies in the same step.
 
 ## Using sets in step patterns
@@ -105,3 +122,7 @@ The target is one pick, kept all session,
 and each copy of no-target takes a random member of the set.
 
 ![The single-target-left step pattern pairing target with left and no-target with center and right, next to the Stimulus Sets in the Stimuli list.](images/tutorial-7/step-pattern-with-sets.png)
+
+With the use of set names instead of the names of individual stimuli,
+this one step pattern can be the basis for quite a number of
+actual session steps with distinct combinations of circle images.

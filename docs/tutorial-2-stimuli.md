@@ -17,7 +17,7 @@ may consist of their dimensions:
 ![The shape stimuli of T-L Shapes with T_inverted selected, and the tooltip of the preview button in its details column.](images/tutorial-2/shape-stimulus-preview.png)
 
 !!! info "Millimeters only"
-    HurPsy apps all only use millimeters as measurement units for object dimensions.
+    HurPsy apps (all of them) only use millimeters as measurement units for object dimensions.
 
 The preview button on the details column
 allows the selected visual stimulus to be previewed on a full screen,

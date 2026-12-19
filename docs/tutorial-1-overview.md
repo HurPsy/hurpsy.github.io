@@ -51,12 +51,15 @@ The last button opens a set of tabbed panels
 where we can change some settings
 which will be preserved between design sessions.
 
-This is the panel where a user can modify certain settings
-which apply to the visual layout and behavior of the app interface.
+## Settings panels
+
+The following panel lets a user modify certain settings
+which apply to the visual layout and behavior
+of the app interface.
 
 ![The Settings panel open on its Display tab, with font size, button size, the Edit item details in a popup option, and the theme and language lists. The language list is open and shows English and Türkçe.](images/tutorial-1/display-settings-panel.png)
 
-This is the panel where the user can specify some default values
+This one lets the user specify some default values
 for the properties of some new experiment objects.
 
 ![The Settings panel open on its Library tab, with the controls for default values for certain experiment objects.](images/tutorial-1/library-settings-panel.png)

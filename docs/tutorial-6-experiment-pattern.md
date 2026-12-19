@@ -11,14 +11,22 @@ their places on the screen.
 
 ## Adding point locators
 
-We have already shown the three point locators of this test experiment.
-**left** is at (-40, 0), **center** is at (0, 0), which is the screen center,
-and **right** is at (40, 0).
-All coordinates are in millimeters.
+We add locators from the drop-down menu of the **Add a locator** button:
 
-Below, we show how we added the point locator **right**
-and edited its initial name.
-Our next step will be setting the right **X** coordinate for it.
+![The Locators column with the drop-down menu of the Add a locator button opened, listing the point, rectangle, screen, arc and grid locator options.](images/tutorial-6/add-locator-menu.png)
+
+Once we add one point locator, for example,
+we can add more point locators by pressing
+the little plus button on the right of
+the category label.
+
+Locators are not loaded from files,
+so the app assigns some initial names
+made up of the locator's type and a random code,
+instead of using a file name for that purpose.
+
+We will need to double-click and edit those initial names,
+if we want to give them names we can remember.
 
 ![The Locators column with left, center and the new point locator being renamed right, the tooltip of the Add a point locator button, and the details of the new locator.](images/tutorial-6/add-point-locator.png)
 

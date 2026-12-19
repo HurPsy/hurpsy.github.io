@@ -19,11 +19,6 @@ like this one used in the Colored Circles test experiment:
     while most computer screens count Y downward from their top-left corner)
     with its origin at the center of the computer screen.
 
-In the preview, this is how the three point locators assign their locations
-to the colored circle images paired with them:
-
-![An orange, a yellow and a blue circle side by side on a gray background, each at the place of one point locator.](images/tutorial-3/point-locators-preview.png)
-
 ## Rectangle locators
 
 A **rectangle locator** is a more advanced type of locator.
@@ -70,5 +65,5 @@ Here is how it has placed some geometric shapes:
 
 !!! info "Previews of session steps"
     The screenshots of stimuli on the screen come from previews of session steps.
-    That is why they display extra details, like the stimulus names,
+    That is why they display extra details to help with diagnostics,
     which would not appear in actual run sessions.
