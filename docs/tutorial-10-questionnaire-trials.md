@@ -68,22 +68,22 @@ will be displayed at that height.*
 Let's also add a check box for the participant to tick
 to indicate he/she/it/they is/are a student.
 
-![](images/tutorial-10/added-checkbox.png)
+![The check-student check box in the Questionnaire items list, with its label, answer rule, font and color settings in its details.](images/tutorial-10/added-checkbox.png)
 *Yes, we can specify a background color
 for a questionnaire item like this one.*
 
-!!! info "When a checkbox 'Must be checked'"
+!!! info "When a check box 'Must be checked'"
 
-    For a checkbox, no check mark is a valid answer,
+    For a check box, no check mark is a valid answer,
     so this questionnaire item doesn't have
-    an "Answer required" checkbox.
-    Instead, it has a "Must be checked" checkbox,
+    an "Answer required" check box.
+    Instead, it has a "Must be checked" check box,
     to indicate a participant must check that box
     to proceed into the session,
-    presumably to indicate consent 
-    or to verify they meet the perconditions.
+    presumably to indicate consent
+    or to verify they meet the preconditions.
 
-## Adding a listbox
+## Adding a list box
 
 Since this experiment is about colored circles,
 we can add a list box for the participants

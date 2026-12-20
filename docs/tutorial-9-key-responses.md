@@ -45,7 +45,7 @@ right next to the **Key responses** title.
 We click it three times and add
 three key responses with temporary names:
 
-![The Responses list with AnyKey and three new key responses marked no key, and the details of the first new one.](images/tutorial-9/three-key-responses.png)
+![The Responses list with AnyKey and three new key responses marked no key, and the details of the last new one.](images/tutorial-9/three-key-responses.png)
 
 Understandably, the app warns us that none of them
 corresponds to any physical key on the keyboard.
@@ -55,7 +55,7 @@ Right after we set the name of a key response,
 we click the box in its details panel
 and press the physical key it corresponds to:
 
-![The Responses list with digit1 and digit2 tied to their keys, digit3 still without a key, and the tooltip of the key box in its details.](images/tutorial-9/specifying-names-keys.png)
+![The Responses list with digit1, digit2 and digit3, each with its key, and the details of digit3.](images/tutorial-9/specifying-names-keys.png)
 
 !!! info "Keys and key codes"
 

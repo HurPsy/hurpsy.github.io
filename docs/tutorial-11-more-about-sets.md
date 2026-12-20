@@ -3,7 +3,7 @@
 --8<-- "version-warning.md"
 
 In our introduction to [creating sets](tutorial-7-creating-sets.md),
-we defined a stimulu set of colored circle images
+we defined a stimulus set of colored circle images
 and turned it into a selection set to choose a target from.
 
 Now, we will create four stimulus sets to choose targets from,
@@ -15,7 +15,7 @@ with multiple steps in each session trial.
 
 ## L-T Shapes stimuli
 
-These are the shape stimuli which we imported in from *.axaml files
+These are the shape stimuli which we imported from *.axaml files
 and added to our designer-built experiment:
 
 ![The Stimuli column of the Test-2 experiment with the eight L and T shape stimuli, and the details of T_lying_right.](images/tutorial-11/lt-shape-stimuli.png)
@@ -23,18 +23,18 @@ and added to our designer-built experiment:
 dimension of a stimulus without distorting its appearance.*
 
 Like we did with all the colored circles,
-we started by creating a set of all thse shapes:
+we started by creating a set of all these shapes:
 
-![](images/tutorial-11/shapes-collection.png)
+![The shapes set in the Stimulus Sets column, and its details with the eight L and T shape stimuli.](images/tutorial-11/shapes-collection.png)
 
 ## Create sets with filters
 
 The name patterns we used in the shape files will help us
-create alternative target sets with the same forms of 
+create alternative target sets with the same forms of
 L and T shapes. Here is how we created a set by
 applying the filter '_inv' to select the inverted forms.
 
-![](images/tutorial-11/apply-filter-create-set.png)
+![The New subset pane of the shapes set, with a name and a filter typed in, the two inverted shapes listed, and the tooltip of the Apply filter button.](images/tutorial-11/apply-filter-create-set.png)
 *Well, yes, we also clicked on 'Make new subset' to make the subset.*
 
 We created three more sets containing the other forms of the shapes
@@ -42,7 +42,7 @@ by applying the filters "*left", "*_right", and "_up".
 Then we turned all into selection sets which will give one member
 of the pair for every trial, in the order they appear.
 
-![](images/tutorial-11/lt-selection-sets.png)
+![The Stimulus Sets column with the four LT selection sets under shapes, and the details of LT_upright with its two members and its pick rules.](images/tutorial-11/lt-selection-sets.png)
 *Yes, pick-in-order means L and T shapes will alternate
 from one trial to the next, but the shuffling of trials
 will break that order when a session is run.*
@@ -57,7 +57,7 @@ In other words, we want to build a selection set of selection sets.
 We do this by clicking the set-picker operation button **[]/[]**
 and selecting the candidate sets to pick targets from.
 
-![The blue New set picker banner above the Stimulus Sets list, with the four LT sets marked and the tooltip of the set picker operation.](images/tutorial-11/new-set-picker.png)
+![The blue New set picker banner above the Stimulus Sets list, with three of the four LT sets marked.](images/tutorial-11/new-set-picker.png)
 
 Then we give it a new name and finalize the process:
 
@@ -121,11 +121,11 @@ there had to be a step during which the participant could respond.
 For that, we created a separate HTML stimulus
 to prompt the participant to press the key to indicate a response:
 
-![](images/tutorial-11/question-html.png)
+![The question page, which asks whether a target shape was seen in the steps, with the left SHIFT key labeled Seen and the right SHIFT key labeled Not seen.](images/tutorial-11/question-html.png)
 
 Then we added a question step fixed at the end of all trial patterns:
 
-![](images/tutorial-11/question-step.png)
+![The step patterns of a 4-step trial pattern with Question_Step at the end, and its details with Fixed ticked and the question page on its card.](images/tutorial-11/question-step.png)
 
 ## Key responses
 
@@ -139,4 +139,4 @@ rather than the actual keys they correspond to.*
 We then associated them with the trial patterns,
 the correct one being indicated by the pattern names:
 
-![The details of the 6-step-trials-notarget trial pattern, with both key responses accepted and NotSeen ticked as the correct response.](images/tutorial-11/correct-response.png)
+![The details of the notarget_trials_6_steps trial pattern, with two accepted key responses and the tooltip of its correct response, NotSeen.](images/tutorial-11/correct-response.png)
