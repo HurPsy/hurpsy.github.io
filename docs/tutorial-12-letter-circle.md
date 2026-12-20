@@ -100,21 +100,31 @@ as the **Accepted responses** and the **Correct responses**.
 
 ## A circle behind every letter
 
-We have a circle shape, which we added as a shape stimulus earlier.
-We define a backdrop modifier with it.
+!!! info "What is a backdrop modifier?"
 
-![The Modifiers column with back-circle under Backdrops, and its details with the circle shape stimulus chosen.](images/tutorial-12/back-circle-backdrop.png)
+    A backdrop modifier is actually a visual stimulus
+    which will be shown under the visual stimulus
+    (or selection set pick) it is applied to.
 
-It will appear as a backdrop behind all the letters
-when we build our step pattern.
+We want a white circle behind every letter.
+For that, we add a frame stimulus, turn it into an ellipse,
+and give it equal sides.
+
+![The details of the backdrop-circle frame stimulus, with Ellipse chosen as its shape, and its fill, border and size settings.](images/tutorial-12/backdrop-circle.png)
+
+Then we add a backdrop modifier and choose this frame as its stimulus.
+
+![The Modifiers column with back-circle under Backdrops, and its details with the backdrop-circle frame chosen as its stimulus.](images/tutorial-12/back-circle-backdrop.png)
+
+When we build our step pattern, we apply this backdrop to all the letter sets.
 
 ![The letter-circle-step step pattern with the target set on the target-loc card and the three letter sets on the LetterCircle card, each with the back-circle backdrop, and the Modifiers picker beside it.](images/tutorial-12/letter-circle-step.png)
 
 When we preview a session,
 we see the letters around the circle, each on its own white circle.
-In this step, the target letter A landed on the left point of the circle.
+In this step, the target letter A landed on the lower right of the circle.
 
-![Twelve letters on white circles around a ring on a gray background, with the letter A on the left point.](images/tutorial-12/letter-circle-preview.png)
+![Twelve letters on white circles around a ring on a gray background, with the letter A at the lower right.](images/tutorial-12/letter-circle-preview.png)
 
 !!! info "One small issue"
     We defined click-target as the correct response,
