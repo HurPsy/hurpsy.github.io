@@ -1,12 +1,12 @@
-# 8. Previewing a session and copying patterns
+# 8. Copying patterns and previewing a session
 
 --8<-- "version-warning.md"
 
 In this tutorial, we continue our work on "Test-1.hurpsyexp",
 our hand-built copy of the Colored Circles test experiment,
 in the **HurPsyDesign** interface.
-We will build a first session and then add more trial patterns
-to the experiment pattern.
+We will add more trial patterns to the experiment pattern
+and then build a first session.
 
 ## Copying trial and step patterns
 

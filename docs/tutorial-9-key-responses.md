@@ -71,8 +71,7 @@ and press the physical key it corresponds to:
     Besides, key responses are supposed to be convenient
     to press, and not every keyboard layout
     assigns the same positions to specific keys.
-    As the tooltip in the picture above says,
-    session managers will be able to replace
+    Session managers will be able to replace
     physical key assignments on lab computers.
     The sessions will run the same, since they use
     their own key codes instead of the codes of the keyboards.

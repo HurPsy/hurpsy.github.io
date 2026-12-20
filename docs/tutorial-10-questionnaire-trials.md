@@ -83,7 +83,7 @@ for a questionnaire item like this one.*
     presumably to indicate consent
     or to verify they meet the preconditions.
 
-## Adding a list box
+### Adding a list box
 
 Since this experiment is about colored circles,
 we can add a list box for the participants
@@ -194,7 +194,7 @@ which we first saw in [Stimulus definitions](tutorial-2-stimuli.md).
 We just need to set the step's **Duration (ms)** to 0
 to make the step wait for the participant's response.
 
-![The end-of-session trial pattern at the end of Block-1, with its trial details, its single step pattern and the step's card pairing questionnaire-locator with the end-of-session text stimulus.](images/tutorial-10/end-of-session-trial.png)
+![The end-of-session trial pattern at the end of Block-1, with its trial details, its single step pattern and the step's card pairing ItemLocator with the end-of-session text stimulus.](images/tutorial-10/end-of-session-trial.png)
 
 When we preview the step,
 we see only the message on the screen,

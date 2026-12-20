@@ -113,8 +113,8 @@ in the HurPsyDesign interface.
   adding locators, a block pattern, trial and step patterns, and pairing stimuli with locators.
 - [Tutorial 7: Creating sets](tutorial-7-creating-sets.md),
   making stimulus sets, turning one into a selection set with pick rules, giving it an exclusion set, and using sets in step patterns.
-- [Tutorial 8: Previewing a session and copying patterns](tutorial-8-copying-patterns.md),
-  building a first session and copying trial and step patterns with a Ctrl+drag.
+- [Tutorial 8: Copying patterns and previewing a session](tutorial-8-copying-patterns.md),
+  copying trial and step patterns with a Ctrl+drag and building a first session.
 - [Tutorial 9: Key responses](tutorial-9-key-responses.md),
   defining key responses and choosing the accepted and correct responses of trial patterns.
 - [Tutorial 10: Questionnaire trials](tutorial-10-questionnaire-trials.md),

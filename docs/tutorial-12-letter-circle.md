@@ -24,11 +24,12 @@ we set its **Start angle** as +90 degrees.
 
 The points around this circle are actually point locators,
 and we can form a set from them.
-Here, we define a set of four preferred locations for our target letter.
+We name this set **Circle points**,
+and from it we make a subset of four preferred locations for our target letter.
 
-![The Points of LetterCircle set with four of its twelve points ticked for a new subset named target-loc, and the tooltip of the Make new subset button.](images/tutorial-12/target-locations-subset.png)
+![The Circle points set with four of its twelve points ticked for a new subset named target-loc.](images/tutorial-12/target-locations-subset.png)
 
-We turn this set into a selection set,
+We turn this subset into a selection set,
 which will give one point locator for the target location in every trial.
 The picks will be random,
 but they will not repeat until the set is exhausted.
@@ -45,7 +46,7 @@ and we added one more text stimulus to serve as the end-of-session message.
 
 We select the single-letter stimuli to build a set named **Letters**.
 
-![The All texts set with the single letters ticked for a new subset named Letters, and the end-of-session text left unticked.](images/tutorial-12/letters-subset.png)
+![The New set pane with the name Letters typed in, the single letters ticked under Text stimuli, and the end-of-session text left unticked.](images/tutorial-12/letters-subset.png)
 
 We will use the Letters set only as a collection.
 From this set of letters, we extract four selection sets:
