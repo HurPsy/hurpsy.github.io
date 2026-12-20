@@ -26,7 +26,9 @@ that most applications on most operating systems use.
 
 ### Adding a text box
 
-Let's add a text box item to demonstrate this:
+Let's add a text box item to demonstrate this.
+To do that, we click on the first option in the drop-down menu
+of the "Add questionnaire items" button.
 
 ![The Item Definitions column with Questionnaire items selected, and the drop-down of the add button open with Text box, Check box, List box and Button.](images/tutorial-10/adding-textbox.png)
 
@@ -34,16 +36,23 @@ Then we turn it into a text box where the participant can type a name.
 
 ![The enter-name text box in the Questionnaire items list, with its label, placeholder, answer rules and font settings in its details.](images/tutorial-10/modifying-textbox.png)
 
-We are asking for just "a name", not necessarily the participant's name.
+*Privacy proponents should note that
+we are asking for just "a name",
+not necessarily the participant's name.*
 
 !!! info "Answers the participant can't skip"
 
     When **Answer required** is ticked,
     the participant can't go on until the item is answered.
-    The box under it holds our own message for a missing or wrong answer,
-    and the app shows a general message that names the item if we leave it empty.
-    A text box can also limit its answers,
-    with **Fewest characters**, **Most characters** and **Numbers only**.
+    The box under it holds our own message
+    for a missing or wrong answer,
+    and the app shows a general message
+    that names the item if we leave it empty.
+    A text box can also set minimum and maximum
+    limits on the characters it allows,
+    if the relevant properties are not left as zero.
+    And, yes, **Numbers only** will require the answer
+    to be a numerical value.
 
 We can preview how this text box will look in full screen mode,
 by clicking the eye-shaped preview button:
@@ -54,16 +63,27 @@ by clicking the eye-shaped preview button:
 Since our screen was calibrated, the label characters
 will be displayed at that height.*
 
-### Adding a check box and a list box
+### Adding a check box
 
 Let's also add a check box for the participant to tick
 to indicate he/she/it/they is/are a student.
-This is how that one looks when previewed:
 
-![The preview of the check-student check box on a white background.](images/tutorial-10/previewing-checkbox.png)
+![](images/tutorial-10/added-checkbox.png)
+*Yes, we can specify a background color
+for a questionnaire item like this one.*
 
-*We set its background color to white to demonstrate
-the use of colors on questionnaire items.*
+!!! info "When a checkbox 'Must be checked'"
+
+    For a checkbox, no check mark is a valid answer,
+    so this questionnaire item doesn't have
+    an "Answer required" checkbox.
+    Instead, it has a "Must be checked" checkbox,
+    to indicate a participant must check that box
+    to proceed into the session,
+    presumably to indicate consent 
+    or to verify they meet the perconditions.
+
+## Adding a listbox
 
 Since this experiment is about colored circles,
 we can add a list box for the participants

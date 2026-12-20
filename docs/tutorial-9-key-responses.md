@@ -61,7 +61,7 @@ and press the physical key it corresponds to:
 
     HurPsy apps rely on automatically incrementing key codes
     starting from 1 to identify key responses.
-    *AnyKey has key code 0*.
+    *AnyKey has the key code 0*.
     This provides an extra layer of security against
     incompatible operating systems and different keyboard layouts.
     If HurPsyDesign simply used the physical key code

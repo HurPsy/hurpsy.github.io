@@ -3,34 +3,50 @@
 --8<-- "version-warning.md"
 
 In our introduction to [creating sets](tutorial-7-creating-sets.md),
-we defined a set of colored circle images
+we defined a stimulu set of colored circle images
 and turned it into a selection set to choose a target from.
 
-Now, we will create four alternative sets to choose targets from,
-and define a **set picker**,
-which will decide which set will be the actual target set for the whole session.
+Now, we will create four stimulus sets to choose targets from,
+and define a **set picker**, which will decide
+which set will give out the actual targets for the whole session.
 
 We will also show how to build an experiment pattern
 with multiple steps in each session trial.
 
 ## L-T Shapes stimuli
 
-These are the shape stimuli which we added to our designer-built experiment:
+These are the shape stimuli which we imported in from *.axaml files
+and added to our designer-built experiment:
 
 ![The Stimuli column of the Test-2 experiment with the eight L and T shape stimuli, and the details of T_lying_right.](images/tutorial-11/lt-shape-stimuli.png)
+*Thanks to our aspect-ratio lock, we are able to change any particular
+dimension of a stimulus without distorting its appearance.*
 
-We went ahead and defined four selection sets
-from the same forms of the L and T letter shapes:
+Like we did with all the colored circles,
+we started by creating a set of all thse shapes:
 
-![The Stimulus Sets column with the four LT selection sets under All shapes, and the details of LT_lying-right with its two members and its pick rules.](images/tutorial-11/lt-selection-sets.png)
+![](images/tutorial-11/shapes-collection.png)
 
-Each set will give out one target shape per trial,
-first the L shape of the given form,
-then the T shape of the same form.
-Then the set will refresh and repeat the cycle.
+## Create sets with filters
 
-*No, a participant will not see the target shapes alternating in consecutive trials,
-because the order of session trials will be shuffled.*
+The name patterns we used in the shape files will help us
+create alternative target sets with the same forms of 
+L and T shapes. Here is how we created a set by
+applying the filter '_inv' to select the inverted forms.
+
+![](images/tutorial-11/apply-filter-create-set.png)
+*Well, yes, we also clicked on 'Make new subset' to make the subset.*
+
+We created three more sets containing the other forms of the shapes
+by applying the filters "*left", "*_right", and "_up".
+Then we turned all into selection sets which will give one member
+of the pair for every trial, in the order they appear.
+
+![](images/tutorial-11/lt-selection-sets.png)
+*Yes, pick-in-order means L and T shapes will alternate
+from one trial to the next, but the shuffling of trials
+will break that order when a session is run.*
+
 
 ## Set picker
 
@@ -38,7 +54,7 @@ One of these four sets will be the selection set to pick the targets from in any
 However, different sessions should have different target selection sets.
 In other words, we want to build a selection set of selection sets.
 
-We do this by clicking the add-set-operation button [+]
+We do this by clicking the set-picker operation button **[]/[]**
 and selecting the candidate sets to pick targets from.
 
 ![The blue New set picker banner above the Stimulus Sets list, with the four LT sets marked and the tooltip of the set picker operation.](images/tutorial-11/new-set-picker.png)
@@ -50,12 +66,13 @@ Then we give it a new name and finalize the process:
 We named it "target"
 because this set picker will act as the set to pick the target from.
 It will not directly pick the target, however;
-it will pick the set which will pick the target.
-
+it will pick the set which will pick the target.\
 *Yes, we had to lie down until our head stopped hurting.*
+
 Then we created the **opposite set** of this set picker,
-to be able to pick from the subsets which did not get to pick the targets,
-*which made our head hurt even more*.
+to be able to pick from the subsets
+which did not get to pick the targets,
+*and that made our head hurt even more*.
 
 ![The non-target opposite set under the target set picker, its details with its pick order, and the tooltip of the button that adds an opposite set.](images/tutorial-11/non-target-opposite-set.png)
 
@@ -70,8 +87,6 @@ Here is how we defined the 4-step trials which will not have targets:
 ![Block-1 with the 4-step-trials-notarget trial pattern, its four no-target-step step patterns, and the step pattern's card pairing non-target with the rectangle locator.](images/tutorial-11/four-step-notarget-trials.png)
 
 *Yes, we took advantage of cloning step patterns with CTRL+drag-drop.*
-
-*Yes, we forgot to set use counts for shortening the trial pattern list.*
 
 Some trials will have one target appearing in one of their steps, but no more.
 Here is how we created a clone of the 4-step trial pattern
@@ -98,6 +113,19 @@ which forms of the L and T shapes will be the targets:
 
 *Yes, in our case, the shapes lying left happened to be the targets,
 but in another preview, we could see the other forms picked as targets.*
+
+### Question step
+
+Now, since session trials would have more than one step,
+there had to be a step during which the participant could respond.
+For that, we created a separate HTML stimulus
+to prompt the participant to press the key to indicate a response:
+
+![](images/tutorial-11/question-html.png)
+
+Then we added a question step fixed at the end of all trial patterns:
+
+![](images/tutorial-11/question-step.png)
 
 ## Key responses
 
