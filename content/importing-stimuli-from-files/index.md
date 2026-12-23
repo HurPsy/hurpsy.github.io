@@ -16,8 +16,8 @@ You can select several files at once, so you don't have to add them one by one.
 
 ## You import HTML pages
 
-You can import your HTML pages in the same way,
-for example, when your instructions take several pages.
+Instructions which were put in HTML files can be imported as HTML stimuli
+and used in questionnaire or run trials where those instructions should be displayed.
 
 ![The file window with five HTML files of instructions selected.](import-html-pages.png)
 
