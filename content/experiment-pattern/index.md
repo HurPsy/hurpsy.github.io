@@ -3,23 +3,25 @@ title: "The Experiment Pattern view"
 app: hurpsydesign
 ---
 
-**HurPsyDesign** has two views, and this is where a design takes its shape.
-The **Experiment Pattern** view shows how the experiment is built
-from block patterns, trial patterns and step patterns.
-Here, the Colored Circles test experiment is open in it.
+**HurPsyDesign** has two views, and you build your experiment in this one.
+In the **Experiment Pattern** view, you put your items together
+in block patterns, trial patterns and step patterns.
+In this picture, the Colored Circles test experiment is open in it.
 
 ![The HurPsyDesign window with the Experiment Pattern button selected. The first column lists the block patterns, with Block-1 selected, and the second column lists the trial patterns of that block.](experiment-pattern-view.png)
 
-The columns take us from the whole to its parts:
+You can follow the columns from the whole experiment to its parts:
 
-- The first column lists the **block patterns**.
-  This experiment has only one.
-- The second column lists the **trial patterns** of the selected block pattern.
-  The number on the right of each one tells
-  how many trials in the block will be built from it.
+- You see your **block patterns** in the first column.
+  This experiment has only one, but you can add more to yours.
+- When you select a block pattern,
+  you see its **trial patterns** in the second column.
+  The number on the right of each one tells you
+  how many trials in the block will be built from it,
+  so you don't have to define every trial yourself.
 - Each trial pattern has its own **step patterns**,
-  and the small line under its name tells how many.
-  A step pattern pairs stimuli with locators.
+  where you pair your stimuli with locators.
+  The small line under the trial pattern's name tells you how many it has.
 
-The stimuli, locators and responses used in these patterns
-come from the [Item Definitions view](../item-definitions/index.md).
+You can go back to the [Item Definitions view](../item-definitions/index.md)
+whenever you need another stimulus, locator or response.

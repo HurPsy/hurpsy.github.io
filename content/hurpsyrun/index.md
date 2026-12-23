@@ -1,19 +1,20 @@
 ---
 title: "HurPsyRun"
-description: "This is the app that actually runs the sessions."
+description: "This is the app that runs your sessions and records the responses of your participants."
 layout: app
 color: "#b84a00"
 icon: Preview
 weight: 3
 ---
 
-## It shows the steps
+## You show your steps with exact timing
 
-- Each step is shown full screen for an exact number of screen refreshes.
+- Your participants see each step full screen,
+  for an exact number of screen refreshes.
 
-## It keeps the records
+## You get the records of each run
 
-- It records the participants' responses and the timing of those responses.
-- It keeps the exact stimulus combinations and locations
-  that it displayed during the run.
-- It sends a session's run records back to HurPsySession.
+- You get your participants' responses and the timing of those responses.
+- You can see exactly which stimulus combinations were displayed, and where.
+- You find the run records in HurPsySession,
+  because HurPsyRun sends them back there.

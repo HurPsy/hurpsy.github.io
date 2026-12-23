@@ -3,25 +3,24 @@ title: "The Item Definitions view"
 app: hurpsydesign
 ---
 
-**HurPsyDesign** has two views, and this is where a design starts.
-The **Item Definitions** view holds everything
-that an experiment pattern will be built from.
-Here, the Colored Circles test experiment is open in it.
+**HurPsyDesign** has two views, and you start your design in this one.
+In the **Item Definitions** view, you define everything
+that you will use in your experiment pattern.
+In this picture, the Colored Circles test experiment is open in it.
 
 ![The HurPsyDesign window with the Item Definitions button selected. A single column lists the kinds of item definitions, from Stimuli down to Questionnaire items, each with its icon and a count.](item-definitions-view.png)
 
-Each row in the column is one kind of item,
-and the number beside it tells how many of them the experiment has.
-When we click a row, the list of those items opens in a new column on its right.
+Each row is one kind of item,
+and the number beside it tells you how many of them you have.
+When you click a row, you see the list of those items in a new column on its right.
 
-- **Stimuli** are what the participants will see,
-  and **Modifiers** change how the visual ones look.
-- **Locators** decide where the stimuli will appear on the screen.
-- **Stimulus Sets**, **Modifier Sets** and **Locator Sets** group these items,
-  so that we can use a whole group in a pattern.
-- **Responses** are what we expect from the participants.
-- **Questionnaire items** are the parts of the questions
-  that we want the participants to answer.
+- **Stimuli** are what you show to your participants.
+  You can change how the visual ones look with **Modifiers**.
+- **Locators** let you decide where your stimuli will appear on the screen.
+- **Stimulus Sets**, **Modifier Sets** and **Locator Sets** let you group your items,
+  so that you can use a whole group in a pattern.
+- **Responses** are what you expect from your participants.
+- **Questionnaire items** let you ask your participants questions.
 
-Once the items are defined, we put them together
+Once you have your items, you can put them together
 in the [Experiment Pattern view](../experiment-pattern/index.md).
