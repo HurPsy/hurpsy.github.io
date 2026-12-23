@@ -85,7 +85,7 @@ a { color: var(--app); text-underline-offset: 0.18em; }
 
 /* ---- The clean page that slides up over an app's splash ---- */
 .sheet { position: relative; min-height: 80svh; padding: clamp(2.5rem, 6vw, 5rem) var(--side); border-radius: var(--round) var(--round) 0 0; background: #ffffff; }
-.parts { columns: 2 24rem; column-gap: 5rem; max-width: 74rem; margin: 0 auto; }
+.parts { columns: 2 24rem; column-gap: 5rem; max-width: 80rem; margin: 0 auto; }
 .parts h2 { margin: 0; padding-bottom: 1rem; font-size: clamp(1.7rem, 3vw, 2.4rem); break-after: avoid; }
 .parts ul { margin: 0; padding: 0 0 3rem 1.1rem; break-inside: avoid; }
 .parts li { margin-bottom: 0.55rem; }
