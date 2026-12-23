@@ -22,6 +22,11 @@ In the second tab, you click one of the colors in the palette.
 
 ![The second tab of the color panel, with a palette of ready-made colors.](color-palette.png)
 
+> [!INFO] Where do these colors come from?
+> This is the standard color palette of Windows 10.
+> You may recognize it from the Windows settings,
+> where you choose an accent color under **Personalization** and **Colors**.
+
 ## You enter the exact color
 
 In the third tab, you type the values of your color or move the sliders next to them.
