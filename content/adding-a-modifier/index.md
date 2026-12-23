@@ -1,0 +1,14 @@
+---
+title: "Adding a modifier"
+app: hurpsydesign
+---
+
+Modifiers let you change how a visual stimulus looks without preparing another file.
+In the [Item Definitions view](../item-definitions/index.md) of **HurPsyDesign**,
+you click **Modifiers** and then the button with the blue plus sign.
+
+![The Item Definitions column with Modifiers selected, and the open menu of the add button, which lists color, backdrop, overlay, scale and rotation.](add-modifier.png)
+
+- **Color**, **Scale** and **Rotation** change the stimulus itself.
+- **Backdrop** puts another visual stimulus underneath it.
+- **Overlay** puts another visual stimulus on top of it.

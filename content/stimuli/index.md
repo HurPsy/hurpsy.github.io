@@ -5,7 +5,8 @@ app: hurpsydesign
 
 Stimuli are what you show to your participants.
 In **HurPsyDesign**, you can define several kinds of them,
-and you find them all under **Stimuli**.
+and you find them all under **Stimuli**,
+where you can also [add new ones](../adding-a-stimulus/index.md).
 
 ## You show images
 

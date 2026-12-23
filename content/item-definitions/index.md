@@ -12,10 +12,13 @@ In this picture, the Colored Circles test experiment is open in it.
 
 Each row is one kind of item,
 and the number beside it tells you how many of them you have.
-When you click a row, you see the list of those items in a new column on its right.
+When you click a row, you see the list of those items in a new column on its right,
+where you can add a [stimulus](../adding-a-stimulus/index.md),
+a [locator](../adding-a-locator/index.md), a [modifier](../adding-a-modifier/index.md)
+or a [response](../adding-a-response/index.md).
 
 - **[Stimuli](../stimuli/index.md)** are what you show to your participants.
-  You can change how the visual ones look with **Modifiers**.
+  You can change how the visual ones look with **[Modifiers](../adding-a-modifier/index.md)**.
 - **[Locators](../locators/index.md)** let you decide where your stimuli will appear on the screen.
 - **[Stimulus Sets](../stimulus-sets/index.md)**, **Modifier Sets** and **Locator Sets** let you group your items,
   so that you can use a whole group in a pattern.
