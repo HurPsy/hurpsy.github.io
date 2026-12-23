@@ -29,10 +29,8 @@ In the second tab, you click one of the colors in the palette.
 
 ## You enter the exact color
 
-In the third tab, you type the values of your color or move the sliders next to them.
-If you know the color's code from another program,
-you can type it into the box with the **#** sign.
-This helps you use exactly the same color in several places.
+The third way of choosing a color involves specifying the contributions of color components,
+as in the RGB color-combination panel below.
 
 ![The third tab of the color panel, with a box for the color code, and a box and a slider for each value of the color.](color-values.png)
 
@@ -41,10 +39,19 @@ This helps you use exactly the same color in several places.
 > A standard RGB color tells how much of each goes into the mix,
 > with an intensity from 0 to 255.
 
+You can also specify them in the HSV color-combination panel below.
+
+![The third tab of the color panel with the HSV button selected, and a box and a slider for the hue, the saturation and the brightness of the color.](color-values-hsv.png)
+
 > [!INFO] What is HSV?
 > The **HSV** button shows the same color in another way:
 > by its hue, its saturation and its brightness.
 > You may find it easier when you want a paler or darker version of a color.
+
+In both panels, you type the values or move the sliders next to them.
+If you know the color's code from another program,
+you can type it into the box with the **#** sign.
+This helps you use exactly the same color in several places.
 
 The strip at the bottom of every tab shows your color in the middle,
 with darker and lighter shades of it on the sides.
