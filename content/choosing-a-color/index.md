@@ -41,6 +41,11 @@ This helps you use exactly the same color in several places.
 > A standard RGB color tells how much of each goes into the mix,
 > with an intensity from 0 to 255.
 
+> [!INFO] What is HSV?
+> The **HSV** button shows the same color in another way:
+> by its hue, its saturation and its brightness.
+> You may find it easier when you want a paler or darker version of a color.
+
 The strip at the bottom of every tab shows your color in the middle,
 with darker and lighter shades of it on the sides.
 You can click a shade to choose it.
