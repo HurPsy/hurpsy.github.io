@@ -39,14 +39,15 @@ as in the RGB color-combination panel below.
 > A standard RGB color tells how much of each goes into the mix,
 > with an intensity from 0 to 255.
 
-You can also specify them in the HSV color-combination panel below.
+You can also click the **HSV** button and specify them in the HSV color-combination panel below.
 
 ![The third tab of the color panel with the HSV button selected, and a box and a slider for the hue, the saturation and the brightness of the color.](color-values-hsv.png)
 
 > [!INFO] What is HSV?
-> The **HSV** button shows the same color in another way:
+> The sliders in the HSV panel show the same color in another way:
 > by its hue, its saturation and its brightness.
-> You may find it easier when you want a paler or darker version of a color.
+> They will be of better help when you want a paler or darker version
+> of the color you have chosen in another tab.
 
 In both panels, you type the values or move the sliders next to them.
 If you know the color's code from another program,
