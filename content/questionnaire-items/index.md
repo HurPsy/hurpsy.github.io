@@ -6,6 +6,7 @@ app: hurpsydesign
 Questionnaire items of **HurPsyDesign** let you ask your participants questions
 during the session, so you don't have to match paper forms with your records later.
 You can [add four kinds of them](../adding-a-questionnaire-item/index.md).
+For each of them, you can also [choose the colors](../choosing-a-color/index.md) of its text and background.
 
 ## You ask for a written answer
 

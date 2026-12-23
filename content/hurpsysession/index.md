@@ -16,4 +16,5 @@ weight: 2
 
 - You keep track of participants and the number of runs
   allowed under the rules set by experiment designers.
-- You format the output in the way you want to analyze it.
+- You find the output of every run in one folder,
+  ready to be imported into [HurPsyOutput](../hurpsyoutput/index.md).

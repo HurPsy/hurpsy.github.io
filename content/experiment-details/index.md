@@ -30,3 +30,9 @@ When you tick **Shuffle blocks**, the blocks come in a different order in each s
 If you want a block to keep its place, you tick **Fixed** in the details of that block pattern.
 
 ![The Shuffle blocks check box, with its tooltip.](shuffle-blocks.png)
+
+## You choose the background color
+
+With **Background color**, you choose the color of the screen behind your stimuli.
+You can pick it by eye, from a palette, or by its exact values,
+as [Choosing a color](../choosing-a-color/index.md) shows.

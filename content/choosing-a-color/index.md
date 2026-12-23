@@ -1,0 +1,36 @@
+---
+title: "Choosing a color"
+app: hurpsydesign
+---
+
+When you can change a color in **HurPsyDesign**, you see a small colored box with an arrow.
+You click it to open a panel with three tabs,
+and you use whichever tab suits you.
+The pictures here show the background color of the session,
+which you find in the [experiment details](../experiment-details/index.md).
+
+## You pick a color by eye
+
+In the first tab, you click anywhere on the color field.
+The slider on the left makes your color darker or brighter.
+
+![The first tab of the color panel, with a color field in the middle, a slider on each side and a strip of shades at the bottom.](color-spectrum.png)
+
+## You pick a ready-made color
+
+In the second tab, you click one of the colors in the palette.
+
+![The second tab of the color panel, with a palette of ready-made colors.](color-palette.png)
+
+## You enter the exact color
+
+In the third tab, you type the values of your color or move the sliders next to them.
+If you know the color's code from another program,
+you can type it into the box with the **#** sign.
+This helps you use exactly the same color in several places.
+
+![The third tab of the color panel, with a box for the color code, and a box and a slider for each value of the color.](color-values.png)
+
+The strip at the bottom of every tab shows your color in the middle,
+with darker and lighter shades of it on the sides.
+You can click a shade to choose it.

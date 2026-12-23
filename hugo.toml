@@ -7,7 +7,7 @@ title = "HurPsy"
 disableKinds = ["taxonomy", "term"]
 
 [params]
-description = "A family of three apps for designing and running computerized psychology experiments without writing code."
+description = "A family of four apps for designing and running computerized psychology experiments, and collecting their results, without writing code."
 
 # These are the icons of the sliding row, in their order. Each name is a file in assets/icons.
 coins = ["Stimulus", "Locator", "Response", "StimulusSet", "StimulusModifiers", "BlockPattern", "TrialPattern", "StepPattern", "ImageStimulus", "ArcLocator", "KeyResponse", "ShapeStimulus", "GridLocator", "ClickResponse"]
