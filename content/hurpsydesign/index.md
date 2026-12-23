@@ -9,9 +9,12 @@ weight: 1
 
 ## [You define your experiment items](../item-definitions/index.md)
 
-- You import or define visual stimuli.
-- You create locators that will place visual stimuli on screen.
+- [You import or define visual stimuli.](../stimuli/index.md)
+- [You create locators that will place visual stimuli on screen.](../locators/index.md)
 - You define modifiers that will change the appearance of visual stimuli.
+- [You group your stimuli into sets that sessions will pick from.](../stimulus-sets/index.md)
+- [You define the responses you expect from your participants.](../responses/index.md)
+- [You add questionnaire items to ask your participants questions.](../questionnaire-items/index.md)
 
 ## [You build your experiment pattern](../experiment-pattern/index.md)
 

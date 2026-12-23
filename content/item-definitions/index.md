@@ -14,13 +14,13 @@ Each row is one kind of item,
 and the number beside it tells you how many of them you have.
 When you click a row, you see the list of those items in a new column on its right.
 
-- **Stimuli** are what you show to your participants.
+- **[Stimuli](../stimuli/index.md)** are what you show to your participants.
   You can change how the visual ones look with **Modifiers**.
-- **Locators** let you decide where your stimuli will appear on the screen.
-- **Stimulus Sets**, **Modifier Sets** and **Locator Sets** let you group your items,
+- **[Locators](../locators/index.md)** let you decide where your stimuli will appear on the screen.
+- **[Stimulus Sets](../stimulus-sets/index.md)**, **Modifier Sets** and **Locator Sets** let you group your items,
   so that you can use a whole group in a pattern.
-- **Responses** are what you expect from your participants.
-- **Questionnaire items** let you ask your participants questions.
+- **[Responses](../responses/index.md)** are what you expect from your participants.
+- **[Questionnaire items](../questionnaire-items/index.md)** let you ask your participants questions.
 
 Once you have your items, you can put them together
 in the [Experiment Pattern view](../experiment-pattern/index.md).
