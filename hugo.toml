@@ -1,0 +1,18 @@
+# This file holds the settings of the HurPsy site, which Hugo builds.
+baseURL = "https://hurpsy.github.io/"
+locale = "en"
+title = "HurPsy"
+
+# The site has no tags or categories, so Hugo makes no pages for them.
+disableKinds = ["taxonomy", "term"]
+
+[params]
+description = "A family of three apps for designing and running computerized psychology experiments without writing code."
+
+# This setting lets a page put a style name such as {.inline-list} under a list.
+[markup.goldmark.parser.attribute]
+block = true
+
+# This setting lets a page link to another page by its file, as in ../item-definitions/index.md.
+[markup.goldmark.renderHooks.link]
+useEmbedded = "always"

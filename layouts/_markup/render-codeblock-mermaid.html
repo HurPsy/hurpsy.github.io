@@ -1,0 +1,3 @@
+{{- /* This template turns a mermaid code block into a diagram, and tells the page to load the diagram script. */ -}}
+<pre class="mermaid">{{ .Inner | htmlEscape | safeHTML }}</pre>
+{{ .Page.Store.Set "hasMermaid" true }}

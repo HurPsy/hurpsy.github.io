@@ -1,0 +1,9 @@
+{{- /* This template turns a quote that starts with a mark such as [!INFO] into a colored box with a title. */ -}}
+{{ if eq .Type "alert" }}
+<aside class="box box-{{ .AlertType }}">
+  <p class="box-title">{{ with .AlertTitle }}{{ . }}{{ else }}{{ title .AlertType }}{{ end }}</p>
+  {{ .Text }}
+</aside>
+{{ else }}
+<blockquote>{{ .Text }}</blockquote>
+{{ end }}

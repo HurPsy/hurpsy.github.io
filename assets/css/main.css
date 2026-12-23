@@ -1,0 +1,103 @@
+/* This file holds the look of the HurPsy site. */
+
+:root {
+  color-scheme: light dark;
+  --text: #212121;
+  --background: #ffffff;
+  --link: #3f51b5;
+  --line: #d5d7e0;
+  --box: #e8f1fd;
+  --box-line: #448aff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #dfe1ea;
+    --background: #1e2129;
+    --link: #9fa8f5;
+    --line: #3d4250;
+    --box: #222f45;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--background);
+  font: 1rem/1.6 system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+.site-header { background: #3f51b5; }
+
+.site-header a {
+  display: block;
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 0.7rem 1rem;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+main, .site-footer {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.site-footer {
+  margin-top: 2rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.85rem;
+}
+
+h1, h2, h3 { line-height: 1.3; }
+h1 { font-weight: 400; }
+h2 { margin-top: 2.2rem; }
+h3 { margin-top: 1.6rem; }
+a { color: var(--link); }
+main img { max-width: 100%; height: auto; }
+
+/* These rules put the old site's icons in front of the headings of the main page. */
+#hurpsydesign::before, #hurpsysession::before, #hurpsyrun::before, #questions-and-comments::before {
+  content: "";
+  display: inline-block;
+  width: 1.2em;
+  height: 1.2em;
+  margin-right: 0.4em;
+  vertical-align: -0.22em;
+  background: currentColor;
+  mask: var(--icon) center / contain no-repeat;
+}
+#hurpsydesign { --icon: url("{{ (resources.Get "icons/pencil-ruler.svg").RelPermalink }}"); }
+#hurpsysession { --icon: url("{{ (resources.Get "icons/clipboard-check-outline.svg").RelPermalink }}"); }
+#hurpsyrun { --icon: url("{{ (resources.Get "icons/monitor-eye.svg").RelPermalink }}"); }
+#questions-and-comments { --icon: url("{{ (resources.Get "icons/forum-outline.svg").RelPermalink }}"); }
+
+/* This list puts its items side by side, with a bullet between them. */
+.inline-list {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0.8rem 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+}
+.inline-list li:not(:last-child)::after {
+  content: "•";
+  margin: 0 0.6rem;
+  color: var(--link);
+}
+
+.box {
+  margin: 1.5rem 0;
+  padding: 0.1rem 1rem;
+  border-left: 4px solid var(--box-line);
+  border-radius: 4px;
+  background: var(--box);
+}
+.box-title { font-weight: 700; }
+
+.mermaid { overflow-x: auto; text-align: center; background: none; }
