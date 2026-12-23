@@ -36,6 +36,11 @@ This helps you use exactly the same color in several places.
 
 ![The third tab of the color panel, with a box for the color code, and a box and a slider for each value of the color.](color-values.png)
 
+> [!INFO] What is an RGB color?
+> TVs and monitors commonly make their colors by mixing three main colors: red, green and blue.
+> A standard RGB color tells how much of each goes into the mix,
+> with an intensity from 0 to 255.
+
 The strip at the bottom of every tab shows your color in the middle,
 with darker and lighter shades of it on the sides.
 You can click a shade to choose it.
