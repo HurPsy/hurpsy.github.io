@@ -21,7 +21,7 @@ or a [questionnaire item](../adding-a-questionnaire-item/index.md).
 - **[Stimuli](../stimuli/index.md)** are what you show to your participants.
   You can change how the visual ones look with **[Modifiers](../adding-a-modifier/index.md)**.
 - **[Locators](../locators/index.md)** let you decide where your stimuli will appear on the screen.
-- **[Stimulus Sets](../stimulus-sets/index.md)**, **Modifier Sets** and **Locator Sets** let you group your items,
+- **[Stimulus Sets](../stimulus-sets/index.md)**, **[Modifier Sets](../modifier-sets/index.md)** and **[Locator Sets](../locator-sets/index.md)** let you group your items,
   so that you can use a whole group in a pattern.
 - **[Responses](../responses/index.md)** are what you expect from your participants.
 - **[Questionnaire items](../questionnaire-items/index.md)** let you ask your participants questions.

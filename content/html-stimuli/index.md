@@ -1,0 +1,14 @@
+---
+title: "HTML stimuli"
+app: hurpsydesign
+---
+
+An **HTML stimulus** shows a formatted page,
+with headings, lists, pictures or several paragraphs.
+This is a good choice for your instructions.
+
+![The preview of an HTML page of instructions, with a heading, bold text and a picture of a number key.](html-stimulus-preview.png)
+
+You prepare the page as an HTML file,
+and then you [import it](../importing-stimuli-from-files/index.md) into **HurPsyDesign**.
+You can click the eye button to [preview your page](../previewing-a-stimulus/index.md).
