@@ -1,103 +1,106 @@
 /* This file holds the look of the HurPsy site. */
 
+/* These are the values to change first for a different look. Each app's own color is in its page's index.md. */
 :root {
-  color-scheme: light dark;
-  --text: #212121;
-  --background: #ffffff;
-  --link: #3f51b5;
-  --line: #d5d7e0;
-  --box: #e8f1fd;
-  --box-line: #448aff;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #dfe1ea;
-    --background: #1e2129;
-    --link: #9fa8f5;
-    --line: #3d4250;
-    --box: #222f45;
-  }
+  --app: #12636f;
+  --text: #12343b;
+  --splash: #e4eef0;
+  --target: #d1471f;
+  --font: "Segoe UI", system-ui, sans-serif;
+  --display: Georgia, "Times New Roman", serif;
+  --round: 1.75rem;
+  --slide-time: 80s;
+  --side: clamp(1.25rem, 5vw, 5rem);
 }
 
 * { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font: 1.0625rem/1.6 var(--font); color: var(--text); background: #ffffff; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.2; letter-spacing: -0.02em; }
+a { color: var(--app); text-underline-offset: 0.18em; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 
-body {
-  margin: 0;
-  color: var(--text);
-  background: var(--background);
-  font: 1rem/1.6 system-ui, "Segoe UI", Roboto, sans-serif;
+/* ---- The splash screens ---- */
+.splash {
+  position: relative; overflow: hidden; display: flex; flex-direction: column;
+  min-height: 100svh; padding: clamp(4.5rem, 13svh, 9rem) var(--side) 4rem;
+  background: var(--splash);
 }
+.splash h1 { margin: 0; font-size: clamp(3.6rem, 12vw, 12rem); line-height: 0.95; }
+.splash p { max-width: 27ch; margin: 1.5rem 0 2.2rem; font-size: clamp(1.2rem, 2.1vw, 1.7rem); line-height: 1.4; }
+.splash a { color: inherit; }
+.go { align-self: flex-start; padding: 0.7rem 1.4rem; border: 2px solid currentColor; border-radius: var(--round); text-decoration: none; font-weight: 600; }
+.splash .go:hover { background: var(--text); color: #ffffff; }
+.back { position: absolute; top: 1.4rem; left: var(--side); font-weight: 600; }
+.pause { position: absolute; top: 1.1rem; right: var(--side); padding: 0.35rem 0.9rem; border: 2px solid currentColor; border-radius: 2rem; background: none; color: inherit; font: 600 0.9rem var(--font); cursor: pointer; }
 
-.site-header { background: #3f51b5; }
-
-.site-header a {
-  display: block;
-  max-width: 52rem;
-  margin: 0 auto;
-  padding: 0.7rem 1rem;
-  color: #ffffff;
-  font-weight: 700;
-  text-decoration: none;
+/* An app's own splash takes a pale tint of the app's color, and it stays in place while the page slides over it. */
+.splash.app {
+  position: sticky; top: 0; min-height: 88svh;
+  color: color-mix(in srgb, var(--app) 60%, #101418);
+  background: color-mix(in srgb, var(--app) 17%, #ffffff);
 }
+.splash.app h1 { font-size: clamp(2.3rem, 9vw, 8rem); }
 
-main, .site-footer {
-  max-width: 52rem;
-  margin: 0 auto;
-  padding: 1rem;
+/* ---- The sliding row of icons ---- */
+.coins { overflow: hidden; margin: auto calc(-1 * var(--side)) 0; padding-top: 2.5rem; }
+.belt { display: flex; width: max-content; }
+.coin {
+  --size: clamp(5.5rem, 17svh, 9.5rem);
+  flex: none; display: grid; place-items: center; width: var(--size); height: var(--size); margin-left: calc(var(--size) * 0.35);
+  border: 3px solid currentColor; border-radius: 50%; background: #ffffff;
 }
+.coin svg { width: 56%; height: 56%; }
+.coin.target { color: #ffffff; background: var(--target); border-color: var(--target); }
+.soft { opacity: 0.45; }
+.coin:not(.target) .danger, .coin:not(.target) .accent { color: var(--target); }
 
-.site-footer {
-  margin-top: 2rem;
-  border-top: 1px solid var(--line);
-  font-size: 0.85rem;
+/* The row moves only for visitors who haven't asked their computers for less movement. */
+@media (prefers-reduced-motion: no-preference) {
+  .belt { animation: slide var(--slide-time) linear infinite; }
+  .paused .belt { animation-play-state: paused; }
 }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .pause { display: none; }
+}
+@keyframes slide { to { transform: translateX(-25%); } }
 
-h1, h2, h3 { line-height: 1.3; }
-h1 { font-weight: 400; }
-h2 { margin-top: 2.2rem; }
-h3 { margin-top: 1.6rem; }
-a { color: var(--link); }
-main img { max-width: 100%; height: auto; }
+/* ---- The slideshow of app cards ---- */
+.shelf { padding: 4rem 0 2rem; }
+.shelf-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0 var(--side); }
+.shelf h2 { margin: 0; font-size: clamp(1.8rem, 4vw, 3rem); }
+.arrows { flex: none; }
+.arrows button { width: 3rem; height: 3rem; margin-left: 0.4rem; border: 2px solid currentColor; border-radius: 50%; background: none; color: inherit; font-size: 1.2rem; cursor: pointer; }
+.arrows button:disabled { opacity: 0.3; cursor: default; }
+.cards { display: flex; gap: 1.25rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: 2rem var(--side); scroll-padding: 0 var(--side); scrollbar-width: none; }
+.card {
+  position: relative; overflow: hidden; isolation: isolate; flex: 0 0 min(76vw, 60rem); min-height: min(62svh, 34rem);
+  scroll-snap-align: start; display: flex; flex-direction: column; justify-content: flex-end;
+  padding: clamp(1.4rem, 3.5vw, 3rem); border-radius: var(--round); text-decoration: none; color: #ffffff; background: var(--app);
+}
+.card strong { font: 400 clamp(2rem, 6vw, 5rem)/1 var(--display); letter-spacing: -0.025em; }
+.card span { max-width: 32ch; margin-top: 0.9rem; font-size: 1.2rem; line-height: 1.4; }
+.card svg { position: absolute; z-index: -1; top: 7%; right: 0; width: auto; height: 85%; opacity: 0.35; }
 
-/* These rules put the old site's icons in front of the headings of the main page. */
-#hurpsydesign::before, #hurpsysession::before, #hurpsyrun::before, #questions-and-comments::before {
-  content: "";
-  display: inline-block;
-  width: 1.2em;
-  height: 1.2em;
-  margin-right: 0.4em;
-  vertical-align: -0.22em;
-  background: currentColor;
-  mask: var(--icon) center / contain no-repeat;
-}
-#hurpsydesign { --icon: url("{{ (resources.Get "icons/pencil-ruler.svg").RelPermalink }}"); }
-#hurpsysession { --icon: url("{{ (resources.Get "icons/clipboard-check-outline.svg").RelPermalink }}"); }
-#hurpsyrun { --icon: url("{{ (resources.Get "icons/monitor-eye.svg").RelPermalink }}"); }
-#questions-and-comments { --icon: url("{{ (resources.Get "icons/forum-outline.svg").RelPermalink }}"); }
+/* ---- The clean page that slides up over an app's splash ---- */
+.sheet { position: relative; min-height: 80svh; padding: clamp(2.5rem, 6vw, 5rem) var(--side); border-radius: var(--round) var(--round) 0 0; background: #ffffff; }
+.parts { columns: 2 24rem; column-gap: 5rem; max-width: 74rem; margin: 0 auto; }
+.parts h2 { margin: 0; padding-bottom: 1rem; font-size: clamp(1.7rem, 3vw, 2.4rem); break-after: avoid; }
+.parts ul { margin: 0; padding: 0 0 3rem 1.1rem; break-inside: avoid; }
+.parts li { margin-bottom: 0.55rem; }
+.parts li::marker { color: var(--app); }
 
-/* This list puts its items side by side, with a bullet between them. */
-.inline-list {
-  display: flex;
-  flex-wrap: wrap;
-  margin: 0.8rem 0;
-  padding: 0;
-  list-style: none;
-  font-size: 0.9rem;
-}
-.inline-list li:not(:last-child)::after {
-  content: "•";
-  margin: 0 0.6rem;
-  color: var(--link);
-}
+/* ---- The plain pages ---- */
+.plain { max-width: 54rem; margin: 0 auto; padding: 1.4rem 1.25rem 2rem; }
+.plain h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
+.plain h2 { margin-top: 2.5rem; font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.plain img { max-width: 100%; height: auto; }
+.path { font-weight: 600; }
 
-.box {
-  margin: 1.5rem 0;
-  padding: 0.1rem 1rem;
-  border-left: 4px solid var(--box-line);
-  border-radius: 4px;
-  background: var(--box);
-}
+.box { margin: 1.5rem 0; padding: 0.1rem 1.2rem; border-left: 4px solid #448aff; border-radius: 4px; background: #e8f1fd; }
 .box-title { font-weight: 700; }
-
 .mermaid { overflow-x: auto; text-align: center; background: none; }
+
+/* The footer has its own background, so that an app's splash doesn't show behind it. */
+.site-footer { position: relative; padding: 1.5rem var(--side); border-top: 1px solid #d5dfe1; background: #ffffff; font-size: 0.85rem; }

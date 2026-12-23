@@ -1,4 +1,10 @@
 {{ define "main" }}
-<h1>{{ .Title }}</h1>
-{{ .Content }}
+<main class="plain">
+  <nav class="path" aria-label="Path">
+    <a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
+    {{ with .Params.app }}{{ with site.GetPage . }}› <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
+  </nav>
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</main>
 {{ end }}

@@ -1,5 +1,6 @@
 ---
 title: "The Item Definitions view"
+app: hurpsydesign
 ---
 
 **HurPsyDesign** has two views, and this is where a design starts.

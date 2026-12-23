@@ -1,0 +1,13 @@
+{{ define "main" }}
+<header class="splash app">
+  <a class="back" href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
+  <button class="pause" type="button">Pause</button>
+  <h1>{{ .Title }}</h1>
+  <p>{{ .Description }}</p>
+  <a class="go" href="#more">Look inside</a>
+  {{ partial "coins.html" . }}
+</header>
+<main class="sheet" id="more">
+  <div class="parts">{{ .Content }}</div>
+</main>
+{{ end }}

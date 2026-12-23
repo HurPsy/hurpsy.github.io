@@ -1,11 +1,13 @@
 {{ define "main" }}
-<h1>{{ .Title }}</h1>
-{{ .Content }}
-{{ with .Pages }}
-<ul>
-  {{ range . }}
-  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+<main class="plain">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{ with .Pages }}
+  <ul>
+    {{ range . }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{ end }}
+  </ul>
   {{ end }}
-</ul>
-{{ end }}
+</main>
 {{ end }}

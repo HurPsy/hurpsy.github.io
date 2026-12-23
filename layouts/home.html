@@ -1,4 +1,31 @@
 {{ define "main" }}
-<h1>{{ .Title }}</h1>
-{{ .Content }}
+<header class="splash">
+  <button class="pause" type="button">Pause</button>
+  <h1>{{ .Title }}</h1>
+  <p>{{ .Description }}</p>
+  <a class="go" href="#apps">Meet the apps</a>
+  {{ partial "coins.html" . }}
+</header>
+<main>
+  <section class="shelf" id="apps">
+    <div class="shelf-head">
+      <h2>{{ .Params.cards_title }}</h2>
+      <div class="arrows">
+        <button type="button" data-step="-1" aria-label="Previous app">←</button>
+        <button type="button" data-step="1" aria-label="Next app">→</button>
+      </div>
+    </div>
+    <div class="cards">
+      {{- /* Every page with the "app" layout gets a card, in the order of the pages' weights. */ -}}
+      {{ range where site.RegularPages "Layout" "app" }}
+      <a class="card" href="{{ .RelPermalink }}" style="{{ printf "--app: %s" .Params.color | safeCSS }}">
+        {{ (resources.Get (printf "icons/%s.svg" .Params.icon)).Content | safeHTML }}
+        <strong>{{ .Title }}</strong>
+        <span>{{ .Description }}</span>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+  <div class="plain">{{ .Content }}</div>
+</main>
 {{ end }}

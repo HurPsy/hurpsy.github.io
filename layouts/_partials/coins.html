@@ -1,0 +1,8 @@
+{{- /* This is the sliding row of icons. It is repeated four times, so that it can slide forever without a visible seam. */ -}}
+<div class="coins" aria-hidden="true">
+  <div class="belt">
+    {{ range seq 4 }}{{ range site.Params.coins }}
+    <div class="coin{{ if eq . site.Params.target_coin }} target{{ end }}">{{ (resources.Get (printf "icons/%s.svg" .)).Content | safeHTML }}</div>
+    {{ end }}{{ end }}
+  </div>
+</div>

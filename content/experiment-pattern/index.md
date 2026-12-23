@@ -1,5 +1,6 @@
 ---
 title: "The Experiment Pattern view"
+app: hurpsydesign
 ---
 
 **HurPsyDesign** has two views, and this is where a design takes its shape.
