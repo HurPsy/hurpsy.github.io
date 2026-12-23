@@ -9,7 +9,7 @@ and then you choose in each trial pattern
 which ones are accepted and which ones are correct.
 
 A **key response** stands for one key on the keyboard.
-To set it, you click the **Key** box and press the key you want.
+To [set it](../choosing-a-key/index.md), you click the **Key** box and press the key you want.
 If you tick [**Any key**](../accepting-any-key/index.md),
 your participants can press whichever key they like.
 

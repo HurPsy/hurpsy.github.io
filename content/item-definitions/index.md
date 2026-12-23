@@ -14,8 +14,9 @@ Each row is one kind of item,
 and the number beside it tells you how many of them you have.
 When you click a row, you see the list of those items in a new column on its right,
 where you can add a [stimulus](../adding-a-stimulus/index.md),
-a [locator](../adding-a-locator/index.md), a [modifier](../adding-a-modifier/index.md)
-or a [response](../adding-a-response/index.md).
+a [locator](../adding-a-locator/index.md), a [modifier](../adding-a-modifier/index.md),
+a [response](../adding-a-response/index.md)
+or a [questionnaire item](../adding-a-questionnaire-item/index.md).
 
 - **[Stimuli](../stimuli/index.md)** are what you show to your participants.
   You can change how the visual ones look with **[Modifiers](../adding-a-modifier/index.md)**.

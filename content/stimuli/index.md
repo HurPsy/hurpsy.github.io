@@ -10,7 +10,7 @@ where you can also [add new ones](../adding-a-stimulus/index.md).
 
 ## You show images
 
-You can use your own image files as stimuli.
+You can [use your own image files](../importing-stimuli-from-files/index.md) as stimuli.
 When you select one in the list, you can set its width and height.
 The lock between them keeps its proportions while you change its size.
 
@@ -39,3 +39,6 @@ at its intended size.
 When a message needs headings, lists or several paragraphs,
 you can use an HTML page.
 This is a good choice for your instructions.
+You can click the eye button to see how your page will look.
+
+![The preview of an HTML page of instructions, with a heading, bold text and a picture of a number key.](html-stimulus-preview.png)

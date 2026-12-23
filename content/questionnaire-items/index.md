@@ -5,10 +5,11 @@ app: hurpsydesign
 
 Questionnaire items of **HurPsyDesign** let you ask your participants questions
 during the session, so you don't have to match paper forms with your records later.
+You can [add four kinds of them](../adding-a-questionnaire-item/index.md).
 
 ## You ask for a written answer
 
-With a text box, your participants type their answers.
+With a [text box](../text-boxes/index.md), your participants type their answers.
 You can require an answer, limit its length, or accept only numbers.
 
 ![The Questionnaire items list with the text box enter-name selected, and its label, answer rules and font settings in the details column.](text-box.png)
@@ -23,7 +24,7 @@ for example, to confirm that they agree to take part.
 
 ## You offer a list of choices
 
-You write the options, and you decide whether they appear
+You write the options of a [list box](../list-boxes/index.md), and you decide whether they appear
 as a list, check boxes or radio buttons.
 You can also let your participants pick more than one.
 

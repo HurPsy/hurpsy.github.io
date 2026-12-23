@@ -13,7 +13,8 @@ In this picture, the Colored Circles test experiment is open in it.
 You can follow the columns from the whole experiment to its parts:
 
 - You see your **block patterns** in the first column.
-  This experiment has only one, but you can add more to yours.
+  This experiment has only one, but you can [add more](../adding-a-block-pattern/index.md) to yours.
+  Each one has its own [duration definitions](../duration-definitions/index.md).
 - When you select a block pattern,
   you see its **trial patterns** in the second column.
   The number on the right of each one tells you
@@ -22,6 +23,9 @@ You can follow the columns from the whole experiment to its parts:
 - Each trial pattern has its own **step patterns**,
   where you pair your stimuli with locators.
   The small line under the trial pattern's name tells you how many it has.
+
+You can also change the [settings of the whole experiment](../experiment-details/index.md)
+and see [what is still missing](../validation/index.md) in it.
 
 You can go back to the [Item Definitions view](../item-definitions/index.md)
 whenever you need another stimulus, locator or response.

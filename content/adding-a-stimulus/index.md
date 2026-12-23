@@ -9,6 +9,6 @@ You pick the kind of stimulus you need from its menu.
 
 ![The Item Definitions column with Stimuli selected, and the open menu of the add button, which lists image, shape, text, frame and HTML stimuli.](add-stimulus.png)
 
-For image, shape and HTML stimuli, you choose your own files,
-so the app asks you to save your experiment first if you haven't yet.
+For image, shape and HTML stimuli, you [choose your own files](../importing-stimuli-from-files/index.md),
+so the app asks you to [save your experiment first](../saving-your-experiment-first/index.md) if you haven't yet.
 You create text and frame stimuli in the app itself.

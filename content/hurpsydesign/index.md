@@ -18,6 +18,9 @@ weight: 1
 
 ## [You build your experiment pattern](../experiment-pattern/index.md)
 
-- You add block patterns, and trial patterns inside them.
+- [You add block patterns](../adding-a-block-pattern/index.md), and trial patterns inside them.
+- [You define how long your steps will take.](../duration-definitions/index.md)
 - You pair stimuli with locators in step patterns.
 - You choose the responses that a trial will accept.
+- [You change the settings of the whole experiment.](../experiment-details/index.md)
+- [You check your experiment for missing parts.](../validation/index.md)
