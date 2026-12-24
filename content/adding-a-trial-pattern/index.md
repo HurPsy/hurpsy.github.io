@@ -15,3 +15,5 @@ You create and add a trial pattern by pressing the button on the left of the pai
 *No, the other right; not too far right, come back!*
 
 You can then [give your trial pattern a name](../naming-a-trial-pattern/index.md).
+
+The other button of the pair adds a [questionnaire trial](../adding-a-questionnaire-trial/index.md).

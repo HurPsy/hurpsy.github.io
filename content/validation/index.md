@@ -25,3 +25,6 @@ but they can show you something you have forgotten.
 
 You can click **Check Again** after you make a change.
 If you don't need the unused items, you can remove them with **Delete unused items**.
+
+If a warning says that your session has no end-of-session trial,
+you can add a [special ending trial](../special-ending-trials/index.md).

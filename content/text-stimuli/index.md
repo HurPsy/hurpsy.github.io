@@ -7,7 +7,7 @@ weight: 40
 
 A **text stimulus** shows your own words.
 You can use it for a short message,
-like the one here that tells participants the session has ended.
+like the one here that tells participants [the session has ended](../special-ending-trials/index.md).
 
 ![The Stimuli list with the text stimulus end-of-session selected, and its text and font settings in the details column on the right.](text-stimulus.png)
 

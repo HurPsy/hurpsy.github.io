@@ -21,3 +21,5 @@ You can define four kinds of questionnaire items:
 
 You can [add a questionnaire item](../adding-a-questionnaire-item/index.md) of any kind from the same menu.
 For each of them, you can also [choose the colors](../choosing-a-color/index.md) of its text and background.
+
+You show your items to your participants in a [questionnaire trial](../adding-a-questionnaire-trial/index.md).
