@@ -16,3 +16,4 @@ Or, you can set a time limit, as the warning note indicates.
 
 You can go on by [placing your items](../placing-items-in-a-questionnaire-trial/index.md),
 and then [move the questionnaire trial](../moving-a-trial-pattern/index.md) to its right place in the block.
+You can also [preview a sample trial](../previewing-a-sample-trial/index.md) to check your placements.

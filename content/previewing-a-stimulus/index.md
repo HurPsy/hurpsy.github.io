@@ -10,3 +10,5 @@ You select it in **HurPsyDesign** and click the eye button at the top of its det
 You then see it on the full screen, at its intended size.
 
 ![The full-screen preview of the text stimulus, with its message in the middle of a gray screen.](text-stimulus-preview.png)
+
+You can also [preview a sample trial](../previewing-a-sample-trial/index.md) to see your stimuli together.

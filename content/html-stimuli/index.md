@@ -7,7 +7,8 @@ weight: 50
 
 An **HTML stimulus** shows a formatted page,
 with headings, lists, pictures or several paragraphs.
-This is a good choice for your instructions.
+This is a good choice for your instructions,
+which you can display in [an instruction trial](../an-instruction-trial/index.md).
 
 ![The preview of an HTML page of instructions, with a heading, bold text and a picture of a number key.](html-stimulus-preview.png)
 
