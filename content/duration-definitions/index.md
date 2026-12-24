@@ -22,22 +22,10 @@ You set all durations in milliseconds.
 
 ![The open Duration Definitions panel without any definitions, and the tooltip of the New duration button.](new-duration.png)
 
-## You wait for a response
+## You choose the kind of duration
 
-When you set the duration to 0, the step has no time limit and waits for a response.
+You can define three kinds of durations:
 
-![The definition waits-response in the Duration Definitions panel.](waits-for-response.png)
-
-## You set a fixed duration
-
-When you set a single duration, every step that uses the definition takes the same time.
-
-![The definition display-step under waits-response, and the tooltip of the button that adds an upper limit.](fixed-duration.png)
-
-## You set a range
-
-When you click the button with the two-way arrow, you can add an upper limit.
-Each step then gets a random duration between the two limits,
-so your participants can't guess exactly when the next step will come.
-
-![The definition jittered-fixation with its lower limit and, on a second line, its upper limit.](duration-range.png)
+- A step can [wait for a response](../waiting-for-a-response/index.md) without a time limit.
+- A [fixed duration](../fixed-durations/index.md) is the same for every step that uses it.
+- A [random duration](../random-durations/index.md) changes from step to step within a range.
