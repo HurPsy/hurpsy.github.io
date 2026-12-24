@@ -1,6 +1,6 @@
 # Working rules for hurpsy.github.io
 
-These rules apply to every Claude session in this repository. The repository holds the source of the HurPsy project site, https://hurpsy.github.io, built with Material for MkDocs.
+These rules apply to every Claude session in this repository. The repository holds the source of the HurPsy project site, https://hurpsy.github.io, built with Hugo.
 
 ## What the site is for
 
@@ -15,32 +15,30 @@ The apps live in a separate repository, `C:\Users\freeb\source\repos\HurPsy`. Re
 
 ### HurPsy's memory
 
-Before writing or revising a tutorial page, read the HurPsy environment's memory index, `C:\Users\freeb\.claude\projects\C--Users-freeb-source-repos-HurPsy\memory\MEMORY.md`, and the notes on the page's feature, even when the user doesn't ask for it.
+Before writing or revising a page about the apps, read the HurPsy environment's memory index, `C:\Users\freeb\.claude\projects\C--Users-freeb-source-repos-HurPsy\memory\MEMORY.md`, and the notes on the page's feature, even when the user doesn't ask for it.
 The memory is a map of the user's past decisions, and some notes are out of date or record ideas that were dropped.
 What a page says comes from the HurPsy repository itself: its code, its checklist and settings files, its `Plans` folder and its commit messages.
-When the page plan names a version, read the code at that version's tag.
-Pages teach the general concepts, not the exact machinery behind every feature, and the version warning already says that the apps change, so don't fact-check every detail against the latest code.
+When the user's materials name a version, read the code at that version's tag.
+Pages teach the general concepts, not the exact machinery behind every feature, so don't fact-check every detail against the latest code.
 When a memory note and the code disagree in a way that would change a concept the page explains, tell the user before writing it into a page.
 Never change HurPsy's memory from this repository.
 
-## Tutorial pages
+## Pages
 
-- **The user's page plan comes first:** the user brings a page plan, usually a .docx in `C:\Users\freeb\Documents\HurPsyArchive` with notes and the user's own screenshots. Read it with `pandoc` and take the pictures out with `pandoc --extract-media`. Write the page from the plan, in the order of its notes.
-- **A draft in chat comes before the page:** before writing the `.md` file, show the user the whole page as a draft in chat, in the order of the plan, with a placeholder such as *[picture: stimulus-set.png]* where each screenshot goes. Under the draft, list only the places where the code or HurPsy's memory would change a concept the plan explains. Write the page file, copy the pictures and update `mkdocs.yml` and `docs/index.md` only after the user has gone through the draft.
-- **The user's corrections go into memory:** when the user corrects the draft, save in this environment's memory what was learned about a feature: where the reading of the code was wrong, how the user wants the feature explained, and what a page should leave out for now. Date each note and name the version it applies to. Don't save facts the code already records, such as property names or menu items.
-- **Pictures are the user's screenshots.** There is no tutorial mode or picture script. Later tutorials will be shorter, with fewer pictures.
-- **Style:** a friendly "we" voice, a paragraph or two per point, and the picture right after the text it illustrates. Every picture gets alt text that says what it shows. Use the app's own labels in bold (**Stimulus Sets**, **Use count within block**).
-- **The version warning:** every tutorial page starts, right under its title, with the line `--8<-- "version-warning.md"`, which pulls in `includes/version-warning.md`. Change the wording only in that file.
-- **Boxes:** hints and side explanations go in a blue `info` box with a short title, as in `!!! info "One pattern, many trials"`. The version warning is the only `warning` box. Keep the boxes consistent, and don't use other kinds, such as `tip`, unless the user asks.
-- **File names:** a page is `docs/tutorial-N-short-name.md`, and its pictures go in `docs/images/tutorial-N/`, named after what they show (`stimulus-set.png`, not `image7.png`).
-- **Navigation:** every new page gets a line under `nav:` in `mkdocs.yml`. Tutorial pages go under `Tutorials`, as `"N. Title": tutorial-N-short-name.md`. When a tutorial is added, also update the Tutorials section of `docs/index.md`.
-- **Status page:** `docs/status.md` says what works today and what comes next. Update it only when the user asks.
+- **One page per item:** every distinct item, property or task gets a page of its own. A group page, such as Stimuli, only names the kinds and links to their pages. What something is and how it is made belong on different pages.
+- **The user's materials come first:** the user puts .docx files with notes and screenshots in the `Source` folder, which Git ignores. Read them with `pandoc` and take the pictures out with `pandoc --extract-media`. Headings name the pages, and strikethrough text is directions for Claude, never page text. When the text conflicts with the app or with another page, report the conflict and don't create that page.
+- **The user's corrections go into memory:** when the user corrects a page, save in this environment's memory what was learned about a feature: where the reading of the code was wrong, how the user wants the feature explained, and what a page should leave out for now. Date each note and name the version it applies to. Don't save facts the code already records, such as property names or menu items.
+- **Pictures are the user's screenshots.** Every picture gets alt text that says what it shows.
+- **Style:** calm, plain sentences about what "you" can do and how it helps, without "we". The picture comes right after the text it illustrates. Use the app's own labels in bold (**Stimulus Sets**, **Use count within block**).
+- **Boxes:** hints and side explanations go in a blue info box with a short title, as in `> [!INFO] Where HurPsy stands`. Don't use other kinds unless the user asks.
+- **File names:** a page is `content/short-name/index.md`, and its pictures go in the same folder, named after what they show (`stimulus-set.png`, not `image7.png`).
+- **The index of all pages:** the `subject` and `weight` lines at the top of a page decide its place in the index. The subjects are listed in `content/all-pages/index.md`. Link a new page from the older pages that mention its item.
 
 ## Checking a change
 
-- Build with `.venv\Scripts\mkdocs build --strict` before reporting a change. The publishing workflow builds in strict mode too, so a warning here would stop the site from publishing.
-- For a look in the browser, the `site-preview` configuration in `.claude/launch.json` runs `mkdocs serve` on http://127.0.0.1:8000.
-- Material for MkDocs reaches end of life on May 5, 2027; Zensical is its successor. Don't migrate unless the user asks.
+- Build with `hugo build --panicOnWarning` before reporting a change. The publishing workflow builds in the same way, so a warning here would stop the site from publishing.
+- For a look in the browser, the `hugo-preview` configuration in `.claude/launch.json` runs `hugo server` on http://127.0.0.1:1313.
+- The workflow names the Hugo version it installs, with the checksum of the file. Change both when the user moves to a newer version.
 
 ## Branches, commits and publishing
 

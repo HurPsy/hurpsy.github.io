@@ -1,4 +1,4 @@
-# This workflow builds the site with Material for MkDocs on every push to master and publishes it on GitHub Pages.
+# This workflow builds the site with Hugo on every push to master and publishes it on GitHub Pages.
 name: Publish the site
 
 on:
@@ -20,14 +20,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.13"
-      - run: pip install -r requirements.txt
-      - run: mkdocs build --strict
+      # This step installs the same Hugo version that is used on the user's computer, after checking the file's checksum.
+      - name: Install Hugo
+        env:
+          HUGO_VERSION: "0.173.0"
+          HUGO_SHA256: "17c51531540beee8f016686b9b17bc0d73b1870e1ba74a818c54598ab2fb13b6"
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/hugo.deb" "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_${HUGO_VERSION}_linux-amd64.deb"
+          echo "${HUGO_SHA256}  $RUNNER_TEMP/hugo.deb" | sha256sum --check
+          sudo dpkg -i "$RUNNER_TEMP/hugo.deb"
+      # A warning stops the build, so that a page with a problem is not published.
+      - run: hugo build --panicOnWarning
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: public
 
   deploy:
     needs: build
