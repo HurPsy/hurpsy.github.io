@@ -8,7 +8,7 @@ In **HurPsyDesign**, you [add a locator](../adding-a-locator/index.md) once,
 [give it a name](../renaming-by-double-clicking/index.md),
 and use it in as many step patterns as you like.
 
-A **point locator** marks a single point.
+A **[point locator](../adding-point-locators/index.md)** marks a single point.
 In the Colored Circles test experiment,
 "left", "center" and "right" are the places of the three circles.
 

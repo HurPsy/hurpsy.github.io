@@ -14,4 +14,4 @@ which you can change by [double-clicking it](../renaming-by-double-clicking/inde
 
 ![The new block pattern being renamed in the Block patterns column, and its empty list of trial patterns in the next column.](rename-block-pattern.png)
 
-The next column is where you will add the trial patterns of this block.
+The next column is where you will [add the trial patterns](../adding-a-trial-pattern/index.md) of this block.

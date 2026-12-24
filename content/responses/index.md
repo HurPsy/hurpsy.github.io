@@ -6,7 +6,7 @@ app: hurpsydesign
 Responses are what you expect from your participants.
 You [add them](../adding-a-response/index.md) here in **HurPsyDesign**,
 and then you choose in each trial pattern
-which ones are accepted and which ones are correct.
+which ones are [accepted](../specifying-accepted-responses/index.md) and which ones are [correct](../specifying-correct-responses/index.md).
 
 A **key response** stands for one key on the keyboard.
 To [set it](../choosing-a-key/index.md), you click the **Key** box and press the key you want.

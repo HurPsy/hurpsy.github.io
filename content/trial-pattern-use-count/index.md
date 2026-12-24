@@ -1,0 +1,11 @@
+---
+title: "Trial pattern use count"
+app: hurpsydesign
+---
+
+Your [trial pattern](../adding-a-trial-pattern/index.md) in **HurPsyDesign** is a blueprint
+for session trials with the same arrangement that you have designed.
+You can decide on how many session trials will use this blueprint
+by decrementing or incrementing its **use count**.
+
+![The row of the trial pattern single-target-left, with the tooltip of the plus button next to its use count.](increment-use-count.png)

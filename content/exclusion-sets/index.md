@@ -5,6 +5,7 @@ app: hurpsydesign
 
 An **exclusion set** stands for the members
 that a [selection set](../selection-sets/index.md) did not pick.
+You can read how to make one on the page about [creating an exclusion set](../creating-an-exclusion-set/index.md).
 
 The set "non-target" stands for the circles that were not picked as the target,
 so you never show the target by mistake where you want another circle.

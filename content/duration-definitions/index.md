@@ -5,7 +5,7 @@ app: hurpsydesign
 
 A **duration definition** gives a name to the time a step stays on the screen.
 In **HurPsyDesign**, you define the durations once for a block pattern,
-and its step patterns choose among them by their names.
+and its step patterns [choose among them](../choosing-a-duration-for-a-step-pattern/index.md) by their names.
 If you change a definition later, every step pattern that uses it follows the change.
 
 ## You open the panel
