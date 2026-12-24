@@ -1,0 +1,28 @@
+---
+title: "Session preview"
+app: hurpsydesign
+subject: sessions
+weight: 70
+---
+
+This button on the [session view dialog](../building-a-session/index.md) of **HurPsyDesign**
+will let you preview the session you are viewing,
+or just the particular trial or step which you have selected at the time.
+
+![The preview button of the session view dialog with its menu open, which lists Click run and Speed run.](preview-menu.png)
+
+Its dropdown menu comes with two options:
+
+- **Click run** will let you click anywhere on the screen to proceed from one step to the next.
+- **Speed run** will let you preview the steps passively, like viewing a slideshow.
+
+You can close the preview with the Escape key.
+
+![The preview of a single step, with T and L shapes in different orientations scattered around the middle of a gray screen.](step-preview.png)
+
+As is the case for [previewing a single trial pattern](../previewing-a-sample-trial/index.md),
+the preview of each step will be framed by the striped areas
+that would fall outside the [minimum screen size](../minimum-session-screen/index.md) that you have planned for.
+
+*Here, the striped areas are left out, so that you can verify the position of the target shape
+mentioned on the page about [session trials](../session-trials/index.md).*

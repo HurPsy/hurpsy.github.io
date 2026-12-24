@@ -23,3 +23,5 @@ and considered the possibility of sessions being run on screens smaller than the
 even if the sessions are run on computer monitors below your design computer's specs.
 Don't worry, you will also see some [validation warnings](../validation/index.md)
 if your stimulus locations fall outside the minimum screen you planned for.*
+
+You can also [preview a whole session](../session-preview/index.md) after you build one.

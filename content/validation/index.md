@@ -10,7 +10,7 @@ You see what it finds in the **Validation** panel.
 
 ## You see what you must fix
 
-A red panel means that there is a problem you must fix before you can export your sessions.
+A red panel means that there is a problem you must fix before you can [export your sessions](../exporting-a-session-package/index.md).
 The experiment in this picture has items, but it has no blocks to use them in.
 
 ![The red Validation panel, with a problem saying that the experiment has no blocks, and a warning that lists the unused items.](validation-errors.png)

@@ -25,3 +25,8 @@ subject: apps
 - [You choose the responses that a trial will accept.](../specifying-accepted-responses/index.md)
 - [You change the settings of the whole experiment.](../experiment-details/index.md)
 - [You check your experiment for missing parts.](../validation/index.md)
+
+## [You build and export sessions](../building-a-session/index.md)
+
+- [You preview your sessions.](../session-preview/index.md)
+- [You export packages of sessions to run with your participants.](../exporting-a-session-package/index.md)

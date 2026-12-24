@@ -10,7 +10,9 @@ subject: apps
 
 ## You prepare the sessions
 
-- You check the integrity of the session packages before any of the sessions is run.
+- [You open a session package.](../opening-a-session-package/index.md)
+- You check the [integrity of the session packages](../exporting-a-session-package/index.md) before any of the sessions is run.
+- [You view the sessions in a package.](../viewing-a-session-on-hurpsysession/index.md)
 - You make modifications according to the capabilities of the lab computers.
 
 ## You follow the participants

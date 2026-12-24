@@ -34,6 +34,8 @@ subjects:
     main: duration-definitions
   - id: experiment-details
     main: experiment-details
+  - id: sessions
+    title: "Sessions"
 ---
 
 You can find every page of this site here, arranged by subject.
