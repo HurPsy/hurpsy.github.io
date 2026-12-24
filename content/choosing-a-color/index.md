@@ -8,8 +8,6 @@ weight: 50
 When you can change a color in **HurPsyDesign**, you see a small colored box with an arrow.
 You click it to open a panel with three tabs,
 and you use whichever tab suits you.
-The pictures here show the background color of the session,
-which you find in the [experiment details](../experiment-details/index.md).
 
 ## You pick a color by eye
 
@@ -17,6 +15,11 @@ In the first tab, you click anywhere on the color field.
 The slider on the left makes your color darker or brighter.
 
 ![The first tab of the color panel, with a color field in the middle, a slider on each side and a strip of shades at the bottom.](color-spectrum.png)
+
+> [!INFO] Be careful with your color choices
+> Choosing black as the background color of your sessions or your questionnaire items
+> may put you in deep trouble,
+> if you don't make sure that the colors of your texts and stimuli contrast with it.
 
 ## You pick a ready-made color
 
