@@ -1,6 +1,8 @@
 ---
 title: "Renaming by double-clicking"
 app: hurpsydesign
+subject: basics
+weight: 40
 ---
 
 **HurPsyDesign** gives some new items a temporary name.

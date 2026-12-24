@@ -1,6 +1,8 @@
 ---
 title: "Experiment details"
 app: hurpsydesign
+subject: experiment-details
+weight: 10
 ---
 
 Some settings belong to your whole experiment.

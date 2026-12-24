@@ -1,6 +1,8 @@
 ---
 title: "Creating a subset"
 app: hurpsydesign
+subject: sets
+weight: 80
 ---
 
 In **HurPsyDesign**, you just click on the minor button **[ · ]** on a parent [collection](../sets/index.md)

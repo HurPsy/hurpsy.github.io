@@ -1,6 +1,8 @@
 ---
 title: "Specifying the response period for a trial pattern"
 app: hurpsydesign
+subject: patterns
+weight: 50
 ---
 
 A [trial pattern](../adding-a-trial-pattern/index.md) in **HurPsyDesign** needs a **response period**,

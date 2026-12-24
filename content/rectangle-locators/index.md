@@ -1,6 +1,8 @@
 ---
 title: "Rectangle locators"
 app: hurpsydesign
+subject: locators
+weight: 70
 ---
 
 A **rectangle locator** places your stimuli at random points inside a rectangle.

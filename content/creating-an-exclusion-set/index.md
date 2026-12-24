@@ -1,6 +1,8 @@
 ---
 title: "Creating an exclusion set"
 app: hurpsydesign
+subject: exclusion-sets
+weight: 20
 ---
 
 When you [create a selection set](../turning-a-set-into-a-selection-set/index.md) to pick from in **HurPsyDesign**,

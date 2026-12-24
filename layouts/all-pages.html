@@ -1,0 +1,44 @@
+{{ define "main" }}
+<main class="plain">
+  <nav class="path" aria-label="Path">
+    <a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
+  </nav>
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{- /* The script shows the search box, because the box can't work without it. */ -}}
+  <div class="search" hidden>
+    <label for="search">Search the titles and subjects</label>
+    <input id="search" type="search" autocomplete="off">
+    <p role="status"></p>
+  </div>
+  <div class="index">
+    {{ $pages := where site.RegularPages "RelPermalink" "ne" .RelPermalink }}
+    {{ $ids := slice }}
+    {{ range .Params.subjects }}
+    {{ $ids = $ids | append .id }}
+    {{ $main := "" }}
+    {{ with .main }}{{ $main = site.GetPage (printf "/%s" .) }}{{ if not $main }}{{ errorf "The main page %q of the index does not exist." . }}{{ end }}{{ end }}
+    <section>
+      <h2>{{ with $main }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}{{ .title }}{{ end }}</h2>
+      <ul>
+        {{ range (where $pages "Params.subject" .id).ByWeight }}
+        {{ if ne . $main }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+        {{ end }}
+      </ul>
+    </section>
+    {{ end }}
+    {{- /* A page without a known subject still gets a link, and the build warns about it. */ -}}
+    {{ with where $pages "Params.subject" "not in" $ids }}
+    <section>
+      <h2>Other pages</h2>
+      <ul>
+        {{ range . }}
+        {{ warnf "The page %q has no subject for the index." .Path }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{ end }}
+      </ul>
+    </section>
+    {{ end }}
+  </div>
+</main>
+{{ end }}

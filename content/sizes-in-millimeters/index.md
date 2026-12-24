@@ -1,6 +1,8 @@
 ---
 title: "Sizes in millimeters"
 app: hurpsydesign
+subject: basics
+weight: 60
 ---
 
 In **HurPsyDesign**, you set sizes in millimeters,

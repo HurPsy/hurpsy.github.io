@@ -1,6 +1,8 @@
 ---
 title: "Adding a trial pattern"
 app: hurpsydesign
+subject: patterns
+weight: 20
 ---
 
 You build a [block pattern](../adding-a-block-pattern/index.md) in **HurPsyDesign** by adding **trial patterns**,

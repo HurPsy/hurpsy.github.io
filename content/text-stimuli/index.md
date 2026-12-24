@@ -1,6 +1,8 @@
 ---
 title: "Text stimuli"
 app: hurpsydesign
+subject: stimuli
+weight: 40
 ---
 
 A **text stimulus** shows your own words.

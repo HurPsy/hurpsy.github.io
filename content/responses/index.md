@@ -1,6 +1,8 @@
 ---
 title: "Responses"
 app: hurpsydesign
+subject: responses
+weight: 10
 ---
 
 Responses are what you expect from your participants.

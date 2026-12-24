@@ -1,6 +1,8 @@
 ---
 title: "Importing shape stimuli from files"
 app: hurpsydesign
+subject: stimuli
+weight: 90
 ---
 
 You can use simple drawings as shape stimuli in **HurPsyDesign**.

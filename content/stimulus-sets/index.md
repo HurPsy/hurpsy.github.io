@@ -1,6 +1,8 @@
 ---
 title: "Stimulus sets"
 app: hurpsydesign
+subject: sets
+weight: 20
 ---
 
 With stimulus sets, you don't have to choose every stimulus yourself.

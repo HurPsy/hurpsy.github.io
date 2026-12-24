@@ -1,6 +1,8 @@
 ---
 title: "Creating a step pattern"
 app: hurpsydesign
+subject: step-patterns
+weight: 10
 ---
 
 In **HurPsyDesign**, you just click on the button we show

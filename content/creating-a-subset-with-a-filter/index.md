@@ -1,6 +1,8 @@
 ---
 title: "Creating a subset with a filter"
 app: hurpsydesign
+subject: sets
+weight: 100
 ---
 
 Typing in and applying a filter is a good way to ensure

@@ -1,6 +1,8 @@
 ---
 title: "Choosing a key for a response"
 app: hurpsydesign
+subject: responses
+weight: 40
 ---
 
 Your participants can answer with the keys you choose.

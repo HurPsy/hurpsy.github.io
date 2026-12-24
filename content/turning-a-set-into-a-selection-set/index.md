@@ -1,6 +1,8 @@
 ---
 title: "Turning a set into a selection set"
 app: hurpsydesign
+subject: selection-sets
+weight: 20
 ---
 
 In **HurPsyDesign**, you click on the **[?]** button in a set's detail panel

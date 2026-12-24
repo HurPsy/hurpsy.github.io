@@ -1,6 +1,8 @@
 ---
 title: "Choosing a duration definition for the step pattern"
 app: hurpsydesign
+subject: step-patterns
+weight: 30
 ---
 
 Once you have [built your step pattern](../building-a-step-pattern/index.md) in **HurPsyDesign**,

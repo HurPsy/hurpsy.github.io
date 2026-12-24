@@ -1,6 +1,8 @@
 ---
 title: "Minimum response time"
 app: hurpsydesign
+subject: experiment-details
+weight: 20
 ---
 
 A response that comes too early may not be a real answer.

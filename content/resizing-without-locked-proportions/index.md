@@ -1,6 +1,8 @@
 ---
 title: "Resizing a visual stimulus without a locked aspect ratio"
 app: hurpsydesign
+subject: stimuli
+weight: 120
 ---
 
 An [HTML stimulus](../html-stimuli/index.md) starts with the initial dimensions that the app gives it,

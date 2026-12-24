@@ -1,6 +1,8 @@
 ---
 title: "Creating a set picker from multiple selection sets"
 app: hurpsydesign
+subject: selection-sets
+weight: 40
 ---
 
 [Selection sets](../selection-sets/index.md) come with an extra **[?]** symbol on their item rows in **HurPsyDesign**.

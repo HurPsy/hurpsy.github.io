@@ -1,6 +1,8 @@
 ---
 title: "Resizing a visual stimulus with locked aspect ratio"
 app: hurpsydesign
+subject: stimuli
+weight: 110
 ---
 
 Image and shape stimuli come with a locked aspect ratio,

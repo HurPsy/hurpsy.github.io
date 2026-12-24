@@ -1,6 +1,8 @@
 ---
 title: "Exclusion sets"
 app: hurpsydesign
+subject: exclusion-sets
+weight: 10
 ---
 
 An **exclusion set** stands for the members

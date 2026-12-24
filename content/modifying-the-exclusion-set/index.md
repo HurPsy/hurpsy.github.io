@@ -1,6 +1,8 @@
 ---
 title: "Modifying the exclusion set"
 app: hurpsydesign
+subject: exclusion-sets
+weight: 40
 ---
 
 As is the custom, you give your [exclusion set](../exclusion-sets/index.md) [a meaningful name](../renaming-by-double-clicking/index.md) in **HurPsyDesign**,

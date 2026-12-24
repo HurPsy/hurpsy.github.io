@@ -1,6 +1,8 @@
 ---
 title: "List boxes"
 app: hurpsydesign
+subject: questionnaire-items
+weight: 50
 ---
 
 A **list box** lets your participants pick from the options you write.

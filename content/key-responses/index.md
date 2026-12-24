@@ -1,6 +1,8 @@
 ---
 title: "Key responses"
 app: hurpsydesign
+subject: responses
+weight: 30
 ---
 
 A **key response** stands for one key on the keyboard.

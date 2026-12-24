@@ -1,6 +1,8 @@
 ---
 title: "Pick order choices"
 app: hurpsydesign
+subject: selection-sets
+weight: 30
 ---
 
 The pick order is one of the pick rules of a [selection set](../selection-sets/index.md) in **HurPsyDesign**.

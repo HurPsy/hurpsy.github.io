@@ -5,6 +5,7 @@ layout: app
 color: "#3f51b5"
 icon: StepPattern
 weight: 1
+subject: apps
 ---
 
 ## [You define your experiment items](../item-definitions/index.md)

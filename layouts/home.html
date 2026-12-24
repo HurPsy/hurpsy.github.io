@@ -1,5 +1,6 @@
 {{ define "main" }}
 <header class="splash">
+  <nav class="back" aria-label="Pages"><a href="{{ (site.GetPage "/all-pages").RelPermalink }}">All pages</a></nav>
   <button class="pause" type="button">Pause</button>
   <h1>{{ .Title }}</h1>
   <p>{{ .Description }}</p>

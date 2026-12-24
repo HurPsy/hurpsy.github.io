@@ -1,6 +1,8 @@
 ---
 title: "Selection sets"
 app: hurpsydesign
+subject: selection-sets
+weight: 10
 ---
 
 With the pick rules in place, a [set](../sets/index.md) becomes a **selection set**.

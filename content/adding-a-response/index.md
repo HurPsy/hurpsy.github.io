@@ -1,6 +1,8 @@
 ---
 title: "Adding a response"
 app: hurpsydesign
+subject: responses
+weight: 20
 ---
 
 In the [Item Definitions view](../item-definitions/index.md) of **HurPsyDesign**,

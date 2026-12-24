@@ -1,6 +1,8 @@
 ---
 title: "Minimum session screen"
 app: hurpsydesign
+subject: experiment-details
+weight: 30
 ---
 
 With **Minimum session screen** in the [experiment details](../experiment-details/index.md) of **HurPsyDesign**,

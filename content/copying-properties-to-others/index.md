@@ -1,6 +1,8 @@
 ---
 title: "Copying properties to others"
 app: hurpsydesign
+subject: stimuli
+weight: 130
 ---
 
 When several stimuli need the same settings, you can set them for one stimulus

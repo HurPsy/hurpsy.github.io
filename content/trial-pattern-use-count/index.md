@@ -1,6 +1,8 @@
 ---
 title: "Trial pattern use count"
 app: hurpsydesign
+subject: patterns
+weight: 40
 ---
 
 Your [trial pattern](../adding-a-trial-pattern/index.md) in **HurPsyDesign** is a blueprint

@@ -1,6 +1,8 @@
 ---
 title: "Text boxes"
 app: hurpsydesign
+subject: questionnaire-items
+weight: 60
 ---
 
 A **text box** lets your participants type their answers.

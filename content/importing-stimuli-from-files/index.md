@@ -1,6 +1,8 @@
 ---
 title: "Importing stimuli from files"
 app: hurpsydesign
+subject: stimuli
+weight: 60
 ---
 
 You can use the files you already have as stimuli in **HurPsyDesign**.

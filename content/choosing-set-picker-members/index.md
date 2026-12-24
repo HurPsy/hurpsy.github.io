@@ -1,6 +1,8 @@
 ---
 title: "Choosing set picker members"
 app: hurpsydesign
+subject: selection-sets
+weight: 50
 ---
 
 A [set picker](../creating-a-set-picker/index.md) will only accept [selection sets](../selection-sets/index.md) as members.

@@ -1,6 +1,8 @@
 ---
 title: "Adding a modifier"
 app: hurpsydesign
+subject: modifiers
+weight: 10
 ---
 
 Modifiers let you change how a visual stimulus looks without preparing another file.

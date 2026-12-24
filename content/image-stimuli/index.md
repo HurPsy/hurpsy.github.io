@@ -1,6 +1,8 @@
 ---
 title: "Image stimuli"
 app: hurpsydesign
+subject: stimuli
+weight: 30
 ---
 
 An **image stimulus** shows a picture from one of your own files.

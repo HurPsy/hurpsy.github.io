@@ -1,6 +1,8 @@
 ---
 title: "Waiting for a response"
 app: hurpsydesign
+subject: durations
+weight: 40
 ---
 
 In **HurPsyDesign**, a step can stay on the screen until your participant responds.

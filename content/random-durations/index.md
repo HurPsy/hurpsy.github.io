@@ -1,6 +1,8 @@
 ---
 title: "Random durations"
 app: hurpsydesign
+subject: durations
+weight: 30
 ---
 
 In **HurPsyDesign**, you can let the duration of a step change randomly within a range.

@@ -1,6 +1,8 @@
 ---
 title: "Modifying point locators"
 app: hurpsydesign
+subject: locators
+weight: 50
 ---
 
 You give your [point locators](../adding-point-locators/index.md) in **HurPsyDesign**

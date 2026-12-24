@@ -1,6 +1,8 @@
 ---
 title: "Building a stimulus set"
 app: hurpsydesign
+subject: sets
+weight: 60
 ---
 
 When you [create a set](../creating-a-set/index.md) of stimuli in **HurPsyDesign**,

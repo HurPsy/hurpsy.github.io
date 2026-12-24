@@ -1,6 +1,8 @@
 ---
 title: "Creating a set"
 app: hurpsydesign
+subject: sets
+weight: 50
 ---
 
 You create every kind of [set](../sets/index.md) in the same way,

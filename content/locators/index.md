@@ -1,6 +1,8 @@
 ---
 title: "Locators"
 app: hurpsydesign
+subject: locators
+weight: 10
 ---
 
 Locators let you decide where your stimuli will appear on the screen.

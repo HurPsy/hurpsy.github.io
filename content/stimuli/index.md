@@ -1,6 +1,8 @@
 ---
 title: "Stimuli"
 app: hurpsydesign
+subject: stimuli
+weight: 10
 ---
 
 Stimuli are what you show to your participants.

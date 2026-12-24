@@ -1,6 +1,8 @@
 ---
 title: "Duration definitions"
 app: hurpsydesign
+subject: durations
+weight: 10
 ---
 
 A **duration definition** gives a name to the time a step stays on the screen.

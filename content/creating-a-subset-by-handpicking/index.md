@@ -1,6 +1,8 @@
 ---
 title: "Creating a subset by handpicking members"
 app: hurpsydesign
+subject: sets
+weight: 90
 ---
 
 When you want to [create a subset](../creating-a-subset/index.md) in **HurPsyDesign**,

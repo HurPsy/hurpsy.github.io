@@ -1,6 +1,8 @@
 ---
 title: "Building an exclusion set"
 app: hurpsydesign
+subject: exclusion-sets
+weight: 30
 ---
 
 The operation button you clicked in **HurPsyDesign** to [create an exclusion set](../creating-an-exclusion-set/index.md)

@@ -1,6 +1,8 @@
 ---
 title: "Locator sets"
 app: hurpsydesign
+subject: sets
+weight: 30
 ---
 
 A locator set is a group of [locators](../locators/index.md).

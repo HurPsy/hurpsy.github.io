@@ -1,6 +1,8 @@
 ---
 title: "The Item Definitions view"
 app: hurpsydesign
+subject: basics
+weight: 10
 ---
 
 **HurPsyDesign** has two views, and you start your design in this one.

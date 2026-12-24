@@ -1,6 +1,8 @@
 ---
 title: "The Experiment Pattern view"
 app: hurpsydesign
+subject: basics
+weight: 20
 ---
 
 **HurPsyDesign** has two views, and you build your experiment in this one.

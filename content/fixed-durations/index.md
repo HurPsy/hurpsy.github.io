@@ -1,6 +1,8 @@
 ---
 title: "Fixed durations"
 app: hurpsydesign
+subject: durations
+weight: 20
 ---
 
 When you set a single duration in a [duration definition](../duration-definitions/index.md) of **HurPsyDesign**,

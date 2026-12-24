@@ -1,6 +1,8 @@
 ---
 title: "Setting set picker properties"
 app: hurpsydesign
+subject: selection-sets
+weight: 60
 ---
 
 Once you click on **Done** to [create the set picker](../choosing-set-picker-members/index.md) in **HurPsyDesign**,

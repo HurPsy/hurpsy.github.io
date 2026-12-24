@@ -5,6 +5,7 @@ layout: app
 color: "#00796b"
 icon: Session
 weight: 2
+subject: apps
 ---
 
 ## You prepare the sessions

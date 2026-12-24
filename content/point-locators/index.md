@@ -1,6 +1,8 @@
 ---
 title: "Point locators"
 app: hurpsydesign
+subject: locators
+weight: 30
 ---
 
 A **point locator** marks a single point.

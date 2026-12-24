@@ -1,6 +1,8 @@
 ---
 title: "Saving your experiment first"
 app: hurpsydesign
+subject: basics
+weight: 30
 ---
 
 When you add stimuli from your own files, **HurPsyDesign** copies those files

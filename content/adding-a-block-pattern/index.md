@@ -1,6 +1,8 @@
 ---
 title: "Adding a block pattern"
 app: hurpsydesign
+subject: patterns
+weight: 10
 ---
 
 Your experiment pattern starts with a block pattern.

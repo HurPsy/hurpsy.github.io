@@ -19,3 +19,37 @@ if (cards) {
   addEventListener("resize", update);
   update();
 }
+
+// The search box on the "All pages" page narrows the list while the visitor types.
+// Every typed word must appear in the title of a page or in the heading of its subject.
+const searchBox = document.querySelector(".search");
+if (searchBox) {
+  const input = searchBox.querySelector("input");
+  const status = searchBox.querySelector("[role=status]");
+  const sections = [...document.querySelectorAll(".index section")];
+
+  const search = () => {
+    const words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+    const matches = (text) => words.every((word) => text.toLowerCase().includes(word));
+    let count = 0;
+    for (const section of sections) {
+      const heading = section.querySelector("h2");
+      let shown = 0;
+      for (const item of section.querySelectorAll("li")) {
+        item.hidden = !matches(`${heading.textContent} ${item.textContent}`);
+        if (!item.hidden) shown++;
+      }
+      const headingMatches = matches(heading.textContent);
+      if (headingMatches && heading.querySelector("a")) shown++;
+      section.hidden = shown === 0;
+      count += shown;
+    }
+    if (words.length === 0) status.textContent = "";
+    else if (count === 0) status.textContent = "No page has these words in its title or subject.";
+    else status.textContent = count === 1 ? "One page matches." : `${count} pages match.`;
+  };
+
+  input.addEventListener("input", search);
+  searchBox.hidden = false;
+  search();
+}

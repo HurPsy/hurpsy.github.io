@@ -1,6 +1,8 @@
 ---
 title: "Building a step pattern"
 app: hurpsydesign
+subject: step-patterns
+weight: 20
 ---
 
 You build a [step pattern](../creating-a-step-pattern/index.md) in **HurPsyDesign**

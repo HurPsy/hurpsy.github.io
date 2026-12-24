@@ -1,6 +1,8 @@
 ---
 title: "Previewing a stimulus"
 app: hurpsydesign
+subject: stimuli
+weight: 100
 ---
 
 You don't have to build a session to see how a stimulus will look.

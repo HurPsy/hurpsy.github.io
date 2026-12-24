@@ -1,6 +1,8 @@
 ---
 title: "Importing images"
 app: hurpsydesign
+subject: stimuli
+weight: 70
 ---
 
 You can use the images you already have as [image stimuli](../image-stimuli/index.md) in **HurPsyDesign**.

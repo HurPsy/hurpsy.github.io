@@ -31,7 +31,7 @@ a { color: var(--app); text-underline-offset: 0.18em; }
 .splash a { color: inherit; }
 .go { align-self: flex-start; padding: 0.7rem 1.4rem; border: 2px solid currentColor; border-radius: var(--round); text-decoration: none; font-weight: 600; }
 .splash .go:hover { background: var(--text); color: #ffffff; }
-.back { position: absolute; top: 1.4rem; left: var(--side); font-weight: 600; }
+.back { position: absolute; top: 1.4rem; left: var(--side); display: flex; gap: 1.5rem; font-weight: 600; }
 .pause { position: absolute; top: 1.1rem; right: var(--side); padding: 0.35rem 0.9rem; border: 2px solid currentColor; border-radius: 2rem; background: none; color: inherit; font: 600 0.9rem var(--font); cursor: pointer; }
 
 /* An app's own splash takes a pale tint of the app's color, and it stays in place while the page slides over it. */
@@ -96,7 +96,20 @@ a { color: var(--app); text-underline-offset: 0.18em; }
 .plain h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
 .plain h2 { margin-top: 2.5rem; font-size: clamp(1.6rem, 3vw, 2.2rem); }
 .plain img { max-width: 100%; height: auto; }
-.path { font-weight: 600; }
+.path { display: flex; flex-wrap: wrap; gap: 0 0.4rem; font-weight: 600; }
+.path .all { margin-left: auto; }
+
+/* ---- The index of all pages ---- */
+.index { columns: 2 18rem; column-gap: 3rem; margin-top: 2rem; }
+.index section { break-inside: avoid; padding-bottom: 1.8rem; }
+.index h2 { margin: 0 0 0.6rem; font-size: 1.5rem; }
+.index ul { margin: 0; padding-left: 1.1rem; }
+.index li { margin-bottom: 0.35rem; }
+.index li::marker { color: var(--app); }
+.search label { display: block; font-weight: 600; }
+.search input { width: 100%; max-width: 26rem; margin-top: 0.4rem; padding: 0.6rem 1rem; border: 2px solid var(--app); border-radius: var(--round); font: inherit; color: inherit; }
+.search p { min-height: 1.6em; margin: 0.5rem 0 0; }
+[hidden] { display: none !important; }
 
 .box { margin: 1.5rem 0; padding: 0.1rem 1.2rem; border-left: 4px solid #448aff; border-radius: 4px; background: #e8f1fd; }
 .box-title { font-weight: 700; }

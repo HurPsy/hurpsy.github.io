@@ -3,6 +3,7 @@
   <nav class="path" aria-label="Path">
     <a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
     {{ with .Params.app }}{{ with site.GetPage . }}› <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
+    <a class="all" href="{{ (site.GetPage "/all-pages").RelPermalink }}">All pages</a>
   </nav>
   <h1>{{ .Title }}</h1>
   {{ .Content }}

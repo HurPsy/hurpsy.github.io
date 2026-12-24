@@ -1,6 +1,8 @@
 ---
 title: "Sets"
 app: hurpsydesign
+subject: sets
+weight: 10
 ---
 
 A set is a group of stimuli, modifiers or locators.

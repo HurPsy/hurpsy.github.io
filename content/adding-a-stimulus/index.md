@@ -1,6 +1,8 @@
 ---
 title: "Adding a stimulus"
 app: hurpsydesign
+subject: stimuli
+weight: 20
 ---
 
 In the [Item Definitions view](../item-definitions/index.md) of **HurPsyDesign**,

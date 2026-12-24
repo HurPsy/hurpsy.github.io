@@ -1,6 +1,8 @@
 ---
 title: "Choosing a color"
 app: hurpsydesign
+subject: basics
+weight: 50
 ---
 
 When you can change a color in **HurPsyDesign**, you see a small colored box with an arrow.

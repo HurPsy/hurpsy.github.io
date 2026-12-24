@@ -1,6 +1,8 @@
 ---
 title: "Naming a trial pattern"
 app: hurpsydesign
+subject: patterns
+weight: 30
 ---
 
 A [trial pattern](../adding-a-trial-pattern/index.md) in **HurPsyDesign** is a blueprint,

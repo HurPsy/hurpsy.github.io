@@ -5,6 +5,7 @@ layout: app
 color: "#37474f"
 icon: Table
 weight: 4
+subject: apps
 ---
 
 ## You collect your runs

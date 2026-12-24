@@ -1,6 +1,8 @@
 ---
 title: "Creating a modifier set"
 app: hurpsydesign
+subject: sets
+weight: 70
 ---
 
 You [add your modifiers](../adding-a-modifier/index.md) first,

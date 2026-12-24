@@ -1,6 +1,8 @@
 ---
 title: "Accepting any key"
 app: hurpsydesign
+subject: responses
+weight: 50
 ---
 
 Sometimes it doesn't matter which key your participants press,

@@ -1,6 +1,8 @@
 ---
 title: "Buttons"
 app: hurpsydesign
+subject: questionnaire-items
+weight: 30
 ---
 
 With a **button**, your participants tell the app that they are done with the page.

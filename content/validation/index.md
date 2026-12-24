@@ -1,6 +1,8 @@
 ---
 title: "Checking your experiment"
 app: hurpsydesign
+subject: basics
+weight: 70
 ---
 
 While your experiment is still incomplete, **HurPsyDesign** can tell you what is missing.

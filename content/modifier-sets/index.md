@@ -1,6 +1,8 @@
 ---
 title: "Modifier sets"
 app: hurpsydesign
+subject: sets
+weight: 40
 ---
 
 A modifier set is a group of [modifiers](../adding-a-modifier/index.md).

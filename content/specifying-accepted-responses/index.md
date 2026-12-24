@@ -1,6 +1,8 @@
 ---
 title: "Specifying the responses which will be accepted by a trial pattern"
 app: hurpsydesign
+subject: patterns
+weight: 70
 ---
 
 In the details of a [trial pattern](../adding-a-trial-pattern/index.md) in **HurPsyDesign**,

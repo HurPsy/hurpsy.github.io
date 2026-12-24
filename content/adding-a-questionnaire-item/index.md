@@ -1,6 +1,8 @@
 ---
 title: "Adding a questionnaire item"
 app: hurpsydesign
+subject: questionnaire-items
+weight: 20
 ---
 
 In the [Item Definitions view](../item-definitions/index.md) of **HurPsyDesign**,

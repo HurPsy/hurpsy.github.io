@@ -1,6 +1,8 @@
 ---
 title: "Adding point locators"
 app: hurpsydesign
+subject: locators
+weight: 40
 ---
 
 You add a [point locator](../point-locators/index.md) in **HurPsyDesign** by clicking on the first option, **Point locator**,

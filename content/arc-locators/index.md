@@ -1,6 +1,8 @@
 ---
 title: "Arc locators"
 app: hurpsydesign
+subject: locators
+weight: 60
 ---
 
 An **arc locator** places your stimuli on evenly spaced points

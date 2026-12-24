@@ -1,6 +1,8 @@
 ---
 title: "HTML stimuli"
 app: hurpsydesign
+subject: stimuli
+weight: 50
 ---
 
 An **HTML stimulus** shows a formatted page,

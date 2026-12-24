@@ -1,6 +1,8 @@
 ---
 title: "Check boxes"
 app: hurpsydesign
+subject: questionnaire-items
+weight: 40
 ---
 
 With a **check box**, your participants tick to say yes.

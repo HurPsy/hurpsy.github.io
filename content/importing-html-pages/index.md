@@ -1,6 +1,8 @@
 ---
 title: "Importing HTML pages"
 app: hurpsydesign
+subject: stimuli
+weight: 80
 ---
 
 Instructions which were put in HTML files can be imported into **HurPsyDesign** as [HTML stimuli](../html-stimuli/index.md)

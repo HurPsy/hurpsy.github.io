@@ -1,6 +1,8 @@
 ---
 title: "Questionnaire items"
 app: hurpsydesign
+subject: questionnaire-items
+weight: 10
 ---
 
 Questionnaire items of **HurPsyDesign** let you ask your participants questions
