@@ -12,3 +12,5 @@ It is one of the [questionnaire items](../questionnaire-items/index.md) of **Hur
 
 You can also require the tick,
 for example, to confirm that they agree to take part.
+
+You can see how to make one on the page about [adding a check box](../adding-a-check-box/index.md).

@@ -23,3 +23,5 @@ A text box can also be simpler.
 This one asks for a name, and it only requires an answer.
 
 ![The Questionnaire items list with the text box enter-name selected, and its label, answer rules and font settings in the details column.](text-box.png)
+
+You can see how to make one on the page about [adding a text box](../adding-a-text-box/index.md).

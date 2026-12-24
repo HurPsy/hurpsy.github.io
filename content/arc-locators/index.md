@@ -19,3 +19,5 @@ along a circle, or along a part of it.
 **HurPsyDesign** shows the total arc under these boxes,
 so you can see whether you have a full circle.
 The points are numbered counterclockwise from the first one.
+
+You can see how to make one on the page about [adding an arc locator](../adding-an-arc-locator/index.md).

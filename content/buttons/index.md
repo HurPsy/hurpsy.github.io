@@ -11,3 +11,5 @@ It is one of the [questionnaire items](../questionnaire-items/index.md) of **Hur
 ![The button Understood selected in the list, and its label, font and size settings in the details column.](button.png)
 
 You choose its label.
+
+You can see how to make one on the page about [adding a button](../adding-a-button/index.md).

@@ -19,3 +19,5 @@ without choosing a place for each one.
   from being too far from its nearest neighbor.
 
 If you leave a separation at 0, that limit is not used.
+
+You can see how to make one on the page about [adding a rectangle locator](../adding-a-rectangle-locator/index.md).

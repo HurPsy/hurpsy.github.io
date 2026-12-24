@@ -22,3 +22,5 @@ and the third option is still being typed.
 This list box has all its options.
 
 ![The list box favorite-color selected in the list, and its options and three display choices in the details column.](list-box.png)
+
+You can see how to make one on the page about [adding a list box](../adding-a-list-box/index.md).
