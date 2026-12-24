@@ -10,7 +10,7 @@ In **HurPsyDesign**, you can [import several images](../importing-stimuli-from-f
 
 When you select an image in the list,
 you can set its width and height [in millimeters](../sizes-in-millimeters/index.md).
-The lock between them keeps its proportions while you change its size.
+The lock between them [keeps its proportions](../resizing-with-locked-proportions/index.md) while you change its size.
 
 If your other images need the same size,
 you can [copy it to them](../copying-properties-to-others/index.md).

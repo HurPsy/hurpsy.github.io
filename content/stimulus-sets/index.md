@@ -11,6 +11,7 @@ and let **HurPsyDesign** pick from it when it builds your sessions.
 
 The [set](../sets/index.md) "Circles" holds all the circle images.
 If you add another circle later, you can add it to this set.
+You can read how to make such a set on the page about [building a stimulus set](../building-a-stimulus-set/index.md).
 
 ![The Stimulus Sets list with the set Circles selected, and its six circle images in the details column.](circles-set.png)
 

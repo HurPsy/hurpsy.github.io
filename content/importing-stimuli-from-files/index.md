@@ -4,6 +4,7 @@ app: hurpsydesign
 ---
 
 You can use the images and HTML pages you already have as stimuli in **HurPsyDesign**.
+You can also [import shape stimuli](../importing-shape-stimuli/index.md) from files.
 You [add a stimulus](../adding-a-stimulus/index.md) of the kind you need, and then you choose your files.
 If you haven't saved your experiment yet,
 the app asks you to [save it first](../saving-your-experiment-first/index.md).

@@ -11,4 +11,5 @@ This is a good choice for your instructions.
 
 You prepare the page as an HTML file,
 and then you [import it](../importing-stimuli-from-files/index.md) into **HurPsyDesign**.
-You can click the eye button to [preview your page](../previewing-a-stimulus/index.md).
+You can [change its width and height](../resizing-without-locked-proportions/index.md) independently.
+You can also click the eye button to [preview your page](../previewing-a-stimulus/index.md).

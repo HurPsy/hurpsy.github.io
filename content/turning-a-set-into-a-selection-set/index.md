@@ -1,0 +1,11 @@
+---
+title: "Turning a set into a selection set"
+app: hurpsydesign
+---
+
+In **HurPsyDesign**, you click on the **[?]** button in a set's detail panel
+to turn it into a [selection set](../selection-sets/index.md) by adding pick rules.
+
+![The details of the set LT-upright, with the tooltip of the button that turns it into a selection set.](turn-into-selection-set.png)
+
+The process is the same for [locator](../locator-sets/index.md) and [modifier sets](../modifier-sets/index.md).

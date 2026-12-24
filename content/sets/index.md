@@ -17,7 +17,8 @@ A **non-selection set** simply holds its members.
 It is also called a **collection**, and you will see this word in the app.
 Your sessions will not make any random picks from it.
 It is still the set you need first,
-because you can only make subsets from the members of a larger set.
+because you can only [make subsets](../creating-a-subset/index.md) from the members of a larger set.
+You can read how to make one on the page about [creating a set](../creating-a-set/index.md).
 
 In this picture, the set "Letters" holds all the letters of an experiment.
 The sets under it are its subsets,
@@ -26,6 +27,6 @@ and each of them holds only some of the same letters.
 ![The Stimulus Sets list with the set Letters selected and its four subsets under it, and all the letters in the details column.](letters-set.png)
 
 When you want your sessions to pick from a set,
-you turn it into a [selection set](../selection-sets/index.md).
+you [turn it](../turning-a-set-into-a-selection-set/index.md) into a [selection set](../selection-sets/index.md).
 The subsets in this picture are selection sets,
 and you can tell them by the question mark beside their names.
