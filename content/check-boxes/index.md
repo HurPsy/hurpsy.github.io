@@ -1,0 +1,12 @@
+---
+title: "Check boxes"
+app: hurpsydesign
+---
+
+With a **check box**, your participants tick to say yes.
+It is one of the [questionnaire items](../questionnaire-items/index.md) of **HurPsyDesign**.
+
+![The check box check-student selected in the list, and its label and settings in the details column.](check-box.png)
+
+You can also require the tick,
+for example, to confirm that they agree to take part.

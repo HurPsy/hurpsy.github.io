@@ -4,7 +4,7 @@ app: hurpsydesign
 ---
 
 Your participants can answer with the keys you choose.
-In **HurPsyDesign**, you add one key response for each of those keys.
+In **HurPsyDesign**, you add one [key response](../key-responses/index.md) for each of those keys.
 
 ## You add a key response
 

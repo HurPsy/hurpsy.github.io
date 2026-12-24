@@ -16,3 +16,8 @@ The text box in this picture asks for a four-digit number.
 - **Fewest characters** and **Most characters** limit the length of the answer.
 - **Numbers only** keeps them from typing anything other than digits.
   When you tick it, you can also set the **Lowest number** and the **Highest number** you accept.
+
+A text box can also be simpler.
+This one asks for a name, and it only requires an answer.
+
+![The Questionnaire items list with the text box enter-name selected, and its label, answer rules and font settings in the details column.](text-box.png)

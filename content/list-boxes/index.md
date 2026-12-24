@@ -16,3 +16,7 @@ and the third option is still being typed.
   and you can write the message they will see.
 - **Multiple picks allowed** lets them choose more than one option.
 - Under **Display**, you decide whether they see a list, check boxes or radio buttons.
+
+This list box has all its options.
+
+![The list box favorite-color selected in the list, and its options and three display choices in the details column.](list-box.png)

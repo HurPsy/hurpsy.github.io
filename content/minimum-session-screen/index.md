@@ -1,0 +1,12 @@
+---
+title: "Minimum session screen"
+app: hurpsydesign
+---
+
+With **Minimum session screen** in the [experiment details](../experiment-details/index.md) of **HurPsyDesign**,
+you choose the smallest screen your sessions will run on.
+The app then warns you about the items that don't fit on that screen.
+
+![The open Minimum session screen list, with laptop and monitor sizes and the custom size.](minimum-session-screen.png)
+
+If you don't see your screen in the list, you can choose **Custom size**.
