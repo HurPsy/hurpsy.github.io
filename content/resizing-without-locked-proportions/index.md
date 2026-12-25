@@ -7,7 +7,7 @@ weight: 120
 
 An [HTML stimulus](../html-stimuli/index.md) starts with the initial dimensions that the app gives it,
 and its aspect ratio is not locked.
-In **HurPsyDesign**, you can change its width and height independently,
+In the design app, you can change its width and height independently,
 until your page has the room it needs.
 
 ![The details of the HTML stimulus question, with the box beside the open lock left unticked between its width and height.](unlocked-proportions.png)

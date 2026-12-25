@@ -5,7 +5,7 @@ subject: selection-sets
 weight: 20
 ---
 
-In **HurPsyDesign**, you click on the **[?]** button in a set's detail panel
+In the design app, you click on the **[?]** button in a set's detail panel
 to turn it into a [selection set](../selection-sets/index.md) by adding pick rules.
 
 ![The details of the set LT-upright, with the tooltip of the button that turns it into a selection set.](turn-into-selection-set.png)

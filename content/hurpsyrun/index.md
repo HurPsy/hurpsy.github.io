@@ -1,6 +1,6 @@
 ---
 title: "HurPsyRun"
-description: "This is the app that runs your sessions and records the responses of your participants."
+description: "This is the run app, which runs your sessions and records the responses of your participants."
 layout: app
 color: "#b84a00"
 icon: Preview

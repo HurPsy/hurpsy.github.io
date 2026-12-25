@@ -5,7 +5,7 @@ subject: sessions
 weight: 40
 ---
 
-The **Structure** tab on the [session view dialog](../building-a-session/index.md) of **HurPsyDesign**
+The **Structure** tab on the [session view dialog](../building-a-session/index.md) of the design app
 reports on the number of trials based on the [trial patterns](../adding-a-trial-pattern/index.md)
 in your experiment pattern.
 

@@ -5,7 +5,7 @@ subject: patterns
 weight: 90
 ---
 
-In **HurPsyDesign**, you can follow the instructions on this tooltip
+In the design app, you can follow the instructions on this tooltip
 and copy a [trial pattern](../adding-a-trial-pattern/index.md)
 by dragging its icon while pressing the Ctrl key on the keyboard.
 

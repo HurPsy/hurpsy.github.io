@@ -5,7 +5,7 @@ subject: patterns
 weight: 130
 ---
 
-A **questionnaire trial** in **HurPsyDesign** is a [trial pattern](../adding-a-trial-pattern/index.md)
+A **questionnaire trial** in the design app is a [trial pattern](../adding-a-trial-pattern/index.md)
 which will display at least one [questionnaire item](../questionnaire-items/index.md)
 in its single questionnaire step.
 

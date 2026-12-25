@@ -5,7 +5,7 @@ subject: basics
 weight: 50
 ---
 
-When you can change a color in **HurPsyDesign**, you see a small colored box with an arrow.
+When you can change a color in the design app, you see a small colored box with an arrow.
 You click it to open a panel with three tabs,
 and you use whichever tab suits you.
 

@@ -5,7 +5,7 @@ subject: experiment-details
 weight: 30
 ---
 
-With **Minimum session screen** in the [experiment details](../experiment-details/index.md) of **HurPsyDesign**,
+With **Minimum session screen** in the [experiment details](../experiment-details/index.md) of the design app,
 you choose the smallest screen your sessions will run on.
 The app then warns you about the items that don't fit on that screen.
 

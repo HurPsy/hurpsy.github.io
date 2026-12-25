@@ -5,7 +5,7 @@ subject: patterns
 weight: 100
 ---
 
-When you [copy a trial pattern](../copying-a-trial-pattern/index.md) in **HurPsyDesign**,
+When you [copy a trial pattern](../copying-a-trial-pattern/index.md) in the design app,
 you will have saved time in having a ready-made trial pattern,
 which will have come with its complete [step pattern](../building-a-step-pattern/index.md).
 However, you will need to make some changes,

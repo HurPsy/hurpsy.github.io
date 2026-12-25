@@ -6,7 +6,7 @@ weight: 10
 ---
 
 Locators let you decide where your stimuli will appear on the screen.
-In **HurPsyDesign**, you find them all under **Locators**
+In the design app, you find them all under **Locators**
 in the [Item Definitions view](../item-definitions/index.md).
 
 ![The Item Definitions column, with a rectangle around Locators.](locators-group.png)

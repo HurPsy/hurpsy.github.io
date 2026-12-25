@@ -6,7 +6,7 @@ weight: 170
 ---
 
 If you have created and [copied](../copying-a-trial-pattern/index.md),
-[moved](../moving-a-trial-pattern/index.md) or modified trial or step patterns in **HurPsyDesign**,
+[moved](../moving-a-trial-pattern/index.md) or modified trial or step patterns in the design app,
 you may have come across [validation warnings](../validation/index.md)
 complaining about the lack of an end-of-session trial.
 Such trials are not compulsory, but they are good to have,

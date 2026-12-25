@@ -15,6 +15,6 @@ In the Colored Circles test experiment,
 > You give the coordinates in millimeters from the center of the screen.
 > X grows to the right and Y grows upward, as in school geometry.
 
-You can see how to make them in **HurPsyDesign** on the pages about
+You can see how to make them in the design app on the pages about
 [adding point locators](../adding-point-locators/index.md)
 and [modifying point locators](../modifying-point-locators/index.md).

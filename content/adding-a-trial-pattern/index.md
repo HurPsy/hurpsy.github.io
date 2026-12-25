@@ -5,7 +5,7 @@ subject: patterns
 weight: 20
 ---
 
-You build a [block pattern](../adding-a-block-pattern/index.md) in **HurPsyDesign** by adding **trial patterns**,
+You build a [block pattern](../adding-a-block-pattern/index.md) in the design app by adding **trial patterns**,
 which are, basically, blueprints describing the way the session builder must follow
 while creating session trials.
 

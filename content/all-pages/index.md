@@ -9,7 +9,7 @@ subjects:
   - id: apps
     title: "The apps"
   - id: basics
-    title: "HurPsyDesign basics"
+    title: "Design app basics"
   - id: stimuli
     main: stimuli
   - id: locators

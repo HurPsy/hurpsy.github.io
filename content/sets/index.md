@@ -6,7 +6,7 @@ weight: 10
 ---
 
 A set is a group of stimuli, modifiers or locators.
-In the [Item Definitions view](../item-definitions/index.md) of **HurPsyDesign**,
+In the [Item Definitions view](../item-definitions/index.md) of the design app,
 you can define [stimulus sets](../stimulus-sets/index.md),
 [modifier sets](../modifier-sets/index.md)
 and [locator sets](../locator-sets/index.md).

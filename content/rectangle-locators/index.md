@@ -6,7 +6,7 @@ weight: 70
 ---
 
 A **rectangle locator** places your stimuli at random points inside a rectangle.
-You can use it in **HurPsyDesign** when you want to scatter several stimuli
+You can use it in the design app when you want to scatter several stimuli
 without choosing a place for each one.
 
 ![The Locators list with a rectangle locator selected, and its center, size and separation limits in the details column.](rectangle-locator.png)

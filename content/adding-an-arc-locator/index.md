@@ -5,7 +5,7 @@ subject: locators
 weight: 65
 ---
 
-You add an [arc locator](../arc-locators/index.md) in **HurPsyDesign** by clicking on **Arc locator**
+You add an [arc locator](../arc-locators/index.md) in the design app by clicking on **Arc locator**
 in the dropdown menu of the [**Add locator** button](../adding-a-locator/index.md).
 Your new locator joins the list, and its details open on the right.
 

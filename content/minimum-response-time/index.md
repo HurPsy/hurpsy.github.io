@@ -6,7 +6,7 @@ weight: 20
 ---
 
 A response that comes too early may not be a real answer.
-With **Minimum response time (ms)** in the [experiment details](../experiment-details/index.md) of **HurPsyDesign**,
+With **Minimum response time (ms)** in the [experiment details](../experiment-details/index.md) of the design app,
 you decide how early is too early.
 
 ![The Minimum response time box, with its tooltip.](minimum-response-time.png)

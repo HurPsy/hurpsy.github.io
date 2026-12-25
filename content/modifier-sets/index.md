@@ -6,7 +6,7 @@ weight: 40
 ---
 
 A modifier set is a group of [modifiers](../adding-a-modifier/index.md).
-In **HurPsyDesign**, you can use it to keep the changes
+In the design app, you can use it to keep the changes
 that you want to make to your stimuli together.
 
 The set "text-colors" holds four color modifiers.

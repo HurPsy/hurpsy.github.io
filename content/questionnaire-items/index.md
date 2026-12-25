@@ -5,7 +5,7 @@ subject: questionnaire-items
 weight: 10
 ---
 
-Questionnaire items of **HurPsyDesign** let you ask your participants questions
+Questionnaire items of the design app let you ask your participants questions
 during the session, so you don't have to match paper forms with your records later.
 You find them all under **Questionnaire items**
 in the [Item Definitions view](../item-definitions/index.md).

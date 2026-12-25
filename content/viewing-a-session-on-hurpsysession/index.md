@@ -1,17 +1,17 @@
 ---
-title: "Viewing a session on HurPsySession"
+title: "Viewing a session on the session app"
 app: hurpsysession
 subject: sessions
 weight: 100
 ---
 
 After you [open a session package](../opening-a-session-package/index.md),
-the **HurPsySession** interface transforms into a session view
-like the [dialog](../building-a-session/index.md) that you may have seen on **HurPsyDesign**.
+the session app interface transforms into a session view
+like the [dialog](../building-a-session/index.md) that you may have seen on the design app.
 
-![The HurPsySession window with a package open. The left panel lists six sessions, the middle shows the Overview tab of the selected session, and the right panel shows the checks of the package and of this computer.](session-view.png)
+![The session app window with a package open. The left panel lists six sessions, the middle shows the Overview tab of the selected session, and the right panel shows the checks of the package and of this computer.](session-view.png)
 
-The main difference is that the session view of HurPsySession does not have
+The main difference is that the session view of the session app does not have
 the [Trials](../session-trials/index.md) tab listing the session trials in the order they will appear.
 There is no reason it should provide such a list, now that sessions will be run in their actual order.
 

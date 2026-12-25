@@ -6,7 +6,7 @@ weight: 30
 ---
 
 A **key response** stands for one key on the keyboard.
-To [set it](../choosing-a-key/index.md) in **HurPsyDesign**, you click the **Key** box and press the key you want.
+To [set it](../choosing-a-key/index.md) in the design app, you click the **Key** box and press the key you want.
 If you tick [**Any key**](../accepting-any-key/index.md),
 your participants can press whichever key they like.
 

@@ -5,7 +5,7 @@ subject: questionnaire-items
 weight: 55
 ---
 
-You add a [list box](../list-boxes/index.md) in **HurPsyDesign** by clicking on **List box**
+You add a [list box](../list-boxes/index.md) in the design app by clicking on **List box**
 in the dropdown menu that [adds questionnaire items](../adding-a-questionnaire-item/index.md).
 Your new list box joins the list, and its details open on the right.
 

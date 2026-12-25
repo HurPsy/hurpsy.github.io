@@ -5,7 +5,7 @@ subject: stimuli
 weight: 20
 ---
 
-In the [Item Definitions view](../item-definitions/index.md) of **HurPsyDesign**,
+In the [Item Definitions view](../item-definitions/index.md) of the design app,
 you click **Stimuli** and then the button with the blue plus sign.
 You pick the kind of stimulus you need from its menu.
 

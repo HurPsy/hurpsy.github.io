@@ -1,6 +1,6 @@
 ---
 title: "HurPsySession"
-description: "This is the lab app, which opens the sessions packaged together by the design app."
+description: "This is the session app, which opens the sessions packaged together by the design app."
 layout: app
 color: "#00796b"
 icon: Session

@@ -6,7 +6,7 @@ weight: 10
 ---
 
 Your experiment pattern starts with a block pattern.
-In the [Experiment Pattern view](../experiment-pattern/index.md) of **HurPsyDesign**,
+In the [Experiment Pattern view](../experiment-pattern/index.md) of the design app,
 you click the button at the top of the **Block patterns** column.
 
 ![The empty Block patterns column, with the tooltip of the button that adds a block pattern.](add-block-pattern.png)

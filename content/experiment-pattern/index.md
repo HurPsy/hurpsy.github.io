@@ -5,12 +5,12 @@ subject: basics
 weight: 20
 ---
 
-**HurPsyDesign** has two views, and you build your experiment in this one.
+The design app has two views, and you build your experiment in this one.
 In the **Experiment Pattern** view, you put your items together
 in block patterns, trial patterns and step patterns.
 In this picture, the Colored Circles test experiment is open in it.
 
-![The HurPsyDesign window with the Experiment Pattern button selected. The first column lists the block patterns, with Block-1 selected, and the second column lists the trial patterns of that block.](experiment-pattern-view.png)
+![The design app window with the Experiment Pattern button selected. The first column lists the block patterns, with Block-1 selected, and the second column lists the trial patterns of that block.](experiment-pattern-view.png)
 
 You can follow the columns from the whole experiment to its parts:
 

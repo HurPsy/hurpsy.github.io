@@ -5,7 +5,7 @@ subject: locators
 weight: 75
 ---
 
-You add a [rectangle locator](../rectangle-locators/index.md) in **HurPsyDesign** by clicking on **Rectangle locator**
+You add a [rectangle locator](../rectangle-locators/index.md) in the design app by clicking on **Rectangle locator**
 in the dropdown menu of the [**Add locator** button](../adding-a-locator/index.md).
 Your new locator joins the list, and its details open on the right.
 

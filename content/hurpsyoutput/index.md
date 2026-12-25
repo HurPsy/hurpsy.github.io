@@ -1,6 +1,6 @@
 ---
 title: "HurPsyOutput"
-description: "This is the results app, which collects the records of your runs and turns them into tables."
+description: "This is the output app, which collects the records of your runs and turns them into tables."
 layout: app
 color: "#37474f"
 icon: Table

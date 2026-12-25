@@ -5,7 +5,7 @@ subject: patterns
 weight: 40
 ---
 
-Your [trial pattern](../adding-a-trial-pattern/index.md) in **HurPsyDesign** is a blueprint
+Your [trial pattern](../adding-a-trial-pattern/index.md) in the design app is a blueprint
 for session trials with the same arrangement that you have designed.
 You can decide on how many session trials will use this blueprint
 by decrementing or incrementing its **use count**.

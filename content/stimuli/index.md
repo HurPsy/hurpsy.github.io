@@ -6,7 +6,7 @@ weight: 10
 ---
 
 Stimuli are what you show to your participants.
-In **HurPsyDesign**, you find them all under **Stimuli**
+In the design app, you find them all under **Stimuli**
 in the [Item Definitions view](../item-definitions/index.md).
 
 ![The Item Definitions column, with a rectangle around Stimuli, the first of its rows.](stimuli-group.png)

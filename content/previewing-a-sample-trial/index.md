@@ -6,7 +6,7 @@ weight: 180
 ---
 
 If you want to check on stimulus placements in a session trial before running a session,
-you just click on the preview button on the title bar of a trial pattern in **HurPsyDesign**.
+you just click on the preview button on the title bar of a trial pattern in the design app.
 Here, for example, you see the preview of the [instruction trial](../an-instruction-trial/index.md)
 which introduces the session's target pick to the unlucky participant
 who will have to sit through your experiment.

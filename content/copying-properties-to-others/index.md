@@ -6,7 +6,7 @@ weight: 130
 ---
 
 When several stimuli need the same settings, you can set them for one stimulus
-and let **HurPsyDesign** copy them to the others.
+and let the design app copy them to the others.
 You select that stimulus and click the button with the two squares,
 next to the eye button in its details column.
 

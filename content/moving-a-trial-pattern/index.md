@@ -5,7 +5,7 @@ subject: patterns
 weight: 160
 ---
 
-For fixed trial patterns in **HurPsyDesign**, the order of placement matters.
+For fixed trial patterns in the design app, the order of placement matters.
 This [questionnaire trial](../building-a-questionnaire-trial/index.md) is one of them,
 as the ticked **Fixed** checkbox in its details shows:
 it keeps its place when the other trials are shuffled.

@@ -5,7 +5,7 @@ subject: patterns
 weight: 50
 ---
 
-A [trial pattern](../adding-a-trial-pattern/index.md) in **HurPsyDesign** needs a **response period**,
+A [trial pattern](../adding-a-trial-pattern/index.md) in the design app needs a **response period**,
 if it will accept [responses](../responses/index.md) (from the keyboard, or from mouse clicks).
 
 ![The step pattern list of the trial pattern single-target-left, with the two response period markers under it and the tooltip of the start marker.](no-response-period-yet.png)

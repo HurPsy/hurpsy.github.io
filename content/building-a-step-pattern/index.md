@@ -5,7 +5,7 @@ subject: step-patterns
 weight: 20
 ---
 
-You build a [step pattern](../creating-a-step-pattern/index.md) in **HurPsyDesign**
+You build a [step pattern](../creating-a-step-pattern/index.md) in the design app
 by picking the [locators](../locators/index.md) that will tell the session builder where to put,
 
 ![The step pattern single-target-left with a card for each of the locators left, center and right, and the Locators list open next to it.](locators-on-cards.png)

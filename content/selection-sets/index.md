@@ -6,7 +6,7 @@ weight: 10
 ---
 
 With the pick rules in place, a [set](../sets/index.md) becomes a **selection set**.
-The session builder of **HurPsyDesign** will replace its name in step patterns
+The session builder of the design app will replace its name in step patterns
 with what is picked from this set,
 and change its pick for every **Use**, **Step**, **Trial** or **Block**,
 or will pick one at the beginning to use for the whole **Session**.

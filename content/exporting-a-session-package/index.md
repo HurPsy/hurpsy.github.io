@@ -5,7 +5,7 @@ subject: sessions
 weight: 80
 ---
 
-When you have completed building your experiment pattern in **HurPsyDesign**,
+When you have completed building your experiment pattern in the design app,
 verified that no [validation problems](../validation/index.md) remain,
 and your [previews](../session-preview/index.md) satisfy you
 about the distribution of set picks and the placement of stimuli,
@@ -23,13 +23,13 @@ Then you can save your package in a folder you choose.
 
 If your experiment's sessions are going to be run on computers other than the one you have designed on,
 you will need to make this package available on those computers,
-which should have the **HurPsySession** and **HurPsyRun** apps installed.
+which should have the session app and the run app installed.
 
 ## Your package is sealed
 
-HurPsyDesign seals your package with a label,
+The design app seals your package with a label,
 which lists every session file and stimulus file inside, with a kind of fingerprint for each one.
 When you [open the package](../opening-a-session-package/index.md),
-HurPsySession checks the files against that label.
+The session app checks the files against that label.
 If a file is missing, changed or added,
-HurPsySession refuses to open the package and tells you what is wrong.
+The session app refuses to open the package and tells you what is wrong.

@@ -5,7 +5,7 @@ subject: patterns
 weight: 140
 ---
 
-A [questionnaire trial](../adding-a-questionnaire-trial/index.md) in **HurPsyDesign** starts out empty;
+A [questionnaire trial](../adding-a-questionnaire-trial/index.md) in the design app starts out empty;
 it is up to you to place the [questionnaire item](../questionnaire-items/index.md) you want it to display.
 You may want to use that item's name as the label of this trial pattern.
 

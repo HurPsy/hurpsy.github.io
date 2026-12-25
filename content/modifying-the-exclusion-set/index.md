@@ -5,7 +5,7 @@ subject: exclusion-sets
 weight: 40
 ---
 
-As is the custom, you give your [exclusion set](../exclusion-sets/index.md) [a meaningful name](../renaming-by-double-clicking/index.md) in **HurPsyDesign**,
+As is the custom, you give your [exclusion set](../exclusion-sets/index.md) [a meaningful name](../renaming-by-double-clicking/index.md) in the design app,
 but other than that, you will only decide on the pick renewal frequency.
 
 ![The Stimulus Sets list with the exclusion set nonTarget selected under target, and its pick renewal and pick order in the details column.](exclusion-set-properties.png)

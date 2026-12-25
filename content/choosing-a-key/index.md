@@ -6,7 +6,7 @@ weight: 40
 ---
 
 Your participants can answer with the keys you choose.
-In **HurPsyDesign**, you add one [key response](../key-responses/index.md) for each of those keys.
+In the design app, you add one [key response](../key-responses/index.md) for each of those keys.
 
 ## You add a key response
 

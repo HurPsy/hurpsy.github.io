@@ -5,7 +5,7 @@ subject: stimuli
 weight: 80
 ---
 
-Instructions which were put in HTML files can be imported into **HurPsyDesign** as [HTML stimuli](../html-stimuli/index.md)
+Instructions which were put in HTML files can be imported into the design app as [HTML stimuli](../html-stimuli/index.md)
 and used in questionnaire or run trials where those instructions should be displayed.
 You [add a stimulus](../adding-a-stimulus/index.md) of the HTML kind, and then you choose your files.
 

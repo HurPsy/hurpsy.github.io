@@ -5,7 +5,7 @@ subject: selection-sets
 weight: 60
 ---
 
-Once you click on **Done** to [create the set picker](../choosing-set-picker-members/index.md) in **HurPsyDesign**,
+Once you click on **Done** to [create the set picker](../choosing-set-picker-members/index.md) in the design app,
 your first task will be to give the set picker a meaningful name.
 *You don't have to [rename it](../renaming-by-double-clicking/index.md), but a meaningful name will definitely help you.*
 

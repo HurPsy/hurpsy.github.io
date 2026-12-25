@@ -6,7 +6,7 @@ weight: 60
 ---
 
 A **text box** lets your participants type their answers.
-In **HurPsyDesign**, you can also decide which answers it accepts.
+In the design app, you can also decide which answers it accepts.
 The text box in this picture asks for a four-digit number.
 
 ![The text box enter-number in the Questionnaire items list, and its label, placeholder, message and answer limits in the details column.](text-box-for-a-number.png)

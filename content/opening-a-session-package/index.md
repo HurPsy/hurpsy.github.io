@@ -6,10 +6,10 @@ weight: 90
 ---
 
 You, or your colleagues who will supervise session runs,
-will open your [session package](../exporting-a-session-package/index.md) in the **HurPsySession** app,
+will open your [session package](../exporting-a-session-package/index.md) in the session app,
 which starts with this extremely plain interface.
 
-![The HurPsySession window before a package is opened, with three menus at the top and the Open Package button in the middle.](hurpsysession-start.png)
+![The session app window before a package is opened, with three menus at the top and the Open Package button in the middle.](hurpsysession-start.png)
 
 The only button in the middle of this plain interface, **Open Package...**,
 brings up the file open dialog shown below.

@@ -5,7 +5,7 @@ subject: basics
 weight: 30
 ---
 
-When you add stimuli from your own files, **HurPsyDesign** copies those files
+When you add stimuli from your own files, the design app copies those files
 into the folder of your experiment.
 If you haven't saved your experiment yet, the app asks you to save it first.
 

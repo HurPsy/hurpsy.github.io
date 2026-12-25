@@ -5,7 +5,7 @@ subject: patterns
 weight: 110
 ---
 
-After you [modify a copied pattern](../modifying-copied-patterns/index.md) in **HurPsyDesign**,
+After you [modify a copied pattern](../modifying-copied-patterns/index.md) in the design app,
 check the details panels, just in case,
 to ensure that the normally hidden properties are set right for the new pattern.
 

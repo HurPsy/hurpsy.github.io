@@ -5,7 +5,7 @@ subject: sessions
 weight: 30
 ---
 
-The first tab on the [session view dialog](../building-a-session/index.md) of **HurPsyDesign** is **Overview**,
+The first tab on the [session view dialog](../building-a-session/index.md) of the design app is **Overview**,
 which lists the number of blocks, trials and stimuli,
 and specifies the [minimum screen size](../minimum-session-screen/index.md) planned for session runs.
 It also shows the picks from [selection sets](../selection-sets/index.md)

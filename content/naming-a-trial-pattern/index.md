@@ -5,7 +5,7 @@ subject: patterns
 weight: 30
 ---
 
-A [trial pattern](../adding-a-trial-pattern/index.md) in **HurPsyDesign** is a blueprint,
+A [trial pattern](../adding-a-trial-pattern/index.md) in the design app is a blueprint,
 in the sense that it tells the session what to put, and where to put it.
 It should work the same way for you.
 So, you had better [give it a name](../renaming-by-double-clicking/index.md)

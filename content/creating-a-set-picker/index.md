@@ -5,7 +5,7 @@ subject: selection-sets
 weight: 40
 ---
 
-[Selection sets](../selection-sets/index.md) come with an extra **[?]** symbol on their item rows in **HurPsyDesign**.
+[Selection sets](../selection-sets/index.md) come with an extra **[?]** symbol on their item rows in the design app.
 Here, you now have four sets of shape pairs containing the same forms of L and T shapes.
 
 ![The Stimulus Sets list with the set LT-shapes and its four selection sets, and the tooltip of the Set picker button.](set-picker-button.png)

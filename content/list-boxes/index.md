@@ -6,7 +6,7 @@ weight: 50
 ---
 
 A **list box** lets your participants pick from the options you write.
-In this picture of **HurPsyDesign**, the list is not complete yet,
+In this picture of the design app, the list is not complete yet,
 and the third option is still being typed.
 
 ![The list box education-level selected in the Questionnaire items list, and its first three options, message and display choices in the details column.](list-box-options.png)

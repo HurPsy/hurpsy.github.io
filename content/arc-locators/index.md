@@ -16,7 +16,7 @@ along a circle, or along a part of it.
 - **Points** sets how many points there are.
 - **Slice angle** sets the angle between neighboring points.
 
-**HurPsyDesign** shows the total arc under these boxes,
+The design app shows the total arc under these boxes,
 so you can see whether you have a full circle.
 The points are numbered counterclockwise from the first one.
 

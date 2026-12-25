@@ -5,7 +5,7 @@ subject: basics
 weight: 40
 ---
 
-**HurPsyDesign** gives some new items a temporary name.
+The design app gives some new items a temporary name.
 You can double-click it and type a name that you will remember.
 
 ![A new point locator being renamed in the Locators list, with a tooltip that says to double-click the name to rename it.](rename-locator.png)

@@ -5,7 +5,7 @@ subject: basics
 weight: 70
 ---
 
-While your experiment is still incomplete, **HurPsyDesign** can tell you what is missing.
+While your experiment is still incomplete, the design app can tell you what is missing.
 You see what it finds in the **Validation** panel.
 
 ## You see what you must fix

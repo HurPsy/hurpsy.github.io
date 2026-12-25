@@ -5,12 +5,12 @@ subject: basics
 weight: 10
 ---
 
-**HurPsyDesign** has two views, and you start your design in this one.
+The design app has two views, and you start your design in this one.
 In the **Item Definitions** view, you define everything
 that you will use in your experiment pattern.
 In this picture, the Colored Circles test experiment is open in it.
 
-![The HurPsyDesign window with the Item Definitions button selected. A single column lists the kinds of item definitions, from Stimuli down to Questionnaire items, each with its icon and a count.](item-definitions-view.png)
+![The design app window with the Item Definitions button selected. A single column lists the kinds of item definitions, from Stimuli down to Questionnaire items, each with its icon and a count.](item-definitions-view.png)
 
 Each row is one kind of item,
 and the number beside it tells you how many of them you have.

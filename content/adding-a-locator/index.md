@@ -5,7 +5,7 @@ subject: locators
 weight: 20
 ---
 
-In the [Item Definitions view](../item-definitions/index.md) of **HurPsyDesign**,
+In the [Item Definitions view](../item-definitions/index.md) of the design app,
 you click **Locators** and then the button with the blue plus sign.
 You pick the kind of locator you need from its menu.
 

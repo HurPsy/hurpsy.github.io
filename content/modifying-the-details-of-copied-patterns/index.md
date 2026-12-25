@@ -5,7 +5,7 @@ subject: patterns
 weight: 120
 ---
 
-In **HurPsyDesign**, certain configuration changes will require you to modify some details
+In the design app, certain configuration changes will require you to modify some details
 of your [copied patterns](../copying-a-trial-pattern/index.md).
 For example, you will need to change the [correct response](../specifying-correct-responses/index.md) choices
 after you decide that the pattern you copied should show two copies of the target pick.

@@ -5,7 +5,7 @@ subject: durations
 weight: 40
 ---
 
-In **HurPsyDesign**, a step can stay on the screen until your participant responds.
+In the design app, a step can stay on the screen until your participant responds.
 When you set the duration to 0 in a [duration definition](../duration-definitions/index.md),
 the step has no time limit and waits for a [response](../responses/index.md).
 

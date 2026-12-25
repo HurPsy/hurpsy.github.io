@@ -5,9 +5,9 @@ subject: sessions
 weight: 20
 ---
 
-The choices of this menu in **HurPsyDesign** will let you
+The choices of this menu in the design app will let you
 [build temporary sessions](../building-a-session/index.md) to preview,
 and [export session packages](../exporting-a-session-package/index.md)
-to be opened and run from **HurPsySession**.
+to be opened and run from the session app.
 
 ![The open Session menu, with the options Build Sessions and Export Session Package.](session-menu.png)

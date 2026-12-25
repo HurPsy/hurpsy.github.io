@@ -6,7 +6,7 @@ weight: 150
 ---
 
 If the [locators](../locators/index.md) that will place your stimuli
-won't do well with your [questionnaire items](../questionnaire-items/index.md) in **HurPsyDesign**,
+won't do well with your [questionnaire items](../questionnaire-items/index.md) in the design app,
 you should create some dedicated locators for your questionnaire items and buttons.
 Then you pick your items and buttons from the right panel, like other stimuli,
 and place them in your locators' cards.

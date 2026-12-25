@@ -6,7 +6,7 @@ weight: 30
 ---
 
 An **image stimulus** shows a picture from one of your own files.
-In **HurPsyDesign**, you can [import several images](../importing-images/index.md) at once.
+In the design app, you can [import several images](../importing-images/index.md) at once.
 
 ![The Stimuli list with the image stimulus yellow selected, and its width and height in the details column on the right.](image-stimulus.png)
 

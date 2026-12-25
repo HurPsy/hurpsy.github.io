@@ -5,7 +5,7 @@ subject: questionnaire-items
 weight: 35
 ---
 
-You add a [button](../buttons/index.md) in **HurPsyDesign** by clicking on **Button**
+You add a [button](../buttons/index.md) in the design app by clicking on **Button**
 in the dropdown menu that [adds questionnaire items](../adding-a-questionnaire-item/index.md).
 Your new button joins the list, and its details open on the right.
 

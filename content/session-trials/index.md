@@ -5,7 +5,7 @@ subject: sessions
 weight: 60
 ---
 
-The **Trials** tab of the [session view dialog](../building-a-session/index.md) of **HurPsyDesign**
+The **Trials** tab of the [session view dialog](../building-a-session/index.md) of the design app
 shows the session trials in the order they would appear in an actual run.
 It will show which [pattern](../adding-a-trial-pattern/index.md) a trial was based on
 and which response it would accept as the [correct one](../specifying-correct-responses/index.md).

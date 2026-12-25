@@ -8,7 +8,7 @@ weight: 70
 You [add your modifiers](../adding-a-modifier/index.md) first,
 because a new set is made from the items you already have.
 
-In the [Item Definitions view](../item-definitions/index.md) of **HurPsyDesign**,
+In the [Item Definitions view](../item-definitions/index.md) of the design app,
 you click **Modifier Sets** and then the **New set** button,
 as you do when you [create any other set](../creating-a-set/index.md).
 You type a name for the set, tick the modifiers it will hold,

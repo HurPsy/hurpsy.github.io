@@ -5,7 +5,7 @@ subject: sets
 weight: 90
 ---
 
-When you want to [create a subset](../creating-a-subset/index.md) in **HurPsyDesign**,
+When you want to [create a subset](../creating-a-subset/index.md) in the design app,
 all the members of the parent set will be listed for you to select the ones you want.
 
 ![The New subset panel of the set LT-shapes with the name LT-inverted typed in, and the two inverted shapes selected among its members.](handpicked-members.png)

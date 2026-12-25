@@ -8,7 +8,7 @@ weight: 50
 You create every kind of [set](../sets/index.md) in the same way,
 whether it will hold stimuli, locators or modifiers.
 
-In the [Item Definitions view](../item-definitions/index.md) of **HurPsyDesign**,
+In the [Item Definitions view](../item-definitions/index.md) of the design app,
 you click **Stimulus Sets**, **Locator Sets** or **Modifier Sets**,
 and then the **New set** button, which shows a blue dot between two brackets.
 

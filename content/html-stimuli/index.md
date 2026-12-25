@@ -13,6 +13,6 @@ which you can display in [an instruction trial](../an-instruction-trial/index.md
 ![The preview of an HTML page of instructions, with a heading, bold text and a picture of a number key.](html-stimulus-preview.png)
 
 You prepare the page as an HTML file,
-and then you [import it](../importing-html-pages/index.md) into **HurPsyDesign**.
+and then you [import it](../importing-html-pages/index.md) into the design app.
 You can [change its width and height](../resizing-without-locked-proportions/index.md) independently.
 You can also click the eye button to [preview your page](../previewing-a-stimulus/index.md).

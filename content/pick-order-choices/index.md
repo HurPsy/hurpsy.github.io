@@ -5,7 +5,7 @@ subject: selection-sets
 weight: 30
 ---
 
-The pick order is one of the pick rules of a [selection set](../selection-sets/index.md) in **HurPsyDesign**.
+The pick order is one of the pick rules of a [selection set](../selection-sets/index.md) in the design app.
 
 ![The open Pick order list, with the choices Random, Random, each once and Pick-in-Order.](pick-order-list.png)
 

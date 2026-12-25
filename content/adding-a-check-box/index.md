@@ -5,7 +5,7 @@ subject: questionnaire-items
 weight: 45
 ---
 
-You add a [check box](../check-boxes/index.md) in **HurPsyDesign** by clicking on **Check box**
+You add a [check box](../check-boxes/index.md) in the design app by clicking on **Check box**
 in the dropdown menu that [adds questionnaire items](../adding-a-questionnaire-item/index.md).
 Your new check box joins the list, and its details open on the right.
 

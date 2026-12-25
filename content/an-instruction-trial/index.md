@@ -5,7 +5,7 @@ subject: patterns
 weight: 155
 ---
 
-An instruction trial in **HurPsyDesign** is a [questionnaire trial](../adding-a-questionnaire-trial/index.md)
+An instruction trial in the design app is a [questionnaire trial](../adding-a-questionnaire-trial/index.md)
 which will display instructions in its single step.
 Instructions will be displayed as they appear in the [HTML stimulus](../html-stimuli/index.md) which has them.
 

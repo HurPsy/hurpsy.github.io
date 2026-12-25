@@ -5,7 +5,7 @@ subject: sessions
 weight: 50
 ---
 
-The **Stimuli** tab on the [session view dialog](../building-a-session/index.md) of **HurPsyDesign**
+The **Stimuli** tab on the [session view dialog](../building-a-session/index.md) of the design app
 tabulates the number of times the [stimuli](../stimuli/index.md) from your experiment pattern
 appear in this session.
 

@@ -5,7 +5,7 @@ subject: basics
 weight: 60
 ---
 
-In **HurPsyDesign**, you set sizes in millimeters,
+In the design app, you set sizes in millimeters,
 so you decide how large a stimulus will really be on the screen.
 This is true for the width and height of an [image](../image-stimuli/index.md)
 and for the font size of a [text](../text-stimuli/index.md).

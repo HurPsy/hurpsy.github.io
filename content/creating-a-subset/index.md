@@ -5,7 +5,7 @@ subject: sets
 weight: 80
 ---
 
-In **HurPsyDesign**, you just click on the minor button **[ · ]** on a parent [collection](../sets/index.md)
+In the design app, you just click on the minor button **[ · ]** on a parent [collection](../sets/index.md)
 to create a separate subset from it.
 
 ![The Stimulus Sets list with the set LT-shapes selected, and the tooltip of the button at the end of its row.](make-subset-button.png)

@@ -5,7 +5,7 @@ subject: durations
 weight: 30
 ---
 
-In **HurPsyDesign**, you can let the duration of a step change randomly within a range.
+In the design app, you can let the duration of a step change randomly within a range.
 When you click the button with the two-way arrow in a [duration definition](../duration-definitions/index.md),
 you can add an upper limit.
 Each step then gets a random duration between the two limits,

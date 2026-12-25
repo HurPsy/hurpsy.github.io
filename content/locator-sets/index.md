@@ -6,7 +6,7 @@ weight: 30
 ---
 
 A locator set is a group of [locators](../locators/index.md).
-In **HurPsyDesign**, you can use it to group the places
+In the design app, you can use it to group the places
 where your stimuli will appear.
 
 The set "Circle points" holds all the points of a circle.

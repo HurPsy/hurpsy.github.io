@@ -6,7 +6,7 @@ weight: 10
 ---
 
 Some settings belong to your whole experiment.
-You find them in **HurPsyDesign** when you click **Experiment details**
+You find them in the design app when you click **Experiment details**
 on the left side of the window.
 
 - With the [minimum response time](../minimum-response-time/index.md),

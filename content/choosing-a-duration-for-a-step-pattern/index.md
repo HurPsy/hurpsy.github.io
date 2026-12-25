@@ -5,7 +5,7 @@ subject: step-patterns
 weight: 30
 ---
 
-Once you have [built your step pattern](../building-a-step-pattern/index.md) in **HurPsyDesign**,
+Once you have [built your step pattern](../building-a-step-pattern/index.md) in the design app,
 you choose a [duration definition](../duration-definitions/index.md) you had defined in the block details.
 
 ![The open details of the step pattern single-target-left, with the list of duration definitions dropped down from the Duration box.](duration-list.png)

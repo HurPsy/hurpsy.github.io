@@ -5,7 +5,7 @@ subject: sessions
 weight: 70
 ---
 
-This button on the [session view dialog](../building-a-session/index.md) of **HurPsyDesign**
+This button on the [session view dialog](../building-a-session/index.md) of the design app
 will let you preview the session you are viewing,
 or just the particular trial or step which you have selected at the time.
 

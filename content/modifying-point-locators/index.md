@@ -5,7 +5,7 @@ subject: locators
 weight: 50
 ---
 
-You give your [point locators](../adding-point-locators/index.md) in **HurPsyDesign**
+You give your [point locators](../adding-point-locators/index.md) in the design app
 [a name](../renaming-by-double-clicking/index.md), another name, then a new name.
 Then you specify [coordinates](../point-locators/index.md) for the points they represent.
 

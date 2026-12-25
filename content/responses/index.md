@@ -6,7 +6,7 @@ weight: 10
 ---
 
 Responses are what you expect from your participants.
-In **HurPsyDesign**, you find them all under **Responses**
+In the design app, you find them all under **Responses**
 in the [Item Definitions view](../item-definitions/index.md).
 
 ![The Item Definitions column, with a rectangle around Responses.](responses-group.png)

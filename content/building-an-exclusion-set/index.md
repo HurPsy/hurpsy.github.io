@@ -5,7 +5,7 @@ subject: exclusion-sets
 weight: 30
 ---
 
-The operation button you clicked in **HurPsyDesign** to [create an exclusion set](../creating-an-exclusion-set/index.md)
+The operation button you clicked in the design app to [create an exclusion set](../creating-an-exclusion-set/index.md)
 is the one which can also create a "difference set",
 from a parent set you click on and a subset of it you click on in the next step.
 

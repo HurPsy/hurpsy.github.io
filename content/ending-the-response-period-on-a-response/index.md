@@ -5,7 +5,7 @@ subject: patterns
 weight: 60
 ---
 
-This checkbox in the details of a [trial pattern](../adding-a-trial-pattern/index.md) in **HurPsyDesign**
+This checkbox in the details of a [trial pattern](../adding-a-trial-pattern/index.md) in the design app
 will probably come preselected.
 It means that the [response period](../specifying-the-response-period/index.md) of a trial
 based on this trial pattern will end

@@ -7,7 +7,7 @@ weight: 20
 
 With stimulus sets, you don't have to choose every stimulus yourself.
 You group your stimuli, use the name of the group in your patterns,
-and let **HurPsyDesign** pick from it when it builds your sessions.
+and let the design app pick from it when it builds your sessions.
 
 ## A stimulus set is a group of stimuli
 

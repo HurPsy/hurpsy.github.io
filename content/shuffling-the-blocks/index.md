@@ -5,7 +5,7 @@ subject: experiment-details
 weight: 40
 ---
 
-When you tick **Shuffle blocks** in the [experiment details](../experiment-details/index.md) of **HurPsyDesign**,
+When you tick **Shuffle blocks** in the [experiment details](../experiment-details/index.md) of the design app,
 the blocks come in a different order in each session.
 
 ![The Shuffle blocks check box, with its tooltip.](shuffle-blocks.png)

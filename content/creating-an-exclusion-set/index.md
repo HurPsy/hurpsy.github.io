@@ -5,7 +5,7 @@ subject: exclusion-sets
 weight: 20
 ---
 
-When you [create a selection set](../turning-a-set-into-a-selection-set/index.md) to pick from in **HurPsyDesign**,
+When you [create a selection set](../turning-a-set-into-a-selection-set/index.md) to pick from in the design app,
 its name will substitute for the member the session builder picks from the set.
 In the case of this **target** set containing all members of its parent collection **Circles**,
 the name represents the one picked for the whole session.
