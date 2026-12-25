@@ -9,14 +9,17 @@ This button on the [session view dialog](../building-a-session/index.md) of **Hu
 will let you preview the session you are viewing,
 or just the particular trial or step which you have selected at the time.
 
-![The preview button of the session view dialog with its menu open, which lists Click run and Speed run.](preview-menu.png)
+![The preview button of the session view dialog with its menu open, which lists Click run, Speed run and Robot run, with the tooltip of Robot run showing.](preview-menu.png)
 
-Its dropdown menu comes with two options:
+Its dropdown menu comes with three options:
 
 - **Click run** will let you click anywhere on the screen to proceed from one step to the next.
 - **Speed run** will let you preview the steps passively, like viewing a slideshow.
+- **Robot run** will start a playback of a noninteractive run,
+  with almost the same step durations.
 
-You can close the preview with the Escape key.
+You can close any of the previews with the Escape key.
+You can pause a robot run preview by pressing the spacebar.
 
 ![The preview of a single step, with T and L shapes in different orientations scattered around the middle of a gray screen.](step-preview.png)
 
