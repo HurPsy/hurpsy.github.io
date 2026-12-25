@@ -30,3 +30,6 @@ or a [questionnaire item](../adding-a-questionnaire-item/index.md).
 
 Once you have your items, you can put them together
 in the [Experiment Pattern view](../experiment-pattern/index.md).
+
+If you no longer need some of your items, you can [delete them](../deleting-items/index.md).
+You can also [import items](../importing-items-from-an-experiment-file/index.md) from another experiment file.

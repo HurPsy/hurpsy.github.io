@@ -13,3 +13,5 @@ to add as many point locators as you need.
 ![The Locators list with three new point locators, and the tooltip of the plus button next to Point locators.](add-point-locators.png)
 
 You can then [change their names and coordinates](../modifying-point-locators/index.md).
+
+If you need many of them, you can [import their coordinates](../importing-point-locators/index.md) from a text file.

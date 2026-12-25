@@ -15,3 +15,5 @@ you click **Modifiers** and then the button with the blue plus sign.
   For a color modifier, you [choose the color](../choosing-a-color/index.md) in its details.
 - **Backdrop** puts another visual stimulus underneath it.
 - **Overlay** puts another visual stimulus on top of it.
+
+If you need many colors, you can [import them](../importing-colors/index.md) from a text file.

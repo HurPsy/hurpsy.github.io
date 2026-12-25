@@ -15,4 +15,5 @@ After you click **OK**, you choose a folder and a name for your experiment file.
 
 ![The save window with the name of the new experiment file in the File name box.](save-experiment.png)
 
-You can then continue with [importing your stimuli](../importing-stimuli-from-files/index.md).
+You can then continue with [importing your stimuli](../importing-stimuli-from-files/index.md)
+or [importing items from another experiment file](../importing-items-from-an-experiment-file/index.md).

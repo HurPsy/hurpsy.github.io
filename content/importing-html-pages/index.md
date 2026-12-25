@@ -12,3 +12,6 @@ You [add a stimulus](../adding-a-stimulus/index.md) of the HTML kind, and then y
 ![The file window with five HTML files of instructions selected.](import-html-pages.png)
 
 Each file becomes a stimulus with the name of the file.
+
+If your instructions are in a plain text file,
+you can [make an HTML page from it](../importing-html-pages-from-text/index.md).

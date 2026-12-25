@@ -19,3 +19,6 @@ You can import three kinds of files:
 Each file becomes a stimulus with the name of the file.
 If your new stimuli need the same size,
 you can set it for one of them and [copy it to the others](../copying-properties-to-others/index.md).
+
+You can also [import text stimuli](../importing-text-stimuli/index.md)
+and [HTML pages from text](../importing-html-pages-from-text/index.md) with the **Import** menu.

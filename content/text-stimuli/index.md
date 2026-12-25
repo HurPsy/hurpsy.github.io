@@ -18,3 +18,5 @@ You can click the eye button to [preview your text](../previewing-a-stimulus/ind
 
 When your message needs headings or several paragraphs,
 you can use an [HTML stimulus](../html-stimuli/index.md) instead.
+
+If you need many text stimuli, you can [import them](../importing-text-stimuli/index.md) from a text file.

@@ -31,3 +31,5 @@ and see [what is still missing](../validation/index.md) in it.
 
 You can go back to the [Item Definitions view](../item-definitions/index.md)
 whenever you need another stimulus, locator or response.
+
+You can also [delete the patterns](../deleting-items/index.md) you no longer need.
