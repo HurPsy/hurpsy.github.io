@@ -31,3 +31,5 @@ You can define three kinds of durations:
 - A step can [wait for a response](../waiting-for-a-response/index.md) without a time limit.
 - A [fixed duration](../fixed-durations/index.md) is the same for every step that uses it.
 - A [random duration](../random-durations/index.md) changes from step to step within a range.
+
+You can choose the duration that new definitions start with in the [library settings](../library-settings/index.md).

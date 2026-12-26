@@ -22,3 +22,5 @@ you can set it for one of them and [copy it to the others](../copying-properties
 
 You can also [import text stimuli](../importing-text-stimuli/index.md)
 and [HTML pages from text](../importing-html-pages-from-text/index.md) with the **Import** menu.
+
+You can choose the size your new stimuli start with in the [library settings](../library-settings/index.md).

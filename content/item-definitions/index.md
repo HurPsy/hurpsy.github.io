@@ -33,3 +33,5 @@ in the [Experiment Pattern view](../experiment-pattern/index.md).
 
 If you no longer need some of your items, you can [delete them](../deleting-items/index.md).
 You can also [import items](../importing-items-from-an-experiment-file/index.md) from another experiment file.
+
+You can choose the values your new items start with in the [settings panel](../design-app-settings/index.md).

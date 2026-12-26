@@ -14,10 +14,8 @@ which would guarantee the same number of pixels per millimeter.
 
 To determine the pixel density of your monitor, you will need to click one of these buttons:
 
-- The **Calibrate screen...** button is on the settings panel of the design app.
+- The **Calibrate screen...** button is on the [settings panel](../display-settings/index.md) of the design app.
 - The **Calibrate...** button is on the [settings dialog](../session-app-settings/index.md) of the session app.
-
-![The settings panel of the design app, with the Calibrate screen button at the bottom and its tooltip.](calibrate-screen-button.png)
 
 Then you follow the on-screen instructions.
 
