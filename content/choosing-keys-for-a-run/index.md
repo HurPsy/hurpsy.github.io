@@ -20,6 +20,16 @@ this dialog comes up.
 To change one of the session's keys, you click its button and press the key you want.
 Each response needs a key of its own, so you can't choose the same key twice.
 
+It is up to the person supervising the session to change the keys.
+You should do it only when the designer's keys are in rather different places
+on the keyboard of the session computer, or when they are missing from it.
+
+> [!INFO] The Ctrl keys are only an example
+> The picture shows the Shift keys replaced by the Ctrl keys, just to show you how a change looks.
+> In a real session, the Ctrl keys would not be a good replacement for the Shift keys.
+> Some keyboards don't have a Ctrl key on both sides,
+> and the Ctrl keys may be smaller than the Shift keys, so they are harder to find without looking.
+
 Your choice doesn't change the session itself.
 The new key only takes the place of the designer's key,
 and pressing it counts as the same response.
