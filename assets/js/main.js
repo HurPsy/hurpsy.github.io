@@ -122,15 +122,18 @@ if (points) {
   // It counts with the heights that the panels will have after their lists have finished sliding.
   const placeOf = (chosen) => {
     const sheetTop = sheet.getBoundingClientRect().top + scrollY;
-    const space = parseFloat(getComputedStyle(sheet).paddingTop);
+    const { paddingTop, paddingBottom } = getComputedStyle(sheet);
+    const space = parseFloat(paddingTop);
+    // This is the room that the style sheet keeps free above a panel, so that the "All pages" button doesn't cover it.
+    const room = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 16;
     const gap = parseFloat(getComputedStyle(points).rowGap);
     const heights = panels.map((panel, i) => {
       const fold = panel.querySelector(".fold");
       return panel.offsetHeight - fold.offsetHeight + (i === chosen ? fold.firstElementChild.scrollHeight : 0);
     });
     const sum = (list) => list.reduce((total, height) => total + height + gap, 0);
-    if (sum(heights) - gap + 2 * space <= innerHeight + 1) return sheetTop;
-    return sheetTop + space + sum(heights.slice(0, chosen)) - 16;
+    if (sum(heights) - gap + space + parseFloat(paddingBottom) <= innerHeight + 1) return sheetTop;
+    return sheetTop + space + sum(heights.slice(0, chosen)) - room;
   };
 
   jumpWith((step) => {

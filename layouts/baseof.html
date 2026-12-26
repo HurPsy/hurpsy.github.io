@@ -20,6 +20,13 @@
 {{ with $app.Params.link_color }}{{ $colors = $colors | append (printf "--link: %s" .) }}{{ end }}
 {{ with $app.Params.panel_step }}{{ $colors = $colors | append (printf "--step: %s" .) }}{{ end }}
 <body{{ with $colors }} style="{{ delimit . "; " | safeCSS }}"{{ end }}>
+  {{- /* This button stays at the same place of the window on every page. On the "All pages" page itself, it leads nowhere. */ -}}
+  {{ $index := site.GetPage "/all-pages" }}
+  {{ if eq .RelPermalink $index.RelPermalink }}
+  <span class="to-index" aria-current="page">{{ $index.Title }}</span>
+  {{ else }}
+  <a class="to-index way" href="{{ $index.RelPermalink }}">{{ $index.Title }}<span class="diamond"></span></a>
+  {{ end }}
   {{ block "main" . }}{{ end }}
   <footer class="site-footer">HurPsy, by Hürol Aslan</footer>
   {{ if .Store.Get "hasMermaid" }}
