@@ -3,21 +3,83 @@ document.querySelector(".pause")?.addEventListener("click", event => {
   event.target.textContent = document.body.classList.toggle("paused") ? "Move" : "Pause";
 });
 
-// These arrows move the slideshow of app cards, and each one fades when there is no card left on its side.
+// These arrows move the slideshow of app cards, by a click or when a mouse pointer rests on them for a moment.
+// Each one disappears when there is no card left on its side.
 const cards = document.querySelector(".cards");
 if (cards) {
-  const buttons = document.querySelectorAll(".arrows button");
+  const buttons = [...document.querySelectorAll(".arrow")];
+  const move = (button) => {
+    const [first, second] = cards.children;
+    cards.scrollBy({ left: button.dataset.step * (second.offsetLeft - first.offsetLeft) });
+  };
+  for (const button of buttons) {
+    let timer, visited = false, movedAt = -Infinity;
+    const leave = () => { visited = false; clearTimeout(timer); };
+    button.addEventListener("pointermove", (event) => {
+      // The page can also slide under a pointer that stands still, and that doesn't count.
+      if (visited || event.pointerType !== "mouse" || (!event.movementX && !event.movementY)) return;
+      // The pointer moves one card only, until it leaves the arrow and comes back.
+      visited = true;
+      timer = setTimeout(() => { movedAt = performance.now(); move(button); }, 120);
+    });
+    button.addEventListener("pointerleave", leave);
+    button.addEventListener("click", () => {
+      clearTimeout(timer);
+      // Someone who came to click may find that the pointer has just moved the card, so that click doesn't move another.
+      if (performance.now() - movedAt > 700) move(button);
+    });
+    // A button that disappears under the pointer doesn't notice when the pointer leaves.
+    button.addEventListener("rest", leave);
+  }
   const update = () => {
     buttons[0].disabled = cards.scrollLeft < 5;
     buttons[1].disabled = cards.scrollLeft > cards.scrollWidth - cards.clientWidth - 5;
+    for (const button of buttons) if (button.disabled) button.dispatchEvent(new Event("rest"));
   };
-  buttons.forEach(button => button.addEventListener("click", () => {
-    const [first, second] = cards.children;
-    cards.scrollBy({ left: button.dataset.step * (second.offsetLeft - first.offsetLeft), behavior: "smooth" });
-  }));
   cards.addEventListener("scroll", update);
   addEventListener("resize", update);
   update();
+}
+
+// On the home page, one turn of the mouse wheel or one key press moves to the next full screen.
+// Touch screens get the same from the style sheet. A section taller than the window scrolls as usual until its end.
+const screens = [...document.querySelectorAll(".screen")];
+if (screens.length) {
+  let moving = false, locked = false, lastWheel = 0;
+
+  // This function starts a jump and tells whether there was one to make.
+  const jump = (step) => {
+    const here = scrollY;
+    const end = document.documentElement.scrollHeight - innerHeight;
+    const tops = screens.map((screen) => Math.min(screen.getBoundingClientRect().top + here, end));
+    const current = tops.findLastIndex((top) => top <= here + 5);
+    const bottom = screens[current].getBoundingClientRect().bottom;
+    if (!screens[current + step]) return false;
+    // A section that is only a little taller than the window doesn't hold the jump back.
+    const spare = 0.15 * innerHeight;
+    if (step > 0 ? bottom > innerHeight + spare : here > tops[current] + spare) return false;
+    moving = true;
+    setTimeout(() => { moving = false; }, 700);
+    scrollTo({ top: tops[current + step] });
+    return true;
+  };
+
+  addEventListener("wheel", (event) => {
+    if (event.ctrlKey || event.shiftKey || Math.abs(event.deltaX) >= Math.abs(event.deltaY)) return;
+    // A touchpad keeps sending wheel events after the fingers stop, and they all belong to the same jump.
+    const quiet = event.timeStamp - lastWheel > 150;
+    lastWheel = event.timeStamp;
+    if (locked && (moving || !quiet)) return event.preventDefault();
+    locked = jump(Math.sign(event.deltaY));
+    if (locked) event.preventDefault();
+  }, { passive: false });
+
+  addEventListener("keydown", (event) => {
+    if (event.ctrlKey || event.altKey || event.metaKey) return;
+    if (event.key === " " && event.target.closest("a, button")) return;
+    const step = { ArrowDown: 1, PageDown: 1, " ": event.shiftKey ? -1 : 1, ArrowUp: -1, PageUp: -1 }[event.key];
+    if (step && (moving || jump(step))) event.preventDefault();
+  });
 }
 
 // The square buttons on the apps' pages and on the "All pages" page slide lists open and closed.

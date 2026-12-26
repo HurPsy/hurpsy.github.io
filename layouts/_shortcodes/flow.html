@@ -1,0 +1,28 @@
+{{- /* This chart shows how the work passes from app to app. The names, colors and icons come from the apps' own pages. */ -}}
+{{ $design := site.GetPage "/hurpsydesign" }}
+{{ $session := site.GetPage "/hurpsysession" }}
+{{ $run := site.GetPage "/hurpsyrun" }}
+{{ $output := site.GetPage "/hurpsyoutput" }}
+<div class="flow" role="img" aria-label="A chart of how the four apps work together. HurPsyDesign sends session packages to HurPsySession. HurPsySession gives sessions to HurPsyRun and gets run records back. HurPsyOutput collects the run outputs from HurPsySession.">
+  {{ template "stop" (dict "page" $design "area" "design" "text" "design the patterns and build the sessions") }}
+  {{ template "road" (dict "from" $design "to" $session "area" "packages" "text" "session packages") }}
+  {{ template "stop" (dict "page" $session "area" "session" "text" "check the packages and track participants") }}
+  {{ template "road" (dict "from" $session "to" $output "area" "outputs" "text" "run outputs") }}
+  {{ template "stop" (dict "page" $output "area" "output" "text" "collect the run outputs and build the tables") }}
+  <div class="loop">
+    <small>a session to run</small>
+    {{ template "road" (dict "from" $session "to" $run "area" "down") }}
+    {{ template "road" (dict "from" $run "to" $session "area" "up") }}
+    <small>run records</small>
+  </div>
+  {{ template "stop" (dict "page" $run "area" "run" "text" "show the steps and record responses") }}
+</div>
+{{ define "stop" }}
+<div class="stop {{ .area }}" style="{{ printf "--app: %s" .page.Params.color | safeCSS }}">
+  <span class="disc">{{ (resources.Get (printf "icons/%s.svg" .page.Params.icon)).Content | safeHTML }}</span>
+  <span><strong>{{ .page.Title }}</strong> {{ .text }}</span>
+</div>
+{{ end }}
+{{ define "road" }}
+<div class="road {{ .area }}" style="{{ printf "--from: %s; --to: %s" .from.Params.color .to.Params.color | safeCSS }}">{{ with .text }}<small>{{ . }}</small>{{ end }}<i></i></div>
+{{ end }}

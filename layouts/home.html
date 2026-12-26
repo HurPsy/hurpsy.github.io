@@ -1,5 +1,5 @@
 {{ define "main" }}
-<header class="splash">
+<header class="splash screen">
   <nav class="back" aria-label="Pages"><a href="{{ (site.GetPage "/all-pages").RelPermalink }}">All pages</a></nav>
   <button class="pause" type="button">Pause</button>
   <h1>{{ .Title }}</h1>
@@ -8,25 +8,36 @@
   {{ partial "coins.html" . }}
 </header>
 <main>
-  <section class="shelf" id="apps">
-    <div class="shelf-head">
-      <h2>{{ .Params.cards_title }}</h2>
-      <div class="arrows">
-        <button type="button" data-step="-1" aria-label="Previous app">←</button>
-        <button type="button" data-step="1" aria-label="Next app">→</button>
+  <section class="shelf screen" id="apps">
+    <h2>{{ .Params.cards_title }}</h2>
+    <div class="stage">
+      <button class="arrow" type="button" data-step="-1" aria-label="Previous app"><svg viewBox="0 0 12 24" aria-hidden="true"><path d="M9 4L3 12L9 20"/></svg></button>
+      <div class="cards">
+        {{- /* Every page with the "app" layout gets a card, in the order of the pages' weights. */ -}}
+        {{ range where site.RegularPages "Layout" "app" }}
+        <a class="card" href="{{ .RelPermalink }}" style="{{ printf "--app: %s" .Params.color | safeCSS }}">
+          {{ (resources.Get (printf "icons/%s.svg" .Params.icon)).Content | safeHTML }}
+          <div>
+            <strong>{{ .Title }}</strong>
+            <span>{{ .Description }}</span>
+          </div>
+          {{- /* The main points are the headings of the app's own page, without their links. */ -}}
+          <ul>
+            {{ range after 1 (split .Content "<h2") }}
+            <li>{{ index (split (printf "<h2%s" .) "</h2>") 0 | plainify | htmlUnescape | strings.TrimSpace }}</li>
+            {{ end }}
+          </ul>
+        </a>
+        {{ end }}
       </div>
-    </div>
-    <div class="cards">
-      {{- /* Every page with the "app" layout gets a card, in the order of the pages' weights. */ -}}
-      {{ range where site.RegularPages "Layout" "app" }}
-      <a class="card" href="{{ .RelPermalink }}" style="{{ printf "--app: %s" .Params.color | safeCSS }}">
-        {{ (resources.Get (printf "icons/%s.svg" .Params.icon)).Content | safeHTML }}
-        <strong>{{ .Title }}</strong>
-        <span>{{ .Description }}</span>
-      </a>
-      {{ end }}
+      <button class="arrow" type="button" data-step="1" aria-label="Next app"><svg viewBox="0 0 12 24" aria-hidden="true"><path d="M3 4L9 12L3 20"/></svg></button>
     </div>
   </section>
-  <div class="plain">{{ .Content }}</div>
+  {{- /* The text before the first heading fills the wide column on the left, and the rest goes to the narrow column on the right. */ -}}
+  {{ $parts := split .Content "<h2" }}
+  <section class="overview screen raised">
+    <div class="brief">{{ index $parts 0 | safeHTML }}</div>
+    <div class="aside">{{ range after 1 $parts }}{{ printf "<h2%s" . | safeHTML }}{{ end }}</div>
+  </section>
 </main>
 {{ end }}
