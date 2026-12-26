@@ -44,6 +44,11 @@ flowchart LR
     linkStyle 4 stroke:#37474f,stroke-width:3px
 ```
 
+HurPsy apps can also help researchers in other fields
+who want to record how people judge or choose between things shown to them briefly,
+such as words, pictures or offers.
+Questionnaires can be part of the same session.
+
 > [!INFO] Where HurPsy stands
 > HurPsy is in active development and not released yet.
 > It is being tested with sample experiments, and a group of researchers

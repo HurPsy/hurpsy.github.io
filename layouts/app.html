@@ -1,8 +1,13 @@
 {{ define "main" }}
 <header class="splash app">
   <nav class="back" aria-label="Path">
+    {{ if .Params.point_icons }}
+    <a class="way" href="{{ site.Home.RelPermalink }}">{{ site.Title }}<span class="diamond"></span></a>
+    <a class="way" href="{{ (site.GetPage "/all-pages").RelPermalink }}">All pages<span class="diamond"></span></a>
+    {{ else }}
     <a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
     <a href="{{ (site.GetPage "/all-pages").RelPermalink }}">All pages</a>
+    {{ end }}
   </nav>
   <button class="pause" type="button">Pause</button>
   <h1>{{ .Title }}</h1>
@@ -11,6 +16,34 @@
   {{ partial "coins.html" . }}
 </header>
 <main class="sheet" id="more">
+  {{ if .Params.point_icons }}
+  {{- /* This part is for the pages with a "point_icons" line at their top.
+       That line names an icon from assets/icons for every heading of the page, in their order.
+       Every heading becomes a colored panel with a square button, and the list under it slides open.
+       Every link in a list loses its underline and gets a diamond after its last word and its punctuation.
+       A linked heading gets a diamond of its own, which shows only while its list is open. */ -}}
+  <div class="points">
+    {{ range $i, $part := after 1 (split .Content "<h2") }}
+    {{ $halves := split $part "</h2>" }}
+    {{ $heading := replaceRE `^[^>]*>` "" (index $halves 0) }}
+    {{ $title := $heading | plainify | htmlUnescape }}
+    {{ $icon := (resources.Get (printf "icons/%s.svg" (index $.Params.point_icons $i))).Content | safeHTML }}
+    <section class="point">
+      <div class="backdrop" aria-hidden="true">{{ $icon }}</div>
+      <h2>
+        <button type="button" aria-expanded="true" aria-controls="point-{{ $i }}"><span class="square" aria-hidden="true">{{ $icon }}<span class="sign"></span></span>{{ $title }}</button>
+        {{ with findRESubmatch `<a href="([^"]*)"` $heading }}
+        <a class="way" href="{{ index (index . 0) 1 | htmlUnescape }}" aria-label="Open the page: {{ $title }}"><span class="diamond"></span></a>
+        {{ end }}
+      </h2>
+      <div class="fold" id="point-{{ $i }}"><div>
+        {{ index $halves 1 | replaceRE `<a href="([^"]*)"[^>]*>([^<]*?)([^\s<]+)</a>([,.;:]?)` `<a class="way" href="$1">$2<span class="last">$3$4<span class="diamond"></span></span></a>` | safeHTML }}
+      </div></div>
+    </section>
+    {{ end }}
+  </div>
+  {{ else }}
   <div class="parts">{{ .Content }}</div>
+  {{ end }}
 </main>
 {{ end }}

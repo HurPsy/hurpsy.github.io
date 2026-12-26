@@ -53,3 +53,21 @@ if (searchBox) {
   searchBox.hidden = false;
   search();
 }
+
+// The square buttons on an app's page slide the lists open and closed, and only one list is open at a time.
+const points = document.querySelector(".points");
+if (points) {
+  const buttons = [...points.querySelectorAll("button")];
+  const open = (chosen) => buttons.forEach((button) => {
+    button.setAttribute("aria-expanded", button === chosen);
+    document.getElementById(button.getAttribute("aria-controls")).classList.toggle("closed", button !== chosen);
+  });
+  buttons.forEach((button) => button.addEventListener("click", () => {
+    const wasOpen = button.getAttribute("aria-expanded") === "true";
+    open(wasOpen ? null : button);
+    // A list that closes above can pull the clicked heading out of sight, so the page brings it back.
+    if (!wasOpen) setTimeout(() => button.scrollIntoView({ block: "nearest" }), 450);
+  }));
+  points.classList.add("folding");
+  open(buttons[0]);
+}

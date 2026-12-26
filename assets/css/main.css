@@ -63,6 +63,7 @@ a { color: var(--app); text-underline-offset: 0.18em; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .pause { display: none; }
+  .fold, .square, .sign::before, .sign::after, .diamond { transition: none; }
 }
 @keyframes slide { to { transform: translateX(-25%); } }
 
@@ -90,6 +91,69 @@ a { color: var(--app); text-underline-offset: 0.18em; }
 .parts ul { margin: 0; padding: 0 0 3rem 1.1rem; break-inside: avoid; }
 .parts li { margin-bottom: 0.55rem; }
 .parts li::marker { color: var(--app); }
+
+/* ---- The main points of an app: colored panels, which slide open one at a time ---- */
+.points { display: grid; gap: 1.25rem; max-width: 68rem; margin: 0 auto; }
+.point {
+  --panel: var(--app);
+  position: relative; overflow: hidden; isolation: isolate; padding: clamp(1.1rem, 2.6vw, 2rem);
+  border-radius: var(--round); color: #ffffff; background: var(--panel);
+}
+.point:nth-child(2) { --panel: color-mix(in srgb, var(--app) 80%, #000000); }
+.point:nth-child(3) { --panel: color-mix(in srgb, var(--app) 60%, #000000); }
+.point h2 { position: relative; display: flex; align-items: center; gap: 0.6rem; margin: 0; font-size: clamp(1.45rem, 4vw, 3rem); }
+.point button { display: flex; align-items: center; gap: clamp(1rem, 2.4vw, 1.8rem); padding: 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; cursor: pointer; }
+
+/* The panel's icon is also drawn large and faint behind its text. */
+.backdrop { position: absolute; z-index: -1; top: 50%; right: -1.5rem; width: 17rem; height: 17rem; opacity: 0.13; transform: translateY(-50%) rotate(-8deg); }
+.backdrop svg { width: 100%; height: 100%; }
+
+/* The square button carries the icon, and the small sign on its corner is a plus, or a minus while the list is open. */
+.square { position: relative; flex: none; display: grid; place-items: center; width: clamp(3.6rem, 8vw, 5.5rem); aspect-ratio: 1; background: #ffffff; color: var(--panel); transition: transform 0.3s; }
+.square svg { width: 66%; height: 66%; }
+.square .danger, .square .accent { color: var(--target); }
+.point button:hover .square { transform: scale(1.08) rotate(-3deg); }
+.sign { position: absolute; right: -0.55rem; bottom: -0.55rem; width: 1.6rem; height: 1.6rem; border: 2px solid #ffffff; background: var(--target); color: #ffffff; }
+.sign::before, .sign::after { content: ""; position: absolute; inset: 0; width: 0.8rem; height: 3px; margin: auto; background: currentColor; transition: transform 0.3s; }
+.sign::after { transform: rotate(90deg); }
+[aria-expanded="true"] .sign::after { transform: none; }
+
+/* A list slides open and closed, and its lines arrive one after another. Without the script, every list stays open. */
+.fold { display: grid; grid-template-rows: 1fr; transition: grid-template-rows 0.45s ease, visibility 0.45s; }
+.fold > div { min-height: 0; overflow: hidden; }
+.folding .fold.closed { grid-template-rows: 0fr; visibility: hidden; }
+.fold ul { margin: 0; padding: 1.6rem 0.8rem 0.4rem calc(clamp(3.6rem, 8vw, 5.5rem) + clamp(1rem, 2.4vw, 1.8rem)); list-style: none; font-size: clamp(1.1rem, 1.6vw, 1.3rem); }
+.fold li { padding: 0.4rem 0; }
+@media (max-width: 40rem) { .fold ul { padding-left: 0.2rem; } }
+@media (prefers-reduced-motion: no-preference) {
+  .folding .fold:not(.closed) li { animation: arrive 0.45s ease both; animation-delay: calc(0.1s + var(--turn, 8) * 0.06s); }
+}
+@keyframes arrive { from { opacity: 0; transform: translateX(2.5rem); } }
+.fold li:nth-child(1) { --turn: 0; }
+.fold li:nth-child(2) { --turn: 1; }
+.fold li:nth-child(3) { --turn: 2; }
+.fold li:nth-child(4) { --turn: 3; }
+.fold li:nth-child(5) { --turn: 4; }
+.fold li:nth-child(6) { --turn: 5; }
+.fold li:nth-child(7) { --turn: 6; }
+.fold li:nth-child(8) { --turn: 7; }
+
+/* A link without an underline: a diamond with a small arrow stands after its words. */
+.way { color: inherit; text-decoration: none; }
+.last { white-space: nowrap; }
+.diamond { position: relative; display: inline-block; width: 0.95em; height: 0.95em; margin: 0 0.35em 0 0.6em; vertical-align: -0.1em; background: var(--app); color: #ffffff; transform: rotate(45deg); transition: transform 0.25s, background 0.25s, color 0.25s; }
+.diamond::after { content: ""; position: absolute; inset: 0; width: 38%; height: 38%; margin: auto; border: solid currentColor; border-width: 2px 2px 0 0; }
+.point .diamond { background: #ffffff; color: var(--panel); }
+.way:hover .diamond, .way:focus-visible .diamond { background: var(--target); color: #ffffff; transform: rotate(45deg) scale(1.3); }
+.point h2 .diamond { width: 1.6rem; height: 1.6rem; }
+
+/* A click anywhere on a heading's row opens or closes its list. */
+.point button::after { content: ""; position: absolute; inset: 0; }
+
+/* The heading's own diamond shows only while its list is open.
+   It waits for the list to slide open, so that a double click on the row can't land on it. */
+.point h2 .way { position: relative; z-index: 1; transition: opacity 0.3s 0.45s, transform 0.3s 0.45s, visibility 0s 0.45s; }
+.point [aria-expanded="false"] + .way { visibility: hidden; opacity: 0; transform: scale(0.3); transition: none; }
 
 /* ---- The plain pages ---- */
 .plain { max-width: 54rem; margin: 0 auto; padding: 1.4rem 1.25rem 2rem; }
