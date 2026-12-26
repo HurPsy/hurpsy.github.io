@@ -17,3 +17,4 @@ which starts with the [label assigned to the experiment](../participant-codes/in
 - The **Check keys...** button will let you [choose keys suited to your computer](../choosing-keys-for-a-run/index.md)
   for the [key responses](../key-responses/index.md).
 - The **Run session** button will start the run.
+  Here is [how a regular run proceeds](../how-a-regular-run-proceeds/index.md) after you click it.

@@ -16,7 +16,7 @@ subject: apps
 - Your participants see each step full screen, for a planned number of screen refreshes,
   and the run records tell you if any came late.
 - They see the stimuli at their true size, if the screen has been calibrated.
-- They start each part of the session themselves, by pressing the space bar.
+- [They start each part of the session themselves, by pressing the space bar.](../how-a-regular-run-proceeds/index.md)
 - They respond with the keys and the mouse clicks that you accepted in your design.
 - They fill in your questionnaires between the trials.
 - You can stop a run with a combination of keys that is hard to press by accident.

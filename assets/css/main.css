@@ -306,6 +306,10 @@ body:has(.band) { background: var(--paper); }
 body:has(.band) .site-footer { border-color: color-mix(in srgb, var(--app) 25%, #ffffff); background: var(--paper); }
 /* Every screenshot lies on the paper as a white card, so that it keeps its true colors. */
 .band ~ .plain img { display: block; margin: 1.6rem 0; padding: 0.7rem; border-radius: 0.7rem; background: #ffffff; box-shadow: 0 1px 2px rgb(0 0 0 / 0.2), 0 6px 18px rgb(0 0 0 / 0.14); }
+/* Pictures on consecutive lines of a page, with no empty line between them, stand side by side; on a narrow window, they stand one under the other. */
+.band ~ .plain p:has(img + img) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: start; margin: 1.6rem 0; }
+.band ~ .plain p:has(img + img) img { margin: 0; padding: 0.45rem; }
+@media (max-width: 40rem) { .band ~ .plain p:has(img + img) { grid-template-columns: minmax(0, 1fr); } }
 .band ~ .plain .box { background: rgb(255 255 255 / 0.5); }
 
 /* The letters of a link stand out from the page, and they sink into it under the mouse. */
