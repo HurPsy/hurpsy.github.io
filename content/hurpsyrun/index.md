@@ -2,6 +2,7 @@
 title: "HurPsyRun"
 description: "This is the run app, which runs your sessions and records the responses of your participants."
 layout: app
+point_icons: ["StepPattern", "Response"]
 color: "#b84a00"
 icon: Preview
 weight: 3

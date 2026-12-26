@@ -2,6 +2,7 @@
 title: "HurPsySession"
 description: "This is the session app, which opens the sessions packaged together by the design app."
 layout: app
+point_icons: ["Session", "Preview"]
 color: "#00796b"
 icon: Session
 weight: 2

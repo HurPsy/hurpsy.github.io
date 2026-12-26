@@ -86,11 +86,6 @@ a { color: var(--app); text-underline-offset: 0.18em; }
 
 /* ---- The clean page that slides up over an app's splash ---- */
 .sheet { position: relative; min-height: 80svh; padding: clamp(2.5rem, 6vw, 5rem) var(--side); border-radius: var(--round) var(--round) 0 0; background: #ffffff; }
-.parts { columns: 2 24rem; column-gap: 5rem; max-width: 80rem; margin: 0 auto; }
-.parts h2 { margin: 0; padding-bottom: 1rem; font-size: clamp(1.7rem, 3vw, 2.4rem); break-after: avoid; }
-.parts ul { margin: 0; padding: 0 0 3rem 1.1rem; break-inside: avoid; }
-.parts li { margin-bottom: 0.55rem; }
-.parts li::marker { color: var(--app); }
 
 /* ---- The main points of an app: colored panels, which slide open one at a time ---- */
 .points { display: grid; gap: 1.25rem; max-width: 68rem; margin: 0 auto; }
@@ -144,7 +139,7 @@ a { color: var(--app); text-underline-offset: 0.18em; }
 .diamond { position: relative; display: inline-block; width: 0.95em; height: 0.95em; margin: 0 0.35em 0 0.6em; vertical-align: -0.1em; background: var(--app); color: #ffffff; transform: rotate(45deg); transition: transform 0.25s, background 0.25s, color 0.25s; }
 .diamond::after { content: ""; position: absolute; inset: 0; width: 38%; height: 38%; margin: auto; border: solid currentColor; border-width: 2px 2px 0 0; }
 .point .diamond { background: #ffffff; color: var(--panel); }
-.way:hover .diamond, .way:focus-visible .diamond { background: var(--target); color: #ffffff; transform: rotate(45deg) scale(1.3); }
+.way:hover .diamond, .way:focus-visible .diamond { background: var(--target); color: #ffffff; box-shadow: 0 0 0 2px #ffffff; transform: rotate(45deg) scale(1.3); }
 .point h2 .diamond { width: 1.6rem; height: 1.6rem; }
 
 /* A click anywhere on a heading's row opens or closes its list. */
