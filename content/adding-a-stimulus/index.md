@@ -13,4 +13,4 @@ You pick the kind of stimulus you need from its menu.
 
 For image, shape and HTML stimuli, you [choose your own files](../importing-stimuli-from-files/index.md),
 so the app asks you to [save your experiment first](../saving-your-experiment-first/index.md) if you haven't yet.
-You create text and frame stimuli in the app itself.
+You create [text](../text-stimuli/index.md) and [frame stimuli](../frame-stimuli/index.md) in the app itself.
