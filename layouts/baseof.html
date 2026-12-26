@@ -12,11 +12,13 @@
 </head>
 {{ $app := . }}
 {{ with .Params.app }}{{ $app = site.GetPage . }}{{ end }}
-{{- /* The "color", "paper" and "link_color" lines of an app's page give its pages their band, background and links. */ -}}
+{{- /* The "color", "paper" and "link_color" lines of an app's page give its pages their band, background and links.
+     Its "panel_step" line says how much darker each panel is than the one above it. */ -}}
 {{ $colors := slice }}
 {{ with $app.Params.color }}{{ $colors = $colors | append (printf "--app: %s" .) }}{{ end }}
 {{ with $app.Params.paper }}{{ $colors = $colors | append (printf "--paper: %s" .) }}{{ end }}
 {{ with $app.Params.link_color }}{{ $colors = $colors | append (printf "--link: %s" .) }}{{ end }}
+{{ with $app.Params.panel_step }}{{ $colors = $colors | append (printf "--step: %s" .) }}{{ end }}
 <body{{ with $colors }} style="{{ delimit . "; " | safeCSS }}"{{ end }}>
   {{ block "main" . }}{{ end }}
   <footer class="site-footer">HurPsy, by Hürol Aslan</footer>

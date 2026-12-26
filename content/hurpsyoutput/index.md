@@ -3,7 +3,10 @@ title: "HurPsyOutput"
 description: "This is the output app, which collects the records of your runs and turns them into tables."
 layout: app
 point_icons: ["Session", "Preview", "Table"]
-color: "#37474f"
+color: "#546e7a"
+paper: "#d7dadc"
+link_color: "#37474f"
+panel_step: "10%"
 icon: Table
 weight: 4
 subject: apps

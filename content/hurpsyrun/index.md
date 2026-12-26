@@ -4,6 +4,8 @@ description: "This is the run app, which runs your sessions and records the resp
 layout: app
 point_icons: ["StepPattern", "Response"]
 color: "#b84a00"
+paper: "#f1dbcc"
+link_color: "#963c00"
 icon: Preview
 weight: 3
 subject: apps
