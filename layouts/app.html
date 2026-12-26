@@ -4,6 +4,7 @@
     <a class="way" href="{{ site.Home.RelPermalink }}">{{ site.Title }}<span class="diamond"></span></a>
   </nav>
   <button class="pause" type="button">Pause</button>
+  <div class="emblem" aria-hidden="true">{{ (resources.Get "icons/HurPsy.svg").Content | safeHTML }}</div>
   <h1>{{ .Title }}</h1>
   <p>{{ .Description }}</p>
   <a class="go" href="#more">Look inside</a>

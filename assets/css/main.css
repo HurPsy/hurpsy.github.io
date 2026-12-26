@@ -76,6 +76,18 @@ html:has(.sheet, .band) { --room: 1.5rem; scroll-padding-top: var(--room); }
 }
 .splash.app h1 { font-size: clamp(2.3rem, 9vw, 8rem); }
 
+/* ---- The HurPsy icon at the right of the splash screens ---- */
+.emblem { position: absolute; top: 39svh; right: var(--side); width: var(--wide); height: var(--wide); border-radius: 50%; transform: translateY(-50%); --wide: min(30vw, 52svh); }
+img.emblem { filter: drop-shadow(0 0.5rem 0.4rem rgb(18 52 59 / 0.28)) drop-shadow(0 1.6rem 1.8rem rgb(18 52 59 / 0.32)); }
+/* On an app's page it is smaller, and it has the color of the page: the disc is raised, and the letters are carved into it. */
+.app .emblem {
+  --wide: min(20vw, 34svh); --face: color-mix(in srgb, var(--app) 13%, #ffffff);
+  display: grid; place-items: center; background: var(--face);
+  box-shadow: inset 3px 3px 3px #ffffff, inset -3px -3px 5px color-mix(in srgb, var(--app) 35%, transparent), 0 3px 5px color-mix(in srgb, var(--app) 30%, transparent), 0 10px 24px color-mix(in srgb, var(--app) 28%, transparent);
+}
+.app .emblem svg { width: 72%; height: 72%; stroke: color-mix(in srgb, var(--app) 38%, #ffffff); filter: drop-shadow(-1.5px -1.5px 0 color-mix(in srgb, var(--app) 75%, #000000)) drop-shadow(1.5px 1.5px 0 #ffffff); }
+@media (max-width: 48rem) { .emblem, .app .emblem { display: none; } }
+
 /* ---- The sliding row of icons ---- */
 .coins { overflow: hidden; margin: auto calc(-1 * var(--side)) 0; padding-top: clamp(1rem, 4svh, 2.5rem); }
 .belt { display: flex; width: max-content; }

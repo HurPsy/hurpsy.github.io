@@ -1,6 +1,7 @@
 {{ define "main" }}
 <header class="splash screen">
   <button class="pause" type="button">Pause</button>
+  <img class="emblem" src="{{ (resources.Get "icons/HurPsyIcon.svg").RelPermalink }}" alt="">
   <h1>{{ .Title }}</h1>
   <p>{{ .Description }}</p>
   <a class="go" href="#apps">Meet the apps</a>
