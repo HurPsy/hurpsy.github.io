@@ -1,5 +1,5 @@
 ---
-title: "Starting a run from the session app"
+title: "Preparing a regular run"
 app: hurpsysession
 subject: sessions
 weight: 120
