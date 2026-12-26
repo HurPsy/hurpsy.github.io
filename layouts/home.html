@@ -6,6 +6,7 @@
   <p>{{ .Description }}</p>
   <a class="go" href="#apps">Meet the apps</a>
   {{ partial "coins.html" . }}
+  {{ partial "down.html" "apps" }}
 </header>
 <main>
   <section class="shelf screen" id="apps">
@@ -32,10 +33,11 @@
       </div>
       <button class="arrow" type="button" data-step="1" aria-label="Next app"><svg viewBox="0 0 12 24" aria-hidden="true"><path d="M3 4L9 12L3 20"/></svg></button>
     </div>
+    {{ partial "down.html" "overview" }}
   </section>
   {{- /* The text before the first heading fills the wide column on the left, and the rest goes to the narrow column on the right. */ -}}
   {{ $parts := split .Content "<h2" }}
-  <section class="overview screen raised">
+  <section class="overview screen raised" id="overview">
     <div class="brief">{{ index $parts 0 | safeHTML }}</div>
     <div class="aside">{{ range after 1 $parts }}{{ printf "<h2%s" . | safeHTML }}{{ end }}</div>
   </section>

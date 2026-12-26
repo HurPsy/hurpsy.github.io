@@ -41,26 +41,14 @@ if (cards) {
   update();
 }
 
-// On the home page, one turn of the mouse wheel or one key press moves to the next full screen.
-// Touch screens get the same from the style sheet. A section taller than the window scrolls as usual until its end.
-const screens = [...document.querySelectorAll(".screen")];
-if (screens.length) {
+// One turn of the mouse wheel or one key press calls the given "jump" function with 1 (down) or -1 (up).
+// The function returns true if it started a jump. If it returns false, the page scrolls as usual.
+const jumpWith = (jump) => {
   let moving = false, locked = false, lastWheel = 0;
-
-  // This function starts a jump and tells whether there was one to make.
-  const jump = (step) => {
-    const here = scrollY;
-    const end = document.documentElement.scrollHeight - innerHeight;
-    const tops = screens.map((screen) => Math.min(screen.getBoundingClientRect().top + here, end));
-    const current = tops.findLastIndex((top) => top <= here + 5);
-    const bottom = screens[current].getBoundingClientRect().bottom;
-    if (!screens[current + step]) return false;
-    // A section that is only a little taller than the window doesn't hold the jump back.
-    const spare = 0.15 * innerHeight;
-    if (step > 0 ? bottom > innerHeight + spare : here > tops[current] + spare) return false;
+  const start = (step) => {
+    if (!jump(step)) return false;
     moving = true;
     setTimeout(() => { moving = false; }, 700);
-    scrollTo({ top: tops[current + step] });
     return true;
   };
 
@@ -70,7 +58,7 @@ if (screens.length) {
     const quiet = event.timeStamp - lastWheel > 150;
     lastWheel = event.timeStamp;
     if (locked && (moving || !quiet)) return event.preventDefault();
-    locked = jump(Math.sign(event.deltaY));
+    locked = start(Math.sign(event.deltaY));
     if (locked) event.preventDefault();
   }, { passive: false });
 
@@ -78,7 +66,26 @@ if (screens.length) {
     if (event.ctrlKey || event.altKey || event.metaKey) return;
     if (event.key === " " && event.target.closest("a, button")) return;
     const step = { ArrowDown: 1, PageDown: 1, " ": event.shiftKey ? -1 : 1, ArrowUp: -1, PageUp: -1 }[event.key];
-    if (step && (moving || jump(step))) event.preventDefault();
+    if (step && (moving || start(step))) event.preventDefault();
+  });
+};
+
+// The home page jumps from one full screen to the next. Touch screens get the same from the style sheet.
+// A section much taller than the window scrolls as usual until its end.
+const screens = [...document.querySelectorAll(".screen")];
+if (screens.length) {
+  jumpWith((step) => {
+    const here = scrollY;
+    const end = document.documentElement.scrollHeight - innerHeight;
+    const tops = screens.map((screen) => Math.min(screen.getBoundingClientRect().top + here, end));
+    const current = tops.findLastIndex((top) => top <= here + 5);
+    const bottom = screens[current].getBoundingClientRect().bottom;
+    if (!screens[current + step]) return false;
+    // A section that is only a little taller than the window doesn't hold the jump back.
+    const spare = 0.15 * innerHeight;
+    if (step > 0 ? bottom > innerHeight + spare : here > tops[current] + spare) return false;
+    scrollTo({ top: tops[current + step] });
+    return true;
   });
 }
 
@@ -102,10 +109,52 @@ const makeFolds = (root) => {
 };
 
 // The first list on an app's page is open at the start.
+// From the splash, the page jumps to the first panel, and every further jump opens the next panel and closes the last one.
 const points = document.querySelector(".points");
 if (points) {
   const folds = makeFolds(points);
   folds.open(folds.buttons[0]);
+
+  const sheet = document.querySelector(".sheet");
+  const panels = [...points.children];
+
+  // This function tells where the page must stand when the given panel is the open one.
+  // It counts with the heights that the panels will have after their lists have finished sliding.
+  const placeOf = (chosen) => {
+    const sheetTop = sheet.getBoundingClientRect().top + scrollY;
+    const space = parseFloat(getComputedStyle(sheet).paddingTop);
+    const gap = parseFloat(getComputedStyle(points).rowGap);
+    const heights = panels.map((panel, i) => {
+      const fold = panel.querySelector(".fold");
+      return panel.offsetHeight - fold.offsetHeight + (i === chosen ? fold.firstElementChild.scrollHeight : 0);
+    });
+    const sum = (list) => list.reduce((total, height) => total + height + gap, 0);
+    if (sum(heights) - gap + 2 * space <= innerHeight + 1) return sheetTop;
+    return sheetTop + space + sum(heights.slice(0, chosen)) - 16;
+  };
+
+  jumpWith((step) => {
+    const onSplash = scrollY < (sheet.getBoundingClientRect().top + scrollY) / 2;
+    const current = folds.buttons.findIndex((button) => button.getAttribute("aria-expanded") === "true");
+    if (onSplash && step < 0) return false;
+    // A list that reaches out of the window scrolls as usual until its end.
+    if (!onSplash && current >= 0) {
+      const { top, bottom } = panels[current].getBoundingClientRect();
+      if (step > 0 ? bottom > innerHeight + 5 : top < -5) return false;
+    }
+    const next = onSplash || current < 0 ? (step > 0 ? 0 : -1) : current + step;
+    if (next >= panels.length) return false;
+    if (next < 0) {
+      scrollTo({ top: 0 });
+      return true;
+    }
+    const place = placeOf(next);
+    folds.open(folds.buttons[next]);
+    scrollTo({ top: place });
+    // While the lists slide, the page can be too short to reach its place, so it goes there once more after them.
+    setTimeout(() => { if (Math.abs(scrollY - place) > 2) scrollTo({ top: place }); }, 600);
+    return true;
+  });
 }
 
 // Every card on the "All pages" page is closed at the start, and the search box opens the cards with matches.

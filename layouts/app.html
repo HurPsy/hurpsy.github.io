@@ -9,6 +9,7 @@
   <p>{{ .Description }}</p>
   <a class="go" href="#more">Look inside</a>
   {{ partial "coins.html" . }}
+  {{ partial "down.html" "more" }}
 </header>
 <main class="sheet" id="more">
   {{- /* The "point_icons" line at the top of an app's page names an icon from assets/icons for every heading of the page, in their order.
