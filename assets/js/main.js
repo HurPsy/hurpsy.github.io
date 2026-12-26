@@ -20,30 +20,62 @@ if (cards) {
   update();
 }
 
-// The search box on the "All pages" page narrows the list while the visitor types.
+// The square buttons on the apps' pages and on the "All pages" page slide lists open and closed.
+// A click opens one list and closes the others.
+const makeFolds = (root) => {
+  const buttons = [...root.querySelectorAll("button[aria-controls]")];
+  const isOpen = (button) => button.getAttribute("aria-expanded") === "true";
+  const open = (...chosen) => buttons.forEach((button) => {
+    button.setAttribute("aria-expanded", chosen.includes(button));
+    document.getElementById(button.getAttribute("aria-controls")).classList.toggle("closed", !chosen.includes(button));
+  });
+  buttons.forEach((button) => button.addEventListener("click", () => {
+    const wasOpen = isOpen(button);
+    open(...(wasOpen ? [] : [button]));
+    // A list that closes above can pull the clicked heading out of sight, so the page brings it back.
+    if (!wasOpen) setTimeout(() => button.scrollIntoView({ block: "nearest" }), 450);
+  }));
+  root.classList.add("folding");
+  return { buttons, open };
+};
+
+// The first list on an app's page is open at the start.
+const points = document.querySelector(".points");
+if (points) {
+  const folds = makeFolds(points);
+  folds.open(folds.buttons[0]);
+}
+
+// Every card on the "All pages" page is closed at the start, and the search box opens the cards with matches.
 // Every typed word must appear in the title of a page or in the heading of its subject.
 const searchBox = document.querySelector(".search");
 if (searchBox) {
   const input = searchBox.querySelector("input");
   const status = searchBox.querySelector("[role=status]");
-  const sections = [...document.querySelectorAll(".index section")];
+  const index = document.querySelector(".index");
+  const folds = makeFolds(index);
+  const sections = [...index.querySelectorAll(".subject")];
+  for (const section of sections) section.dataset.count = section.querySelector("small").textContent;
 
   const search = () => {
     const words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
     const matches = (text) => words.every((word) => text.toLowerCase().includes(word));
     let count = 0;
+    const found = [];
     for (const section of sections) {
-      const heading = section.querySelector("h2");
+      const { title, count: total } = section.dataset;
       let shown = 0;
       for (const item of section.querySelectorAll("li")) {
-        item.hidden = !matches(`${heading.textContent} ${item.textContent}`);
+        item.hidden = !matches(`${title} ${item.textContent}`);
         if (!item.hidden) shown++;
       }
-      const headingMatches = matches(heading.textContent);
-      if (headingMatches && heading.querySelector("a")) shown++;
+      if (matches(title) && section.querySelector("h2 a")) shown++;
       section.hidden = shown === 0;
+      section.querySelector("small").textContent = words.length ? `${shown} of ${total}` : total;
+      if (shown) found.push(section.querySelector("button"));
       count += shown;
     }
+    folds.open(...(words.length ? found : []));
     if (words.length === 0) status.textContent = "";
     else if (count === 0) status.textContent = "No page has these words in its title or subject.";
     else status.textContent = count === 1 ? "One page matches." : `${count} pages match.`;
@@ -52,22 +84,4 @@ if (searchBox) {
   input.addEventListener("input", search);
   searchBox.hidden = false;
   search();
-}
-
-// The square buttons on an app's page slide the lists open and closed, and only one list is open at a time.
-const points = document.querySelector(".points");
-if (points) {
-  const buttons = [...points.querySelectorAll("button")];
-  const open = (chosen) => buttons.forEach((button) => {
-    button.setAttribute("aria-expanded", button === chosen);
-    document.getElementById(button.getAttribute("aria-controls")).classList.toggle("closed", button !== chosen);
-  });
-  buttons.forEach((button) => button.addEventListener("click", () => {
-    const wasOpen = button.getAttribute("aria-expanded") === "true";
-    open(wasOpen ? null : button);
-    // A list that closes above can pull the clicked heading out of sight, so the page brings it back.
-    if (!wasOpen) setTimeout(() => button.scrollIntoView({ block: "nearest" }), 450);
-  }));
-  points.classList.add("folding");
-  open(buttons[0]);
 }

@@ -2,6 +2,7 @@
 title: "All pages"
 description: "This page links to every page of the HurPsy site, arranged by subject."
 layout: all-pages
+paper: "#f6efd9"
 # These are the subjects of the list, in their order. A page joins a subject with the "subject" line
 # in its own settings, and its "weight" line decides its place there.
 # A subject with a "main" page takes its heading from that page and links to it.
@@ -53,3 +54,4 @@ subjects:
 ---
 
 You can find every page of this site here, arranged by subject.
+You click a subject to see its pages.

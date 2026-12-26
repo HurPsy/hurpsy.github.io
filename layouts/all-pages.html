@@ -1,9 +1,12 @@
 {{ define "main" }}
-<main class="plain">
+<header class="band raised">
+  <div class="backdrop" aria-hidden="true">{{ (resources.Get "icons/HurPsy.svg").Content | safeHTML }}</div>
   <nav class="path" aria-label="Path">
     <a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
   </nav>
   <h1>{{ .Title }}</h1>
+</header>
+<main class="plain raised">
   {{ .Content }}
   {{- /* The script shows the search box, because the box can't work without it. */ -}}
   <div class="search" hidden>
@@ -11,34 +14,49 @@
     <input id="search" type="search" autocomplete="off">
     <p role="status"></p>
   </div>
+  {{- /* Every subject becomes a card, whose list slides open. The cards stand in two columns, so that an open card moves only the cards below it. */ -}}
+  {{ $pages := where site.RegularPages "RelPermalink" "ne" .RelPermalink }}
+  {{ $subjects := .Params.subjects }}
+  {{ $ids := slice }}
+  {{ range $subjects }}{{ $ids = $ids | append .id }}{{ end }}
+  {{- /* A page without a known subject still gets a link, and the build warns about it. */ -}}
+  {{ $others := where $pages "Params.subject" "not in" $ids }}
+  {{ range $others }}{{ warnf "The page %q has no subject for the index." .Path }}{{ end }}
+  {{ $half := math.Ceil (div (float (len $subjects)) 2) | int }}
   <div class="index">
-    {{ $pages := where site.RegularPages "RelPermalink" "ne" .RelPermalink }}
-    {{ $ids := slice }}
-    {{ range .Params.subjects }}
-    {{ $ids = $ids | append .id }}
-    {{ $main := "" }}
-    {{ with .main }}{{ $main = site.GetPage (printf "/%s" .) }}{{ if not $main }}{{ errorf "The main page %q of the index does not exist." . }}{{ end }}{{ end }}
-    <section>
-      <h2>{{ with $main }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}{{ .title }}{{ end }}</h2>
-      <ul>
-        {{ range (where $pages "Params.subject" .id).ByWeight }}
-        {{ if ne . $main }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
-        {{ end }}
-      </ul>
-    </section>
-    {{ end }}
-    {{- /* A page without a known subject still gets a link, and the build warns about it. */ -}}
-    {{ with where $pages "Params.subject" "not in" $ids }}
-    <section>
-      <h2>Other pages</h2>
-      <ul>
-        {{ range . }}
-        {{ warnf "The page %q has no subject for the index." .Path }}
-        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
-        {{ end }}
-      </ul>
-    </section>
-    {{ end }}
+    <div>
+      {{ range first $half $subjects }}{{ template "subject" (dict "subject" . "pages" (where $pages "Params.subject" .id).ByWeight) }}{{ end }}
+    </div>
+    <div>
+      {{ range after $half $subjects }}{{ template "subject" (dict "subject" . "pages" (where $pages "Params.subject" .id).ByWeight) }}{{ end }}
+      {{ with $others }}{{ template "subject" (dict "subject" (dict "id" "others" "title" "Other pages") "pages" .) }}{{ end }}
+    </div>
   </div>
 </main>
+{{ end }}
+
+{{ define "subject" }}
+{{ $main := "" }}
+{{ with .subject.main }}{{ $main = site.GetPage (printf "/%s" .) }}{{ if not $main }}{{ errorf "The main page %q of the index does not exist." . }}{{ end }}{{ end }}
+{{ $title := .subject.title }}
+{{ with $main }}{{ $title = .Title }}{{ end }}
+<section class="subject" data-title="{{ $title }}">
+  <h2>
+    <button type="button" aria-expanded="true" aria-controls="subject-{{ .subject.id }}">
+      <span class="sign" aria-hidden="true"></span>
+      <span>{{ $title }} <small>{{ len .pages }} pages</small></span>
+    </button>
+    {{ with $main }}<a class="way" href="{{ .RelPermalink }}" aria-label="Open the page: {{ .Title }}"><span class="diamond"></span></a>{{ end }}
+  </h2>
+  <div class="fold" id="subject-{{ .subject.id }}"><div>
+    <ul>
+      {{ range .pages }}
+      {{ if ne . $main }}
+      {{ $app := . }}{{ with .Params.app }}{{ $app = site.GetPage . }}{{ end }}
+      <li style="{{ printf "--app: %s; --link: %s" $app.Params.color ($app.Params.link_color | default $app.Params.color) | safeCSS }}"><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{ end }}
+      {{ end }}
+    </ul>
+  </div></div>
+</section>
 {{ end }}
