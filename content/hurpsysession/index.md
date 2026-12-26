@@ -17,12 +17,20 @@ subject: apps
 - You check the [integrity of the session packages](../exporting-a-session-package/index.md) before any of the sessions is run.
 - [You view the sessions in a package.](../viewing-a-session-on-hurpsysession/index.md)
 - [You calibrate your screen.](../screen-calibration/index.md)
-- You make modifications according to the capabilities of the lab computers.
+- You check whether a session suits the screen and the keyboard of the lab computer.
+- You choose other keys for a single run, if the lab computer has a different keyboard.
+- You preview every step of a session before your participants come.
 
 ## You follow the participants
 
 - [You start a run for each participant.](../starting-a-run/index.md)
+- Every run gets a participant code automatically,
+  so you don't need to use your participants' names.
+- You click through a session yourself in a test run, which never counts as data.
+- You let a robot respond in place of a participant, to try a session from beginning to end.
 - You keep track of participants and the number of runs
   allowed under the rules set by experiment designers.
+- You decide whether an unfinished run counts as data, and you write down the reason.
+- You look back at the history of all the runs on a computer.
 - You find the output of every run in one folder,
   ready to be imported into [HurPsyOutput](../hurpsyoutput/index.md).

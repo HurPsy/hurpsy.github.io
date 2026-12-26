@@ -16,19 +16,35 @@ subject: apps
 
 - You import the run files that [HurPsySession](../hurpsysession/index.md) saves,
   one by one or as a whole folder.
+- You gather the runs from several lab computers,
+  by dropping their files or folders on the window.
 - You keep the runs of all your experiments in one library.
+- You find the runs you need by their dates, by how they ended or by the version of your experiment.
+- You decide which one stays, when two different versions of the same run arrive.
 - You choose which runs go into your tables,
   and you write down the reason when you leave one out.
+- You keep test runs and robot runs out of your tables, unless you want to see them.
 
 ## You look at what happened
 
 - You see every trial or every click in a table,
   and you choose, order and rename its columns.
+- You limit the table to the answered, the correct or the wrong trials.
+- You place the blocks side by side to compare them.
+- You read the answers to your questionnaires in the same table.
+- You link your experiment file, so that the table shows the names of your locators.
 - You can replay a run to see what was shown
   and how your participant responded.
+- You import the session package too, so that the replay can show your pictures.
 
 ## You take your results with you
 
 - You export your tables as Excel workbooks or CSV files,
   which you can open in your statistics program.
+- You get a list of the runs that went into each file.
 - You build summaries by choosing what goes into the rows, columns and values.
+- You choose among means, medians, counts and other statistics.
+- You leave out the reaction times that are too short or too long.
+- You leave out the participants who gave too few correct responses.
+- You bring the participants of several experiments together in one sheet.
+- You save a summary as a recipe, and you use it again when new runs arrive.
