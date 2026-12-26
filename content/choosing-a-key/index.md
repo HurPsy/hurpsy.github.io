@@ -31,3 +31,6 @@ The warning disappears, and you see the key on the row of your response.
 
 If it doesn't matter which key your participants press,
 you can tick [**Any key**](../accepting-any-key/index.md) instead.
+
+If the session will run on a computer with a different keyboard,
+you can still [choose different keys for a run](../choosing-keys-for-a-run/index.md) there.

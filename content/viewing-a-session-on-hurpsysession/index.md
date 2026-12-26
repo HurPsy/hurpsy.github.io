@@ -20,4 +20,6 @@ There are also some extra panels:
 - The left panel lists the sessions stored in the package.
 - The right panel has the results of the [package check](../exporting-a-session-package/index.md)
   and a few items about the current computer,
-  like its screen specs and the keyboard layout (mis)match between the designer and session computers.
+  like its [screen specs](../screen-calibration/index.md) and the [keyboard layout (mis)match](../choosing-keys-for-a-run/index.md) between the designer and session computers.
+
+When you are ready, you can [run the session](../running-a-session/index.md) you have selected.

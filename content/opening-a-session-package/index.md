@@ -15,7 +15,8 @@ brings up the file open dialog shown below.
 
 ![The file open dialog with a session package selected.](choose-session-package.png)
 
-- The **Run** menu provides the test run and robot run options along with some other options.
-- The **Tools** menu has the **Settings** option, which brings up a dialog for settings like screen calibration.
+- The [**Run** menu](../run-menu/index.md) provides the test run and robot run options along with some other options.
+- The **Tools** menu has the **Settings** option, which brings up a [dialog for settings](../session-app-settings/index.md)
+  like [screen calibration](../screen-calibration/index.md).
 
 After you open your package, you can [view its sessions](../viewing-a-session-on-hurpsysession/index.md).

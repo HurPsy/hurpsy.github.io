@@ -12,3 +12,5 @@ and for the font size of a [text](../text-stimuli/index.md).
 
 You also give the places of your [locators](../locators/index.md) in millimeters,
 so you can easily work out whether your stimuli will fit side by side.
+
+For the sizes to be true on your own monitor, you need to [calibrate your screen](../screen-calibration/index.md).
