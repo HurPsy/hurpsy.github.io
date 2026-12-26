@@ -22,3 +22,7 @@ Then you follow the on-screen instructions.
 ![The calibration screen, with a light square in the middle of a gray background, the instructions above it and the measured pixel density below it.](calibration-screen.png)
 
 *Don't rely on this screenshot; you will see the instructions better on your screen.*
+
+You may expect exact sizes after the calibration,
+but they are only as good as your measurement.
+Here is [what you should know about calibration](../what-you-should-know/index.md#sizes-and-calibration).

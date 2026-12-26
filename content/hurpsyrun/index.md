@@ -33,4 +33,3 @@ subject: apps
 - You keep the records of the completed trials, even if a run is stopped early.
 - You find the run records in HurPsySession,
   because HurPsyRun sends them back there.
-- [What you should know about timing and reaction times](../what-you-should-know/index.md#timing-and-reaction-times)

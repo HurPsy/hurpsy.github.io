@@ -28,3 +28,7 @@ If you don't need the unused items, you can remove them with **Delete unused ite
 
 If a warning says that your session has no end-of-session trial,
 you can add a [special ending trial](../special-ending-trials/index.md).
+
+You may expect the panel to find every problem,
+but it leaves out some items.
+Here is [what you should know about validation warnings](../what-you-should-know/index.md#validation-warnings).

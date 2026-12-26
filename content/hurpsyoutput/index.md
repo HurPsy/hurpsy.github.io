@@ -36,7 +36,6 @@ subject: apps
 - You can replay a run, which is redrawn from the session
   and the recorded times and responses.
 - You import the session package too, so that the replay can show your pictures.
-- [What you should know about reaction times and replays](../what-you-should-know/index.md#replays)
 
 ## You take your results with you
 

@@ -35,4 +35,3 @@ subject: apps
 
 - [You preview your sessions.](../session-preview/index.md)
 - [You export packages of sessions to run with your participants](../exporting-a-session-package/index.md), and you can limit how many times each session is run for data on a computer.
-- [What you should know about sizes, durations and run limits](../what-you-should-know/index.md)

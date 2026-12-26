@@ -15,3 +15,7 @@ so it is harder for your participants to guess when the next step will come.
 
 If your steps should all take the same time,
 you can use a [fixed duration](../fixed-durations/index.md) instead.
+
+You may expect any duration between the two limits,
+but the run app rounds each one to whole screen refreshes.
+Here is [what you should know about timing](../what-you-should-know/index.md#timing-and-reaction-times).

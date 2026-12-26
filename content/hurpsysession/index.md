@@ -20,7 +20,6 @@ subject: apps
 - You see whether the lab computer's screen and keyboard layout match what the session was designed for.
 - You choose other keys for a single run, if the lab computer has a different keyboard.
 - You preview every step of a session before your participants come.
-- [What you should know about calibration and package checks](../what-you-should-know/index.md#sizes-and-calibration)
 
 ## You follow the participants
 

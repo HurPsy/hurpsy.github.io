@@ -34,7 +34,21 @@ a.to-index:active, span.to-index { background: #dfe9eb; box-shadow: inset 2px 2p
 span.to-index { padding-right: 1.1rem; }
 @media print { .to-index { display: none; } }
 
-/* When the window has no empty margin for the button, the pages keep this much room free for it at the top. */
+/* ---- The "What you should know" button of the home page and the app pages. It is raised too, but it has fainter edges and lighter letters, because it is wider ---- */
+.to-notes {
+  padding: 0.5rem 0.8rem 0.55rem 1rem; border-radius: 0.6rem; background: #f3f8f9; font-size: 1rem; line-height: 1.3; transition: background 0.15s;
+  box-shadow: inset 1px 1px 1px #ffffff, inset -1px -1px 1px rgb(18 52 59 / 0.12), 0 1px 2px rgb(18 52 59 / 0.16), 0 4px 10px rgb(18 52 59 / 0.1);
+}
+.to-notes .diamond { margin: 0 0.2em 0 0.7em; }
+.to-notes:hover { background: #ffffff; }
+.to-notes:active { background: #dfe9eb; box-shadow: inset 1px 1px 2px rgb(18 52 59 / 0.3); }
+/* A narrow window has no room for it beside the wide down arrow, so it stays in the footer there. */
+@media (min-width: 60rem) {
+  .to-notes { position: fixed; z-index: 10; right: var(--side); bottom: 1.2rem; }
+  html:has(.sheet) { --foot: 4.6rem; scroll-padding-bottom: var(--foot); }
+}
+
+/* When the window has no empty margin for the "All pages" button, the pages keep this much room free for it at the top. */
 html:has(.sheet, .band) { --room: 1.5rem; scroll-padding-top: var(--room); }
 @media (max-width: 97rem) { html:has(.sheet) { --room: 4.6rem; } }
 @media (max-width: 80rem) { html:has(.band) { --room: 4.6rem; --band-top: 4.6rem; } }
@@ -197,7 +211,7 @@ body:has(.overview) .site-footer { scroll-snap-align: end; }
 @keyframes travel { 0% { transform: none; opacity: 0; } 15%, 80% { opacity: 1; } 95%, 100% { transform: translateX(100%); opacity: 0; } }
 
 /* ---- The page that slides up over an app's splash. It fills the window, and it has the app's paper color ---- */
-.sheet { position: relative; display: grid; align-content: center; min-height: 100svh; scroll-margin-top: calc(-1 * var(--room)); padding: var(--room) var(--side) 1.5rem; border-radius: var(--round) var(--round) 0 0; background: var(--paper); overflow-anchor: none; }
+.sheet { position: relative; display: grid; align-content: center; min-height: 100svh; scroll-margin-top: calc(-1 * var(--room)); padding: var(--room) var(--side) var(--foot, 1.5rem); border-radius: var(--round) var(--round) 0 0; background: var(--paper); overflow-anchor: none; }
 .sheet ~ .site-footer { border-color: color-mix(in srgb, var(--app) 25%, #ffffff); background: var(--paper); }
 
 /* ---- The main points of an app: colored panels, which slide open one at a time ---- */
@@ -315,4 +329,4 @@ body:has(.band) .site-footer { border-color: color-mix(in srgb, var(--app) 25%, 
 .mermaid { overflow-x: auto; text-align: center; background: none; }
 
 /* The footer has its own background, so that an app's splash doesn't show behind it. */
-.site-footer { position: relative; padding: 1.5rem var(--side); border-top: 1px solid #d5dfe1; background: #ffffff; font-size: 0.85rem; }
+.site-footer { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.8rem 1.5rem; padding: 1.5rem var(--side); border-top: 1px solid #d5dfe1; background: #ffffff; font-size: 0.85rem; }

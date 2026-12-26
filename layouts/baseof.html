@@ -28,7 +28,13 @@
   <a class="to-index way" href="{{ $index.RelPermalink }}">{{ $index.Title }}<span class="diamond"></span></a>
   {{ end }}
   {{ block "main" . }}{{ end }}
-  <footer class="site-footer">HurPsy, by Hürol Aslan</footer>
+  <footer class="site-footer">
+    <span>HurPsy, by Hürol Aslan</span>
+    {{- /* On the home page and the apps' own pages, this button stays at the bottom right of a wide window. In a narrow one, it stands in the footer. */ -}}
+    {{ if or .IsHome (eq .Layout "app") }}
+    {{ with site.GetPage "/what-you-should-know" }}<a class="to-notes way" href="{{ .RelPermalink }}">{{ .Title }}<span class="diamond"></span></a>{{ end }}
+    {{ end }}
+  </footer>
   {{ if .Store.Get "hasMermaid" }}
   <script type="module">
     import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";

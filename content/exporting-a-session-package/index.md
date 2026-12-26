@@ -17,6 +17,10 @@ and to limit how many times each session is run for data on a computer, if you w
 
 ![The Export Session Package dialog, with a box for the number of sessions and three choices for how many times each session may be run.](export-session-package.png)
 
+You may expect the limit to cover all computers together,
+but each computer counts its own runs.
+Here is [what you should know about run limits](../what-you-should-know/index.md#run-limits-and-run-history).
+
 Then you can save your package in a folder you choose.
 
 ![The save window with the name of the new session package in the File name box.](save-session-package.png)
@@ -33,3 +37,7 @@ When you [open the package](../opening-a-session-package/index.md),
 The session app checks the files against that label.
 If a file is missing, changed or added,
 The session app refuses to open the package and tells you what is wrong.
+
+You may expect the label to protect your files,
+but someone can change them and make a new label.
+Here is [what you should know about package checks](../what-you-should-know/index.md#package-checks).

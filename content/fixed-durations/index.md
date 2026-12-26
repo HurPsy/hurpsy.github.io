@@ -12,3 +12,7 @@ every step that uses the definition is planned to take the same time.
 
 The button with the two-way arrow adds an upper limit,
 which turns your definition into a [random duration](../random-durations/index.md).
+
+You may expect a step to last exactly as long as you set,
+but the run app rounds each duration to whole screen refreshes.
+Here is [what you should know about timing](../what-you-should-know/index.md#timing-and-reaction-times).
