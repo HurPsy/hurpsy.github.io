@@ -34,9 +34,9 @@ which should have the session app and the run app installed.
 The design app seals your package with a label,
 which lists every session file and stimulus file inside, with a kind of fingerprint for each one.
 When you [open the package](../opening-a-session-package/index.md),
-The session app checks the files against that label.
+the session app checks the files against that label.
 If a file is missing, changed or added,
-The session app refuses to open the package and tells you what is wrong.
+the session app refuses to open the package and tells you what is wrong.
 
 You may expect the label to protect your files,
 but someone can change them and make a new label.
