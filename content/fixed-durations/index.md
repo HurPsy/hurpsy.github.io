@@ -6,7 +6,7 @@ weight: 20
 ---
 
 When you set a single duration in a [duration definition](../duration-definitions/index.md) of the design app,
-every step that uses the definition takes the same time.
+every step that uses the definition is planned to take the same time.
 
 ![The definition display-step under waits-response, and the tooltip of the button that adds an upper limit.](fixed-duration.png)
 

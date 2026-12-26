@@ -27,15 +27,16 @@ subject: apps
 
 ## You look at what happened
 
-- You see every trial or every click in a table,
+- You see your trials or the clicks made in them in a table,
   and you choose, order and rename its columns.
 - You limit the table to the answered, the correct or the wrong trials.
 - You place the blocks side by side to compare them.
 - You read the answers to your questionnaires in the same table.
 - You link your experiment file, so that the table shows the names of your locators.
-- You can replay a run to see what was shown
-  and how your participant responded.
+- You can replay a run, which is redrawn from the session
+  and the recorded times and responses.
 - You import the session package too, so that the replay can show your pictures.
+- [What you should know about reaction times and replays](../what-you-should-know/index.md#replays)
 
 ## You take your results with you
 
@@ -44,7 +45,9 @@ subject: apps
 - You get a list of the runs that went into each file.
 - You build summaries by choosing what goes into the rows, columns and values.
 - You choose among means, medians, counts and other statistics.
-- You leave out the reaction times that are too short or too long.
+- You set the shortest and longest reaction times to keep.
+  Reaction times are read at screen refreshes, so they may be up to one refresh too long (about 17 ms at 60 Hz),
+  and the keyboard or mouse adds a delay that the app can't see.
 - You leave out the participants who gave too few correct responses.
 - You bring the participants of several experiments together in one sheet.
 - You save a summary as a recipe, and you use it again when new runs arrive.

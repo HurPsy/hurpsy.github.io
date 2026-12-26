@@ -9,7 +9,7 @@ In the design app, you can let the duration of a step change randomly within a r
 When you click the button with the two-way arrow in a [duration definition](../duration-definitions/index.md),
 you can add an upper limit.
 Each step then gets a random duration between the two limits,
-so your participants can't guess exactly when the next step will come.
+so it is harder for your participants to guess when the next step will come.
 
 ![The definition jittered-fixation with its lower limit and, on a second line, its upper limit.](duration-range.png)
 

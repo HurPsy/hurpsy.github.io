@@ -6,8 +6,9 @@ weight: 30
 ---
 
 With **Minimum session screen** in the [experiment details](../experiment-details/index.md) of the design app,
-you choose the smallest screen your sessions will run on.
-The app then warns you about the items that don't fit on that screen.
+you choose the smallest screen your sessions are meant for.
+The app then checks the items with a set size,
+and warns you about those that may not fit on that screen.
 
 ![The open Minimum session screen list, with laptop and monitor sizes and the custom size.](minimum-session-screen.png)
 

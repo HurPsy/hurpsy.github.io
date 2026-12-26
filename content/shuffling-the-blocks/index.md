@@ -6,7 +6,7 @@ weight: 40
 ---
 
 When you tick **Shuffle blocks** in the [experiment details](../experiment-details/index.md) of the design app,
-the blocks come in a different order in each session.
+each session puts the blocks that aren't fixed in a random order.
 
 ![The Shuffle blocks check box, with its tooltip.](shuffle-blocks.png)
 

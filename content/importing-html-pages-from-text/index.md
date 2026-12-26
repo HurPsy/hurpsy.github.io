@@ -27,7 +27,8 @@ Then you also have the option of bringing in a CSS style file.
 *Always using a specific style file will make your instruction pages consistent throughout your experiments.*
 
 With some font size and [box size](../resizing-without-locked-proportions/index.md) adjustments,
-your [preview](../previewing-a-stimulus/index.md) will show how your instructions will appear on the session screen:
+your [preview](../previewing-a-stimulus/index.md) will show how your instructions will look
+on a calibrated session screen, if that computer has the same font:
 
 ![The preview of an instruction page on a gray screen, with a bold heading and two paragraphs in a light blue box.](styled-instructions-preview.png)
 

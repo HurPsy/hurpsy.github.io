@@ -11,10 +11,10 @@ weight: 3
 subject: apps
 ---
 
-## You show your steps with exact timing
+## You time your steps by the refreshes of the screen
 
-- Your participants see each step full screen,
-  for an exact number of screen refreshes.
+- Your participants see each step full screen, for a planned number of screen refreshes,
+  and the run records tell you if any came late.
 - They see the stimuli at their true size, if the screen has been calibrated.
 - They start each part of the session themselves, by pressing the space bar.
 - They respond with the keys and the mouse clicks that you accepted in your design.
@@ -23,11 +23,14 @@ subject: apps
 
 ## You get the records of each run
 
-- You get your participants' responses and the timing of those responses.
-- You can see exactly which stimulus combinations were displayed, and where.
+- You get your participants' responses and reaction times,
+  which are read at screen refreshes, so they may be up to one refresh too long (about 17 ms at 60 Hz).
+  The keyboard or mouse adds a delay of its own, which the app can't see.
+- You can look up which stimuli each trial showed, and the places planned for them.
 - You learn which responses were correct.
-- You see where every mouse click landed, even if it missed the stimuli.
-- You learn whether any step stayed on the screen longer than planned.
+- You see where the mouse clicks landed during a trial, even if they missed the stimuli.
+- You can compare the planned number of refreshes of each step with the number it got.
 - You keep the records of the completed trials, even if a run is stopped early.
 - You find the run records in HurPsySession,
   because HurPsyRun sends them back there.
+- [What you should know about timing and reaction times](../what-you-should-know/index.md#timing-and-reaction-times)

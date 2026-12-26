@@ -20,7 +20,8 @@ and click **Duration Definitions**.
 ## You add a definition
 
 You click **+ New duration**, and then you give your definition a name and a duration.
-You set all durations in milliseconds.
+You set all durations in milliseconds,
+and the run app rounds them to the nearest screen refresh.
 
 ![The open Duration Definitions panel without any definitions, and the tooltip of the New duration button.](new-duration.png)
 

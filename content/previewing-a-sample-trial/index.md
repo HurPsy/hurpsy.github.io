@@ -19,9 +19,9 @@ that you set in the [experiment details](../experiment-details/index.md) panel.
 They appear if you have planned ahead
 and considered the possibility of sessions being run on screens smaller than the one you design on.*
 
-*A trial preview will help you adjust your stimulus placements and ensure they will stay on screen,
+*A trial preview will help you adjust your stimulus placements and check whether they stay on screen,
 even if the sessions are run on computer monitors below your design computer's specs.
-Don't worry, you will also see some [validation warnings](../validation/index.md)
-if your stimulus locations fall outside the minimum screen you planned for.*
+You will also see [validation warnings](../validation/index.md)
+for most stimuli that may reach outside the minimum screen you planned for.*
 
 You can also [preview a whole session](../session-preview/index.md) after you build one.

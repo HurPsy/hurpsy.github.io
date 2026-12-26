@@ -13,7 +13,7 @@ you can export a package of sessions to run with actual participants.
 
 You click on the **Export Session Package...** option of the [Session menu](../session-menu/index.md),
 and you see this mini dialog for you to choose the number of sessions to put in the package,
-and to limit the number of runs, if you want to impose any limit.
+and to limit how many times each session is run for data on a computer, if you want to.
 
 ![The Export Session Package dialog, with a box for the number of sessions and three choices for how many times each session may be run.](export-session-package.png)
 

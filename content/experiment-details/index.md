@@ -14,8 +14,8 @@ on the left side of the window.
 - With the [minimum response time](../minimum-response-time/index.md),
   you refuse responses that come too fast.
 - With the [minimum session screen](../minimum-session-screen/index.md),
-  you choose the smallest screen your sessions will run on.
+  you choose the smallest screen your sessions are meant for.
 - When you [shuffle the blocks](../shuffling-the-blocks/index.md),
-  they come in a different order in each session.
+  each session puts them in a random order.
 - With **Background color**, you [choose the color](../choosing-a-color/index.md)
   of the screen behind your stimuli.

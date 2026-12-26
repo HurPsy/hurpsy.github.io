@@ -6,11 +6,11 @@ weight: 60
 ---
 
 In the design app, you set sizes in millimeters,
-so you decide how large a stimulus will really be on the screen.
+so you decide how large a stimulus will be on a calibrated screen.
 This is true for the width and height of an [image](../image-stimuli/index.md)
 and for the font size of a [text](../text-stimuli/index.md).
 
 You also give the places of your [locators](../locators/index.md) in millimeters,
 so you can easily work out whether your stimuli will fit side by side.
 
-For the sizes to be true on your own monitor, you need to [calibrate your screen](../screen-calibration/index.md).
+For the sizes to be true, you need to [calibrate the screen](../screen-calibration/index.md) of each computer you use.

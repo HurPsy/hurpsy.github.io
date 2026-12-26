@@ -14,4 +14,4 @@ or [set pickers](../creating-a-set-picker/index.md).
 ![The Overview tab of the session view dialog, with cards for the screen, blocks, trials and stimuli, the set picked for the whole session, and colored bars that compare the picks from each set.](session-overview.png)
 
 The button **+ New session** will give you a new session,
-with different picks from the same sets or pickers.
+with new picks from the same sets or pickers.

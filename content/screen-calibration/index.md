@@ -5,8 +5,8 @@ subject: sessions
 weight: 140
 ---
 
-Yes, the apps promise to preview or display your visual stimuli
-at their exact [sizes in millimeters](../sizes-in-millimeters/index.md) and at their exact locations,
+Yes, the apps can show your visual stimuli
+at the [sizes](../sizes-in-millimeters/index.md) and places you gave in millimeters,
 but the burden of calibration falls upon you.
 Not every monitor comes with the same technical specs
 which would guarantee the same number of pixels per millimeter.
