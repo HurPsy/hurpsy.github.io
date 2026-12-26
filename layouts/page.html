@@ -1,11 +1,24 @@
 {{ define "main" }}
-<main class="plain">
-  <nav class="path" aria-label="Path">
-    <a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
-    {{ with .Params.app }}{{ with site.GetPage . }}› <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
-    <a class="all" href="{{ (site.GetPage "/all-pages").RelPermalink }}">All pages</a>
-  </nav>
+{{- /* The icon in the band comes from the page's own "band_icon" line, or from its subject in the index of all pages, or from its app. */ -}}
+{{ $icon := .Params.band_icon }}
+{{ if not $icon }}
+{{ range where (site.GetPage "/all-pages").Params.subjects "id" .Params.subject }}{{ $icon = .icon }}{{ end }}
+{{ end }}
+{{ if not $icon }}{{ with .Params.app }}{{ with site.GetPage . }}{{ $icon = .Params.icon }}{{ end }}{{ end }}{{ end }}
+<header class="band raised">
+  {{ with $icon }}<div class="backdrop" aria-hidden="true">{{ (resources.Get (printf "icons/%s.svg" .)).Content | safeHTML }}</div>{{ end }}
+  {{ template "path" . }}
   <h1>{{ .Title }}</h1>
+</header>
+<main class="plain raised">
   {{ .Content }}
 </main>
+{{ end }}
+
+{{ define "path" }}
+<nav class="path" aria-label="Path">
+  <a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
+  {{ with .Params.app }}{{ with site.GetPage . }}› <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
+  <a class="all" href="{{ (site.GetPage "/all-pages").RelPermalink }}">All pages</a>
+</nav>
 {{ end }}

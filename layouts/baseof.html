@@ -12,7 +12,12 @@
 </head>
 {{ $app := . }}
 {{ with .Params.app }}{{ $app = site.GetPage . }}{{ end }}
-<body{{ with $app.Params.color }} style="{{ printf "--app: %s" . | safeCSS }}"{{ end }}>
+{{- /* The "color", "paper" and "link_color" lines of an app's page give its pages their band, background and links. */ -}}
+{{ $colors := slice }}
+{{ with $app.Params.color }}{{ $colors = $colors | append (printf "--app: %s" .) }}{{ end }}
+{{ with $app.Params.paper }}{{ $colors = $colors | append (printf "--paper: %s" .) }}{{ end }}
+{{ with $app.Params.link_color }}{{ $colors = $colors | append (printf "--link: %s" .) }}{{ end }}
+<body{{ with $colors }} style="{{ delimit . "; " | safeCSS }}"{{ end }}>
   {{ block "main" . }}{{ end }}
   <footer class="site-footer">HurPsy, by Hürol Aslan</footer>
   {{ if .Store.Get "hasMermaid" }}

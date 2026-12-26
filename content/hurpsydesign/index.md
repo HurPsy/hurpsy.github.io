@@ -4,6 +4,7 @@ description: "This is the design app, which enables you to design your experimen
 layout: app
 point_icons: ["Stimulus", "TrialPattern", "Session"]
 color: "#3f51b5"
+paper: "#cfe6f0"
 icon: StepPattern
 weight: 1
 subject: apps

@@ -4,6 +4,8 @@ description: "This is the session app, which opens the sessions packaged togethe
 layout: app
 point_icons: ["Session", "Preview"]
 color: "#00796b"
+paper: "#d3ebd3"
+link_color: "#00695c"
 icon: Session
 weight: 2
 subject: apps

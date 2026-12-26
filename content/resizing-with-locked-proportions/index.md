@@ -5,7 +5,7 @@ subject: stimuli
 weight: 110
 ---
 
-Image and shape stimuli come with a locked aspect ratio,
+[Image](../image-stimuli/index.md) and [shape stimuli](../shape-stimuli/index.md) come with a locked aspect ratio,
 which the design app calculates from their original dimensions.
 You change the width or the height, and the other one changes with it,
 so your stimulus doesn't look stretched.

@@ -5,36 +5,50 @@ layout: all-pages
 # These are the subjects of the list, in their order. A page joins a subject with the "subject" line
 # in its own settings, and its "weight" line decides its place there.
 # A subject with a "main" page takes its heading from that page and links to it.
+# The "icon" of a subject is a file in assets/icons, and it stands in the colored band of every page of the subject.
+# The pages of a subject without an icon show the icon of their app.
 subjects:
   - id: apps
     title: "The apps"
   - id: basics
     title: "Design app basics"
   - id: stimuli
+    icon: Stimulus
     main: stimuli
   - id: locators
+    icon: Locator
     main: locators
   - id: modifiers
+    icon: StimulusModifiers
     title: "Modifiers"
   - id: sets
+    icon: StimulusSet
     main: sets
   - id: selection-sets
+    icon: SelectionSet
     main: selection-sets
   - id: exclusion-sets
+    icon: ExclusionSet
     main: exclusion-sets
   - id: responses
+    icon: Response
     main: responses
   - id: questionnaire-items
+    icon: QuestionnaireItems
     main: questionnaire-items
   - id: patterns
+    icon: BlockPattern
     title: "Block and trial patterns"
   - id: step-patterns
+    icon: StepPattern
     title: "Step patterns"
   - id: durations
     main: duration-definitions
   - id: experiment-details
+    icon: Settings
     main: experiment-details
   - id: sessions
+    icon: Session
     title: "Sessions"
 ---
 

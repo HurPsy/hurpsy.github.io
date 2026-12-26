@@ -5,6 +5,7 @@
   --app: #12636f;
   --text: #12343b;
   --splash: #e4eef0;
+  --paper: #e6ecee;
   --target: #d1471f;
   --font: "Segoe UI", system-ui, sans-serif;
   --display: Georgia, "Times New Roman", serif;
@@ -157,6 +158,27 @@ a { color: var(--app); text-underline-offset: 0.18em; }
 .plain img { max-width: 100%; height: auto; }
 .path { display: flex; flex-wrap: wrap; gap: 0 0.4rem; font-weight: 600; }
 .path .all { margin-left: auto; }
+
+/* ---- The colored band at the top of a page, and the raised links ---- */
+.band { position: relative; overflow: hidden; isolation: isolate; padding: 1.4rem max(1.25rem, calc((100% - 51.5rem) / 2)) 2.2rem; color: #ffffff; background: var(--app); }
+.band h1 { margin: 2.2rem 0 0; font-size: clamp(2.4rem, 7vw, 4.8rem); }
+.band .backdrop { right: 4%; opacity: 0.2; }
+
+/* A page with a band has the color of a pastel copy paper instead of white. Each app's paper color is in its page's index.md. */
+body:has(.band) { background: var(--paper); }
+body:has(.band) .site-footer { border-color: color-mix(in srgb, var(--app) 25%, #ffffff); background: var(--paper); }
+/* Every screenshot lies on the paper as a white card, so that it keeps its true colors. */
+.band ~ .plain img { display: block; margin: 1.6rem 0; padding: 0.7rem; border-radius: 0.7rem; background: #ffffff; box-shadow: 0 1px 2px rgb(0 0 0 / 0.2), 0 6px 18px rgb(0 0 0 / 0.14); }
+.band ~ .plain .box { background: rgb(255 255 255 / 0.5); }
+
+/* The letters of a link stand out from the page, and they sink into it under the mouse. */
+.raised a {
+  --edge: color-mix(in srgb, var(--app) 45%, #ffffff);
+  position: relative; color: var(--link, var(--app)); font-weight: 700; letter-spacing: 0.015em; text-decoration: none;
+  text-shadow: 0.5px 0.5px 0 var(--edge), 1px 1px 0 var(--edge), 1.5px 1.5px 0 var(--edge), 3px 3px 3px rgb(0 0 0 / 0.28);
+}
+.band.raised a { --edge: color-mix(in srgb, var(--app) 45%, #000000); color: #ffffff; }
+.raised a:hover, .raised a:active { top: 1.5px; left: 1.5px; text-shadow: none; }
 
 /* ---- The index of all pages ---- */
 .index { columns: 2 18rem; column-gap: 3rem; margin-top: 2rem; }
