@@ -8,6 +8,18 @@
   <h1>{{ .Title }}</h1>
   <p>{{ .Description }}</p>
   <a class="go" href="#more">Look inside</a>
+  {{- /* These arrows lead to the pages of the previous and the next app, in the order of the pages' weights. */ -}}
+  {{ $apps := where site.RegularPages "Layout" "app" }}
+  <nav class="turns" aria-label="Other apps">
+    {{ range $i, $app := $apps }}{{ if eq $app.RelPermalink $.RelPermalink }}
+    {{ if gt $i 0 }}{{ with index $apps (sub $i 1) }}
+    <a class="arrow" href="{{ .RelPermalink }}" aria-label="Previous app: {{ .Title }}"><svg viewBox="0 0 12 24" aria-hidden="true"><path d="M9 4L3 12L9 20"/></svg><span>{{ .Title }}</span></a>
+    {{ end }}{{ end }}
+    {{ if lt (add $i 1) (len $apps) }}{{ with index $apps (add $i 1) }}
+    <a class="arrow next" href="{{ .RelPermalink }}" aria-label="Next app: {{ .Title }}"><svg viewBox="0 0 12 24" aria-hidden="true"><path d="M3 4L9 12L3 20"/></svg><span>{{ .Title }}</span></a>
+    {{ end }}{{ end }}
+    {{ end }}{{ end }}
+  </nav>
   {{ partial "coins.html" . }}
   {{ partial "down.html" "more" }}
 </header>
