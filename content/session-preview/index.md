@@ -17,6 +17,8 @@ Its dropdown menu comes with three options:
 - **Speed run** will let you preview the steps passively, like viewing a slideshow.
 - **Robot run** will start a playback of a noninteractive run,
   with almost the same step durations.
+  It works like the [robot run of the session app](../robot-runs/index.md),
+  but the design app performs it on its own.
 
 You can close any of the previews with the Escape key.
 You can pause a robot run preview by pressing the spacebar.

@@ -15,7 +15,10 @@ You click on the **Export Session Package...** option of the [Session menu](../s
 and you see this mini dialog for you to choose the number of sessions to put in the package,
 and to limit how many times each session is run for data on a computer, if you want to.
 
-![The Export Session Package dialog, with a box for the number of sessions and three choices for how many times each session may be run.](export-session-package.png)
+![The Export Session Package dialog, with a box for the number of sessions and three choices for how many times each session may be run. Once is selected.](export-session-package.png)
+
+If a session [has used up its runs](../run-counts/index.md),
+someone supervising the sessions can still [override the limit](../overriding-the-run-limit/index.md) by giving a reason.
 
 You may expect the limit to cover all computers together,
 but each computer counts its own runs.

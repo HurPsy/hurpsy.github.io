@@ -23,6 +23,8 @@ Each response needs a key of its own, so you can't choose the same key twice.
 It is up to the person supervising the session to change the keys.
 You should do it only when the designer's keys are in rather different places
 on the keyboard of the session computer, or when they are missing from it.
+This may happen when your colleagues in other countries run your sessions.
+For the left and right Shift keys, you may not need any change.
 
 > [!INFO] The Ctrl keys are only an example
 > The picture shows the Shift keys replaced by the Ctrl keys, just to show you how a change looks.

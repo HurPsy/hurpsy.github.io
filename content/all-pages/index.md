@@ -51,6 +51,9 @@ subjects:
   - id: sessions
     icon: Session
     title: "Sessions"
+  - id: output
+    icon: Table
+    title: "Runs in the output app"
 ---
 
 You can find every page of this site here, arranged by subject.

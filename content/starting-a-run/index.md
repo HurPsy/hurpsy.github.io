@@ -14,7 +14,10 @@ which starts with the [label assigned to the experiment](../participant-codes/in
 
 - In the **Extra code** box, you can type a short code of your own,
   which will be added to the end of the participant code.
+  It may help you identify the computer which produced the output you will analyze later.
+  The session app keeps this code for the next runs on the same computer, until you change it.
 - The **Check keys...** button will let you [choose keys suited to your computer](../choosing-keys-for-a-run/index.md)
   for the [key responses](../key-responses/index.md).
+- In the **Notes** box, you can add any notes you find necessary.
 - The **Run session** button will start the run.
   Here is [how a regular run proceeds](../how-a-regular-run-proceeds/index.md) after you click it.

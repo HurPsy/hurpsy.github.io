@@ -2,7 +2,7 @@
 title: "Screen calibration"
 app: hurpsysession
 subject: sessions
-weight: 140
+weight: 160
 ---
 
 Yes, the apps can show your visual stimuli

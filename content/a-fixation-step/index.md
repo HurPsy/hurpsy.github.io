@@ -21,5 +21,9 @@ Two of its details matter here:
   The one in this picture is a [random duration](../random-durations/index.md),
   so your participants can't easily guess when the next step will come.
 
+This is how your yellow fixation cross will appear during an actual run.
+
+![A full screen step with nothing but a small yellow cross at the center of a gray screen.](fixation-cross-in-a-run.png)
+
 If your other trial patterns should start in the same way,
 you can [copy this step pattern](../copying-a-step-pattern/index.md) into all of them at once.

@@ -61,13 +61,13 @@ If you use the same package on two computers, each of them counts its own runs.
 
 Only the runs that count as data use up the limit.
 These are the completed runs of participants, and the unfinished ones that you decide to count.
-When a session has no runs left, a supervisor can still allow another one by giving a reason, which is recorded.
+When a session has no runs left, a supervisor can still [allow another one](../overriding-the-run-limit/index.md) by giving a reason, which is recorded.
 
 ## Replays
 
-A replay in the output app is not a video of the screen.
+A [replay](../replaying-a-run/index.md) in the output app is not a video of the screen.
 The app draws the steps again from the session, and adds the recorded times and responses.
-It needs the session package to show your pictures.
+It needs the [session package](../importing-a-session-package/index.md) to show your pictures.
 The recorded times have the limits described under [timing and reaction times](#timing-and-reaction-times).
 
 ## HTML pages

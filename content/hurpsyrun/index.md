@@ -31,5 +31,5 @@ subject: apps
 - You see where the mouse clicks landed during a trial, even if they missed the stimuli.
 - You can compare the planned number of refreshes of each step with the number it got.
 - You keep the records of the completed trials, even if a run is stopped early.
-- You find the run records in HurPsySession,
+- You find the [run records](../when-a-run-ends/index.md) in HurPsySession,
   because HurPsyRun sends them back there.

@@ -14,14 +14,14 @@ subject: apps
 
 ## You collect your runs
 
-- You import the run files that [HurPsySession](../hurpsysession/index.md) saves,
+- You [import the run files](../importing-runs/index.md) that [HurPsySession](../hurpsysession/index.md) saves,
   one by one or as a whole folder.
 - You gather the runs from several lab computers,
   by dropping their files or folders on the window.
-- You keep the runs of all your experiments in one library.
-- You find the runs you need by their dates, by how they ended or by the version of your experiment.
+- [You keep the runs of all your experiments in one library.](../choosing-a-library-folder/index.md)
+- [You find the runs you need by their dates, by how they ended or by the version of your experiment.](../filtering-the-runs/index.md)
 - You decide which one stays, when two different versions of the same run arrive.
-- You choose which runs go into your tables,
+- You [choose which runs](../runs-tab/index.md) go into your tables,
   and you write down the reason when you leave one out.
 - You keep test runs and robot runs out of your tables, unless you want to see them.
 
@@ -33,9 +33,10 @@ subject: apps
 - You place the blocks side by side to compare them.
 - You read the answers to your questionnaires in the same table.
 - You link your experiment file, so that the table shows the names of your locators.
-- You can replay a run, which is redrawn from the session
+- You go through a run step by step, to see [what the session planned](../previewing-a-run/index.md).
+- You can [replay a run](../replaying-a-run/index.md), which is redrawn from the session
   and the recorded times and responses.
-- You import the session package too, so that the replay can show your pictures.
+- You [import the session package](../importing-a-session-package/index.md) too, so that the replay can show your pictures.
 
 ## You take your results with you
 
