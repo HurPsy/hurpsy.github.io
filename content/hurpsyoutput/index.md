@@ -39,10 +39,12 @@ subject: apps
 
 ## You take your results with you
 
-- You export your tables as Excel workbooks or CSV files,
+- You [export your tables](../exporting-tables/index.md) as Excel workbooks or CSV files,
   which you can open in your statistics program.
+- You put all your runs in [one data file](../exporting-one-data-file/index.md),
+  or you give each run [a file of its own](../exporting-separate-data-files/index.md).
 - You get a list of the runs that went into each file.
-- You build summaries by choosing what goes into the rows, columns and values.
+- You [build summaries](../exporting-run-summaries/index.md) by choosing [what goes into the rows, columns and values](../summary-columns/index.md).
 - You choose among means, medians, counts and other statistics.
 - You set the shortest and longest reaction times to keep.
   Reaction times are read at screen refreshes, so they may be up to one refresh too long (about 17 ms at 60 Hz),

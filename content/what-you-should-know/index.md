@@ -75,3 +75,14 @@ The recorded times have the limits described under [timing and reaction times](#
 The apps show [HTML pages](../html-stimuli/index.md) without a web browser.
 They understand simple HTML and CSS, but they don't run scripts.
 A page looks the same on another computer only if its fonts are installed there too.
+
+## Hidden details in the pictures
+
+Some pictures on this site have gray boxes, which hide parts of file paths and the start and end times of runs.
+You will see these details in the apps, with the file paths for your computer and user profile,
+and with the start and end times of your runs.
+
+Some of these details also go into the [files you export](../exporting-tables/index.md).
+The list of runs in an export has the start time of each run and the name of the computer,
+and participant codes contain the date of the run.
+You should check your files for such details before you share them.

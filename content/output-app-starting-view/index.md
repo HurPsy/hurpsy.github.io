@@ -6,7 +6,7 @@ weight: 10
 ---
 
 When you have completed sessions, it is time to launch the output app,
-so that you can import the run outputs and export data files for your analyses.
+so that you can import the run outputs and [export data files](../exporting-tables/index.md) for your analyses.
 
 ![The output app window before any runs are imported, with four menus and four buttons at the top, and the buttons Import runs and Import a folder in the middle, each with an explanation next to it.](starting-view.png)
 

@@ -22,4 +22,4 @@ Your reason will be recorded together with the new run.
 > [!INFO] The first run is still there
 > Overriding the limit allows one more run, but it doesn't remove the earlier one.
 > The output app will list both of them,
-> so you should leave the run you discarded unticked when you export your [runs](../runs-tab/index.md) or summarize them.
+> so you should leave the run you discarded unticked when you [export your runs](../exporting-tables/index.md) or [summarize them](../exporting-run-summaries/index.md).

@@ -320,6 +320,10 @@ body:has(.overview) .site-footer { scroll-snap-align: end; }
 .plain h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
 .plain h2 { margin-top: 2.5rem; font-size: clamp(1.6rem, 3vw, 2.2rem); }
 .plain img { max-width: 100%; height: auto; }
+/* A table that is wider than a narrow screen scrolls sideways on its own. */
+.plain table { display: block; overflow-x: auto; border-collapse: collapse; font-size: 0.95rem; line-height: 1.4; }
+.plain :is(th, td) { padding: 0.5rem 0.7rem; border-bottom: 1px solid color-mix(in srgb, var(--app) 30%, #ffffff); text-align: left; vertical-align: top; }
+.plain td:nth-child(3) { min-width: 14rem; }
 .path { display: flex; flex-wrap: wrap; gap: 0 0.4rem; font-weight: 600; }
 
 /* ---- The colored band at the top of a page, and the raised links ---- */
