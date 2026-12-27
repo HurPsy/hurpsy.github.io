@@ -9,6 +9,11 @@ draft: true
 The **Run table** tab of the output app shows you what happened in your runs, trial by trial.
 You select an experiment on the left to see its table.
 
+![The Run table tab, with one row for each trial of the picked run. The lists that choose the rows are above the table, the list of columns is beside it with its tooltip, and the preview of the run is on the right.](run-table.png)
+
+*The tooltip was moved up in this picture on purpose, so that it doesn't cover the list of columns.
+In the app, it appears over the list when you point at its heading.*
+
 With the first two lists above the table, you decide what its rows are:
 
 - **Picked run** shows the run you selected in the [Runs tab](../runs-tab/index.md),

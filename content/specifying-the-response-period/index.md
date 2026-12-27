@@ -21,5 +21,6 @@ and you end up with your single step pattern bracketed by the response period ma
 
 From now on, every session trial based on this trial pattern
 will be accepting responses in the single step built from its step pattern.
+Reaction times count from the start of this period.
 The next thing you do is to [specify which responses are accepted](../specifying-accepted-responses/index.md).
 You can also decide whether the period [ends on a response](../ending-the-response-period-on-a-response/index.md).

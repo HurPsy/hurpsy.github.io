@@ -15,6 +15,9 @@ you will be back on the run view of the session app, which now tells you how the
   You will [import them into the output app](../importing-runs/index.md) later.
 - **Run pictures kept in** shows the folder of the [run pictures](../kept-run-pictures/index.md), if you have chosen to keep them.
 
+Each trial is recorded as soon as it ends,
+so a run that was stopped early keeps its completed trials.
+
 You can't change any of these lines, but you can still write something in the **Notes** box.
 The **Run session** button is gray now, because each run needs a participant code of its own.
 You click **Back to package** to prepare another run.
