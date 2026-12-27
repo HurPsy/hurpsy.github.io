@@ -21,8 +21,7 @@ subject: apps
 - [You keep the runs of all your experiments in one library.](../choosing-a-library-folder/index.md)
 - [You find the runs you need by their dates, by how they ended or by the version of your experiment.](../filtering-the-runs/index.md)
 - You decide which one stays, when two different versions of the same run arrive.
-- You [choose which runs](../runs-tab/index.md) go into your tables,
-  and you write down the reason when you leave one out.
+- You choose which of [your runs](../runs-tab/index.md) go into each file or summary.
 - You keep test runs and robot runs out of your tables, unless you want to see them.
 
 ## You look at what happened

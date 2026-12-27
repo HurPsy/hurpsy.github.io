@@ -32,5 +32,6 @@ The **Experiment** and **Export** menus are gray until you select an experiment 
 
 ## Export
 
-- **Run Table...** will save the run table, just as you see it, as an Excel or CSV file.
+- **Run Table...** will let you tick the runs you want, and save their tables as Excel or CSV files.
+  You can put all the runs in one file, or give each run a file of its own.
 - **Summaries...** will let you build a sheet of means, medians or counts for each participant and condition.
