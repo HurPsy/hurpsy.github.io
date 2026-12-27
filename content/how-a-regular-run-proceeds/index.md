@@ -46,8 +46,5 @@ will have been turned into a picture.
 ![A step with T and L shapes in different orientations, scattered around the middle of a gray screen.](step-with-shapes.png)
 ![A step which asks whether a target shape was seen, with a sketch of the two Shift keys for the answers Seen and Not seen.](step-with-question.png)
 
-*In a real-world experiment intended for results worthy of a publication,
-there would probably be a fixed starting step in every trial.
-It would display a fixation cross or a rotating crescent (now, that's an idea!)
-to help a participant focus on the screen center and prepare for a multi-step trial.
-Here, you are only seeing examples from mock experiments that won't go beyond demonstrating the apps.*
+*The sample pictures here do not show the [fixation step](../a-fixation-step/index.md) that we designed on another page.
+In a real run, every trial would start with it, to help the participant focus on the screen center.*

@@ -10,6 +10,7 @@ When you click the button with the two-way arrow in a [duration definition](../d
 you can add an upper limit.
 Each step then gets a random duration between the two limits,
 so it is harder for your participants to guess when the next step will come.
+This is useful for [a fixation step](../a-fixation-step/index.md), for example.
 
 ![The definition jittered-fixation with its lower limit and, on a second line, its upper limit.](duration-range.png)
 

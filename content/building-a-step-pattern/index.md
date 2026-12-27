@@ -22,3 +22,4 @@ based on this blueprint that you came up with.
 
 Once your step pattern is built, you can [choose its duration](../choosing-a-duration-for-a-step-pattern/index.md)
 and [specify the response period](../specifying-the-response-period/index.md) of your trial pattern.
+You can also [copy it into other trial patterns](../copying-a-step-pattern/index.md).
