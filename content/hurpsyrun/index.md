@@ -2,7 +2,7 @@
 title: "HurPsyRun"
 description: "This is the run app, which runs your sessions and records the responses of your participants."
 layout: app
-point_icons: ["StepPattern", "Response"]
+point_icons: ["StepPattern"]
 color: "#b84a00"
 paper: "#f1dbcc"
 link_color: "#963c00"
@@ -11,25 +11,10 @@ weight: 3
 subject: apps
 ---
 
-## You time your steps by the refreshes of the screen
+## It shows the trials and times the responses
 
-- Your participants see each step full screen, for a planned number of screen refreshes,
-  and the run records tell you if any came late.
-- They see the stimuli at their true size, if the screen has been calibrated.
-- [They start each part of the session themselves, by pressing the space bar.](../how-a-regular-run-proceeds/index.md)
-- They respond with the keys and the mouse clicks that you accepted in your design.
-- They fill in your questionnaires between the trials.
-- You can stop a run with a combination of keys that is hard to press by accident.
-
-## You get the records of each run
-
-- You get your participants' responses and reaction times,
-  which are read at screen refreshes, so they may be up to one refresh too long (about 17 ms at 60 Hz).
-  The keyboard or mouse adds a delay of its own, which the app can't see.
-- You can look up which stimuli each trial showed, and the places planned for them.
-- You learn which responses were correct.
-- You see where the mouse clicks landed during a trial, even if they missed the stimuli.
-- You can compare the planned number of refreshes of each step with the number it got.
-- You keep the records of the completed trials, even if a run is stopped early.
-- You find the [run records](../when-a-run-ends/index.md) in HurPsySession,
-  because HurPsyRun sends them back there.
+- [After the initial questionnaire trials, HurPsySession hands control over to HurPsyRun.](../how-a-regular-run-proceeds/index.md)
+- HurPsyRun displays the run pictures of the steps, which HurPsySession has prepared.
+- It follows the durations of the steps as accurately as the screen refreshes allow.
+- It starts the reaction timer when the first step of the [response period](../specifying-the-response-period/index.md)
+  appears on the screen.
