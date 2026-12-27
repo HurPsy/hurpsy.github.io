@@ -46,6 +46,9 @@ will have been turned into a picture.
 ![A step with T and L shapes in different orientations, scattered around the middle of a gray screen.](step-with-shapes.png)
 ![A step which asks whether a target shape was seen, with a sketch of the two Shift keys for the answers Seen and Not seen.](step-with-question.png)
 
+A participant can't end the run through the usual means of closing an app,
+but your staff can use a special key combination if the run does need to be aborted.
+
 When the last trial is over, the session app shows you [how the run went](../when-a-run-ends/index.md).
 
 *The sample pictures here do not show the [fixation step](../a-fixation-step/index.md) that we designed on another page.

@@ -27,4 +27,8 @@ The warning in this picture is what you see
 when you open the package on a computer with a different keyboard layout.
 You can still run the session, but you should [check the keys](../choosing-keys-for-a-run/index.md) first.
 
+The **Preview...** button shows every step of the selected session on the screen where it will run,
+one click after another.
+The sizes are true if you have [calibrated that screen](../screen-calibration/index.md).
+
 When you are ready, you can [run the session](../running-a-session/index.md) you have selected.

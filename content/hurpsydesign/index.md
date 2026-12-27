@@ -15,8 +15,8 @@ subject: apps
 - [You import or define visual stimuli.](../stimuli/index.md)
 - [You create locators that will place visual stimuli on screen.](../locators/index.md)
 - [You define modifiers that will change the appearance of visual stimuli.](../adding-a-modifier/index.md)
-- [You group your stimuli into sets that sessions will pick from.](../sets/index.md)
-- [You define the responses you expect from your participants.](../responses/index.md)
+- [You group your stimuli, locators or modifiers into sets, and let sessions pick from them.](../sets/index.md)
+- [You define the responses your participants can give.](../responses/index.md)
 - [You add questionnaire items to ask your participants questions.](../questionnaire-items/index.md)
 - [You import items from your other experiments.](../importing-items-from-an-experiment-file/index.md)
 
@@ -25,6 +25,9 @@ subject: apps
 - [You add block patterns](../adding-a-block-pattern/index.md), and [trial patterns](../adding-a-trial-pattern/index.md) inside them.
 - [You define how long your steps will take.](../duration-definitions/index.md)
 - [You pair stimuli with locators in step patterns.](../building-a-step-pattern/index.md)
+- You copy [trial patterns](../copying-a-trial-pattern/index.md) and [step patterns](../copying-a-step-pattern/index.md)
+  instead of building them again.
+- You add [questionnaire trials](../adding-a-questionnaire-trial/index.md) and [instructions](../an-instruction-trial/index.md).
 - [You choose the responses that a trial will accept](../specifying-accepted-responses/index.md), and [the ones that are correct.](../specifying-correct-responses/index.md)
 - [You shuffle the blocks.](../shuffling-the-blocks/index.md)
 - [You preview a sample trial.](../previewing-a-sample-trial/index.md)
@@ -34,4 +37,5 @@ subject: apps
 ## [You build and export sessions](../building-a-session/index.md)
 
 - [You preview your sessions.](../session-preview/index.md)
-- [You export packages of sessions to run with your participants](../exporting-a-session-package/index.md), and you can limit how many times each session is run for data on a computer.
+- [You export packages of sessions to run with your participants.](../exporting-a-session-package/index.md)
+- [You can limit how many times each computer runs a session for data.](../run-counts/index.md)

@@ -1,0 +1,51 @@
+---
+title: "Run table tab of the output app"
+app: hurpsyoutput
+subject: output
+weight: 95
+draft: true
+---
+
+The **Run table** tab of the output app shows you what happened in your runs, trial by trial.
+You select an experiment on the left to see its table.
+
+With the first two lists above the table, you decide what its rows are:
+
+- **Picked run** shows the run you selected in the [Runs tab](../runs-tab/index.md),
+  and **All listed runs** shows all the runs that pass the [filters](../filtering-the-runs/index.md) there.
+- **One row per trial** lists the trials, and **One row per click** lists the clicks made in them.
+
+## You choose the columns
+
+You tick the columns you need in the list beside the table.
+
+- You drag the heading of a column to move it.
+- You double-click a heading to rename it.
+- **Reset** brings back the columns you had at first.
+
+The app keeps your choice of columns for each experiment.
+When you [export your tables](../exporting-tables/index.md), the files will have the same columns.
+
+## You choose the trials
+
+You can limit the table to **Answered trials**, **Correct trials** or **Wrong trials**,
+or keep **All trials** in it.
+
+## You compare the blocks
+
+Your blocks are listed under each other at first.
+When the table has one row per trial, you can also put the blocks side by side,
+so that every block gets its own copy of the columns.
+You have three ways to line them up:
+
+- **Side by side, by what was shown** puts the trials that showed the same thing in the same row.
+- **Side by side, combined** brings together all the trials that showed the same thing,
+  and gives you their mean reaction time and number of correct responses in each block.
+- **Side by side, by place in the block** puts the first trials of the blocks in the same row,
+  then the second trials, and so on.
+
+## You see the answers to your questionnaires
+
+The table leaves out your [questionnaire trials](../adding-a-questionnaire-trial/index.md),
+until you tick **Instructions and questionnaires**.
+You will find the answers in the **Questionnaire answers** column, once you tick it in the list of columns.
