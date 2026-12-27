@@ -23,16 +23,22 @@
 {{ with $app.Params.link_color }}{{ $colors = $colors | append (printf "--link: %s" .) }}{{ end }}
 {{ with $app.Params.panel_step }}{{ $colors = $colors | append (printf "--step: %s" .) }}{{ end }}
 <body{{ with $colors }} style="{{ delimit . "; " | safeCSS }}"{{ end }}>
-  {{- /* This button stays at the same place of the window on every page. On the "All pages" page itself, it leads nowhere. */ -}}
+  {{- /* This button stays at the same place of the window on every page except the home page, where it would lead nowhere. */ -}}
+  {{ if not .IsHome }}
+  <a class="to-home way" href="{{ site.Home.RelPermalink }}" aria-label="{{ site.Title }}, the home page">{{ site.Title }}<span class="diamond"></span></a>
+  {{ end }}
+  {{- /* This link stands at the top of every page and scrolls away with it. The footer repeats it. On the "All pages" page itself, it leads nowhere. */ -}}
   {{ $index := site.GetPage "/all-pages" }}
+  {{ $stripes := `<svg viewBox="0 0 20 16" aria-hidden="true"><path d="M1.5 2H18.5M1.5 8H18.5M1.5 14H18.5"/></svg>` | safeHTML }}
   {{ if eq .RelPermalink $index.RelPermalink }}
-  <span class="to-index" aria-current="page">{{ $index.Title }}</span>
+  <span class="to-index" aria-current="page">{{ $stripes }}{{ $index.Title }}</span>
   {{ else }}
-  <a class="to-index way" href="{{ $index.RelPermalink }}">{{ $index.Title }}<span class="diamond"></span></a>
+  <a class="to-index" href="{{ $index.RelPermalink }}">{{ $stripes }}{{ $index.Title }}</a>
   {{ end }}
   {{ block "main" . }}{{ end }}
   <footer class="site-footer">
     <span>HurPsy, by Hürol Aslan</span>
+    {{ if ne .RelPermalink $index.RelPermalink }}<a class="to-index" href="{{ $index.RelPermalink }}">{{ $stripes }}{{ $index.Title }}</a>{{ end }}
     {{- /* On the home page and the apps' own pages, this button stays at the bottom right of a wide window. In a narrow one, it stands in the footer. */ -}}
     {{ if or .IsHome (eq .Layout "app") }}
     {{ with site.GetPage "/what-you-should-know" }}<a class="to-notes way" href="{{ .RelPermalink }}">{{ .Title }}<span class="diamond"></span></a>{{ end }}

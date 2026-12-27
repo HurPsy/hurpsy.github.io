@@ -21,18 +21,26 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.2; le
 a { color: var(--app); text-underline-offset: 0.18em; }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 
-/* ---- The "All pages" button, which stays at the top left of the window on every page and looks raised like the arrow buttons ---- */
-.to-index {
+/* ---- The HurPsy button, which leads to the home page. It stays at the top left of the window and looks raised like the arrow buttons ---- */
+.to-home {
   position: fixed; z-index: 10; top: 1rem; left: var(--side); padding: 0.55rem 0.9rem 0.6rem 1.1rem;
   border-radius: 0.6rem; color: var(--text); background: #f3f8f9; font-weight: 600; line-height: 1.3; transition: background 0.15s;
   box-shadow: inset 2px 2px 1px #ffffff, inset -2px -2px 2px rgb(18 52 59 / 0.22), 0 2px 3px rgb(18 52 59 / 0.25), 0 6px 14px rgb(18 52 59 / 0.18);
 }
-.to-index .diamond { margin: 0 0.2em 0 0.8em; }
-a.to-index:hover { background: #ffffff; }
-/* On the "All pages" page itself, the button looks pressed. */
-a.to-index:active, span.to-index { background: #dfe9eb; box-shadow: inset 2px 2px 3px rgb(18 52 59 / 0.4), inset -1px -1px 1px #ffffff; }
-span.to-index { padding-right: 1.1rem; }
-@media print { .to-index { display: none; } }
+.to-home .diamond { margin: 0 0.2em 0 0.8em; }
+.to-home:hover { background: #ffffff; }
+.to-home:active { background: #dfe9eb; box-shadow: inset 2px 2px 3px rgb(18 52 59 / 0.4), inset -1px -1px 1px #ffffff; }
+
+/* ---- The "All pages" link, with three stripes and no border. It stands at the top middle of a page, scrolls away with it, and comes again in the footer ---- */
+.to-index { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.55rem 0.9rem 0.6rem; border-radius: 0.6rem; color: inherit; font-weight: 600; line-height: 1.3; text-decoration: none; }
+.to-index svg { width: 1.25rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
+a.to-index:hover { background: color-mix(in srgb, currentColor 14%, transparent); }
+body > .to-index { position: absolute; z-index: 5; top: 1rem; left: 50%; transform: translateX(-50%); }
+body:has(.band) > .to-index { color: #ffffff; }
+.site-footer .to-index { margin: 0 auto; font-size: 1rem; }
+/* A narrow window has no room in the middle, so the link stands at the right there. */
+@media (max-width: 48rem) { body > .to-index { left: auto; right: calc(var(--side) - 0.9rem); transform: none; } }
+@media print { .to-home, .to-index { display: none; } }
 
 /* ---- The "What you should know" button of the home page and the app pages. It is raised too, but it has fainter edges and lighter letters, because it is wider ---- */
 .to-notes {
@@ -48,7 +56,7 @@ span.to-index { padding-right: 1.1rem; }
   html:has(.sheet) { --foot: 4.6rem; scroll-padding-bottom: var(--foot); }
 }
 
-/* When the window has no empty margin for the "All pages" button, the pages keep this much room free for it at the top. */
+/* When the window has no empty margin for the HurPsy button, the pages keep this much room free for it at the top. */
 html:has(.sheet, .band) { --room: 1.5rem; scroll-padding-top: var(--room); }
 @media (max-width: 97rem) { html:has(.sheet) { --room: 4.6rem; } }
 @media (max-width: 80rem) { html:has(.band) { --room: 4.6rem; --band-top: 4.6rem; } }
@@ -64,9 +72,9 @@ html:has(.sheet, .band) { --room: 1.5rem; scroll-padding-top: var(--room); }
 .splash a { color: inherit; }
 .go { align-self: flex-start; padding: 0.7rem 1.4rem; border: 2px solid currentColor; border-radius: var(--round); text-decoration: none; font-weight: 600; }
 .splash .go:hover { background: var(--text); color: #ffffff; }
-/* The link to the home page stands beside the "All pages" button. */
-.back { position: absolute; top: 1.4rem; left: calc(var(--side) + 9.6rem); display: flex; gap: 1.5rem; font-weight: 600; }
 .pause { position: absolute; top: 1.1rem; right: var(--side); padding: 0.35rem 0.9rem; border: 2px solid currentColor; border-radius: 2rem; background: none; color: inherit; font: 600 0.9rem var(--font); cursor: pointer; }
+/* On a narrow window, this button stands under the row of icons, beside the down arrow. */
+@media (max-width: 48rem) { .pause { top: auto; bottom: 1.3rem; padding: 0.3rem 0.7rem; } }
 
 /* An app's own splash takes a pale tint of the app's color, and it stays in place while the page slides over it. */
 .splash.app {

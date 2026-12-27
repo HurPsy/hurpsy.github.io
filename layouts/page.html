@@ -7,17 +7,11 @@
 {{ if not $icon }}{{ with .Params.app }}{{ with site.GetPage . }}{{ $icon = .Params.icon }}{{ end }}{{ end }}{{ end }}
 <header class="band raised">
   {{ with $icon }}<div class="backdrop" aria-hidden="true">{{ (resources.Get (printf "icons/%s.svg" .)).Content | safeHTML }}</div>{{ end }}
-  {{ template "path" . }}
+  {{- /* The link above the title leads to the page of the app that this page belongs to. */ -}}
+  {{ with .Params.app }}{{ with site.GetPage . }}<nav class="path" aria-label="App"><a href="{{ .RelPermalink }}">{{ .Title }}</a></nav>{{ end }}{{ end }}
   <h1>{{ .Title }}</h1>
 </header>
 <main class="plain raised">
   {{ .Content }}
 </main>
-{{ end }}
-
-{{ define "path" }}
-<nav class="path" aria-label="Path">
-  <a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
-  {{ with .Params.app }}{{ with site.GetPage . }}› <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
-</nav>
 {{ end }}

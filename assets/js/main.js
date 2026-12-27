@@ -124,7 +124,7 @@ if (points) {
     const sheetTop = sheet.getBoundingClientRect().top + scrollY;
     const { paddingTop, paddingBottom } = getComputedStyle(sheet);
     const space = parseFloat(paddingTop);
-    // This is the room that the style sheet keeps free above a panel, so that the "All pages" button doesn't cover it.
+    // This is the room that the style sheet keeps free above a panel, so that the HurPsy button doesn't cover it.
     const room = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 16;
     const gap = parseFloat(getComputedStyle(points).rowGap);
     const heights = panels.map((panel, i) => {

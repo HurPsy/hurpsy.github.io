@@ -1,9 +1,6 @@
 {{ define "main" }}
 <header class="band raised">
   <div class="backdrop" aria-hidden="true">{{ (resources.Get "icons/HurPsy.svg").Content | safeHTML }}</div>
-  <nav class="path" aria-label="Path">
-    <a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
-  </nav>
   <h1>{{ .Title }}</h1>
 </header>
 <main class="plain raised">
