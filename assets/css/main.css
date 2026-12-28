@@ -83,6 +83,8 @@ html:has(.sheet, .band) { --room: 1.5rem; scroll-padding-top: var(--room); }
   background: color-mix(in srgb, var(--app) 17%, #ffffff);
 }
 .splash.app h1 { font-size: clamp(2.3rem, 9vw, 8rem); }
+/* The space at the top follows the height of the window, which is too little on a phone, so the title gets more there. The gap above the "Look inside" button gives up the same amount, so that the page still fits the screen. */
+@media (max-width: 48rem) { .splash.app { padding-top: 5.6rem; } .splash.app p { margin-bottom: 1.2rem; } }
 
 /* ---- The HurPsy icon at the right of the splash screens ---- */
 .emblem { position: absolute; top: 39svh; right: var(--side); width: var(--wide); height: var(--wide); border-radius: 50%; transform: translateY(-50%); --wide: min(30vw, 52svh); }
