@@ -1,5 +1,5 @@
 ---
-title: "Starting view of the output app"
+title: "Starting view"
 app: hurpsyoutput
 subject: output
 weight: 10

@@ -1,5 +1,5 @@
 ---
-title: "The Experiment Pattern view"
+title: "Experiment Pattern view"
 app: hurpsydesign
 subject: basics
 weight: 20

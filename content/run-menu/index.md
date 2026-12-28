@@ -1,5 +1,5 @@
 ---
-title: "Run menu of the session app"
+title: "Run menu"
 app: hurpsysession
 subject: sessions
 weight: 110

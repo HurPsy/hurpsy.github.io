@@ -27,6 +27,14 @@ When the import is over, a message will report how it went.
 
 Your runs will then be listed in the [Runs tab](../runs-tab/index.md).
 
+Every import adds to the runs you already have, even if they come from the sessions of different experiments.
+The app lists your experiments on the left, with the number of runs you have for each,
+and **All experiments** shows how many runs you have in total.
+
+![The list of experiments, with three experiments and the number of runs for each. All experiments, at the top, shows the total.](experiments-list.png)
+
+You select an experiment in this list to see only its runs.
+
 ## When a run arrives in two versions
 
 A run may arrive again with recorded trials that differ from the ones in your library.

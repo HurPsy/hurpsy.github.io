@@ -1,5 +1,5 @@
 ---
-title: "Exporting run summaries from the output app"
+title: "Exporting run summaries"
 app: hurpsyoutput
 subject: output
 weight: 130

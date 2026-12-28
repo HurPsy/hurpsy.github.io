@@ -1,6 +1,7 @@
 ---
 title: "HurPsyRun"
 description: "This is the run app, which runs your sessions and records the responses of your participants. You don't open this app yourself. The session app starts it when a run begins."
+general_name: "run app"
 layout: app
 point_icons: ["StepPattern", "Table"]
 color: "#b84a00"

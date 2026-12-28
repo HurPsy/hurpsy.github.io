@@ -1,5 +1,5 @@
 ---
-title: "Exporting tables from the output app"
+title: "Exporting tables"
 app: hurpsyoutput
 subject: output
 weight: 100
@@ -23,6 +23,6 @@ You can tick other runs too, to include them in the export.
   or [in a separate file for each run](../exporting-separate-data-files/index.md).
 - The last two options are the kinds of files you can export.
 
-The data files will have the same columns as the table in the **Run table** tab.
+The data files will have the same columns as the table in the [**Run table** tab](../run-table-tab/index.md).
 
 If you need means instead of the data from every trial, you can [export run summaries](../exporting-run-summaries/index.md).

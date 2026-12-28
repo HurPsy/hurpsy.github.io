@@ -1,6 +1,7 @@
 ---
 title: "HurPsyDesign"
 description: "This is the design app, which enables you to design your experiment without writing code."
+general_name: "design app"
 layout: app
 point_icons: ["Stimulus", "TrialPattern", "Session"]
 color: "#3f51b5"

@@ -7,6 +7,7 @@ paper: "#f6efd9"
 # in its own settings, and its "weight" line decides its place there.
 # A subject with a "main" page takes its heading from that page and links to it.
 # The "icon" of a subject is a file in assets/icons, and it stands in the colored band of every page of the subject.
+# A subject with "show_apps" mixes the pages of several apps, so the general name of its app follows each title.
 # The pages of a subject without an icon show the icon of their app.
 subjects:
   - id: apps
@@ -51,6 +52,7 @@ subjects:
   - id: sessions
     icon: Session
     title: "Sessions"
+    show_apps: true
   - id: output
     icon: Table
     title: "Runs in the output app"

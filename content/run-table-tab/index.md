@@ -1,13 +1,12 @@
 ---
-title: "Run table tab of the output app"
+title: "Run table tab"
 app: hurpsyoutput
 subject: output
 weight: 95
-draft: true
 ---
 
 The **Run table** tab of the output app shows you what happened in your runs, trial by trial.
-You select an experiment on the left to see its table.
+You select [an experiment on the left](../importing-runs/index.md) to see its table.
 
 ![The Run table tab, with one row for each trial of the picked run. The lists that choose the rows are above the table, the list of columns is beside it with its tooltip, and the preview of the run is on the right.](run-table.png)
 
@@ -36,21 +35,31 @@ When you [export your tables](../exporting-tables/index.md), the files will have
 You can limit the table to **Answered trials**, **Correct trials** or **Wrong trials**,
 or keep **All trials** in it.
 
+![The open list of trials, with the choices All trials, Answered trials, Correct trials and Wrong trials.](choosing-the-trials.png)
+
 ## You compare the blocks
 
 Your blocks are listed under each other at first.
+
+![The run table of a Stroop test with the blocks under each other. The last trials of the Word Block are followed by the first trials of the Color Block.](blocks-under-each-other.png)
+
 When the table has one row per trial, you can also put the blocks side by side,
 so that every block gets its own copy of the columns.
 You have three ways to line them up:
 
 - **Side by side, by what was shown** puts the trials that showed the same thing in the same row.
 - **Side by side, combined** brings together all the trials that showed the same thing,
-  and gives you their mean reaction time and number of correct responses in each block.
+  and gives you the mean reaction time of the correct ones,
+  the number of correct responses and the number of trials in each block.
 - **Side by side, by place in the block** puts the first trials of the blocks in the same row,
   then the second trials, and so on.
 
+![The same run with its blocks side by side, combined. Each row stands for a word and its color, and the results of the Word Block and the Color Block are next to each other.](blocks-side-by-side.png)
+
 ## You see the answers to your questionnaires
 
-The table leaves out your [questionnaire trials](../adding-a-questionnaire-trial/index.md),
+The table leaves out your instructions and your [questionnaire trials](../adding-a-questionnaire-trial/index.md),
 until you tick **Instructions and questionnaires**.
 You will find the answers in the **Questionnaire answers** column, once you tick it in the list of columns.
+
+![The run table with the Instructions and questionnaires box ticked. The first three rows show the answers to the questionnaires, the next rows are the instructions, and the other trials follow them.](questionnaire-answers.png)

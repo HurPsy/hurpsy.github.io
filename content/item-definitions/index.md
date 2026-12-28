@@ -1,5 +1,5 @@
 ---
-title: "The Item Definitions view"
+title: "Item Definitions view"
 app: hurpsydesign
 subject: basics
 weight: 10

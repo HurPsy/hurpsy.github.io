@@ -1,6 +1,7 @@
 ---
 title: "HurPsyOutput"
 description: "This is the output app, which collects the records of your runs and turns them into tables."
+general_name: "output app"
 layout: app
 point_icons: ["Session", "Preview", "Table"]
 color: "#546e7a"
@@ -25,11 +26,11 @@ subject: apps
 
 ## You look at what happened
 
-- You see your trials or the clicks made in them in a table,
-  and you choose, order and rename its columns.
-- You limit the table to the answered, the correct or the wrong trials.
-- You place the blocks side by side to compare them.
-- You can add the answers to your questionnaires to the table.
+- [You see your trials or the clicks made in them in a table,
+  and you choose, order and rename its columns.](../run-table-tab/index.md)
+- [You limit the table to the answered, the correct or the wrong trials.](../run-table-tab/index.md)
+- [You place the blocks side by side to compare them.](../run-table-tab/index.md)
+- [You can add the answers to your questionnaires to the table.](../run-table-tab/index.md)
 - [You link your experiment file, if you want to see the names of your locators.](../output-app-menus/index.md)
 - You go through a run step by step, to see [what the session planned](../previewing-a-run/index.md).
 - You can [replay a run](../replaying-a-run/index.md), which is redrawn from the session

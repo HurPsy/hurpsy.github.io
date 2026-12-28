@@ -1,5 +1,5 @@
 ---
-title: "Settings dialog of the session app"
+title: "Settings dialog"
 app: hurpsysession
 subject: sessions
 weight: 150

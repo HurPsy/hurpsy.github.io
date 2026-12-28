@@ -1,5 +1,5 @@
 ---
-title: "Menus of the output app"
+title: "Menus"
 app: hurpsyoutput
 subject: output
 weight: 20

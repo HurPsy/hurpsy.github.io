@@ -5,6 +5,11 @@ subject: apps
 weight: 5
 ---
 
+> [!INFO] Older examples
+> The examples on this site may differ from the apps you use now, and from each other, especially for the newer features.
+> Many of them were made before the current versions of the apps.
+> They will be updated as often as possible.
+
 This page collects the details behind what the apps do,
 so that you can decide what they mean for your experiment.
 

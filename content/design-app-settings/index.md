@@ -1,5 +1,5 @@
 ---
-title: "Settings panel of the design app"
+title: "Settings panel"
 app: hurpsydesign
 subject: basics
 weight: 130

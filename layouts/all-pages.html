@@ -37,6 +37,7 @@
 {{ with .subject.main }}{{ $main = site.GetPage (printf "/%s" .) }}{{ if not $main }}{{ errorf "The main page %q of the index does not exist." . }}{{ end }}{{ end }}
 {{ $title := .subject.title }}
 {{ with $main }}{{ $title = .Title }}{{ end }}
+{{ $showApps := .subject.show_apps }}
 <section class="subject" data-title="{{ $title }}">
   <h2>
     <button type="button" aria-expanded="true" aria-controls="subject-{{ .subject.id }}">
@@ -49,8 +50,8 @@
     <ul>
       {{ range .pages }}
       {{ if ne . $main }}
-      {{ $app := . }}{{ with .Params.app }}{{ $app = site.GetPage . }}{{ end }}
-      <li style="{{ printf "--app: %s; --link: %s" $app.Params.color ($app.Params.link_color | default $app.Params.color) | safeCSS }}"><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{ $title := .Title }}{{ $app := . }}{{ with .Params.app }}{{ $app = site.GetPage . }}{{ end }}
+      <li style="{{ printf "--app: %s; --link: %s" $app.Params.color ($app.Params.link_color | default $app.Params.color) | safeCSS }}"><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ if $showApps }}{{- /* A title that already names the app doesn't need the name again. */ -}}{{ with $app.Params.general_name }}{{ if not (in $title .) }} <span class="of-app">· {{ . }}</span>{{ end }}{{ end }}{{ end }}</li>
       {{ end }}
       {{ end }}
     </ul>

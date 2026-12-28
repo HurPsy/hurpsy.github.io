@@ -1,5 +1,5 @@
 ---
-title: "Runs tab of the output app"
+title: "Runs tab"
 app: hurpsyoutput
 subject: output
 weight: 50
