@@ -11,13 +11,14 @@ You choose one from the last list above the table.
 ## Blocks under each other
 
 Your blocks are listed under each other at first.
+You can scroll down the table to see where one block ends and the next one begins.
 
-![The run table of a Stroop test with the blocks under each other. The last trials of the Word Block are followed by the first trials of the Color Block.](blocks-under-each-other.png)
+![The run table of a Stroop test with the blocks under each other. Trial 41, the last one listed from the Word Block, is followed by trial 44 of the Color Block. The Instructions and questionnaires box is not ticked.](blocks-under-each-other.png)
 
 > [!INFO] Where did trials 42 and 43 go?
-> The table skips your instructions and your [questionnaire trials](../adding-a-questionnaire-trial/index.md) at first.
-> That is why the trial numbers can jump, as they do from 41 to 44 in this picture.
-> When you want to see those trials too, you tick **Instructions and questionnaires** above the table.
+> When **Instructions and questionnaires** is not ticked, the table skips over the numbers of those trials.
+> That is why the trial numbers jump from 41 to 44 in this picture.
+> You can [tick that box](../run-table-tab/index.md#you-include-the-instructions-and-questionnaires) to see the skipped trials too.
 
 ## Blocks side by side
 
