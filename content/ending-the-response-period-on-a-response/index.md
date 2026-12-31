@@ -12,7 +12,7 @@ based on this trial pattern will end
 as soon as an [accepted response](../specifying-accepted-responses/index.md) is received.
 The trial then goes on with the step after the period, or ends if there is none.
 
-![The ticked Ends on response check box, with its tooltip.](ends-on-response.png)
+![The ticked Response period ends on a response check box, with its tooltip.](ends-on-response.png)
 
 You can uncheck it, if you have made some special arrangements
 that will require the steps of the response period to run their durations,
