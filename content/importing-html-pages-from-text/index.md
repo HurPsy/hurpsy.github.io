@@ -15,7 +15,7 @@ and have them displayed like an [HTML page](../html-stimuli/index.md) with a sty
 *If you didn't want that either, why are you here, reading this page?*
 In that case, you just click the **HTML pages from text...** option of the **Import** menu in the design app.
 
-![The open Import menu of the design app, with the tooltip of the HTML pages from text option, which tells how the text becomes a page.](html-pages-from-text-menu.png)
+![The open Import menu of the design app, with the tooltip of the HTML pages from text option, which says that each text file becomes a page.](html-pages-from-text-menu.png)
 
 You pick the text file in the file window that comes up, and make your decisions in this dialog:
 
