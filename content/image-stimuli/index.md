@@ -15,5 +15,5 @@ you can set its width and height [in millimeters](../sizes-in-millimeters/index.
 The lock between them [keeps its proportions](../resizing-with-locked-proportions/index.md) while you change its size.
 
 If your other images need the same size,
-you can [copy it to them](../copying-properties-to-others/index.md).
+you can [edit them together](../editing-several-stimuli/index.md).
 You can also click the eye button to [preview your image](../previewing-a-stimulus/index.md).
