@@ -10,7 +10,7 @@ you will click on the top pencil icon to specify the [responses](../responses/in
 accepted by the trials based on that trial pattern.
 *No, we are not entertaining objections to our icon choice.*
 
-![The open details of the trial pattern single-target-left, with the tooltip of the pencil button next to Accepted responses.](accepted-responses-button.png)
+![The Accepted responses and Correct responses rows, with the tooltip of the pencil button next to Accepted responses.](accepted-responses-button.png)
 
 In the dropdown that pops up, you can check the responses
 which will be accepted by a trial of this pattern.
