@@ -15,7 +15,7 @@ If you change a definition later, every step pattern that uses it follows the ch
 You select your block pattern, open **Block pattern details**,
 and click **Duration Definitions**.
 
-![The details of Block 1, with the closed Duration Definitions panel and its tooltip.](open-duration-definitions.png)
+![The details of Block-1, with the closed Duration Definitions panel and its tooltip.](open-duration-definitions.png)
 
 ## You add a definition
 
