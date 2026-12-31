@@ -21,5 +21,10 @@ Each subfolder has its own card there, which tells you how many files it holds.
 - You click the card of a subfolder to open it, if you want only some of its files.
 - You click the button at the bottom, which tells you how many stimuli you are adding.
 
-The **Stimuli** list then shows the same subfolders,
-so your stimuli stay as sorted as your files are.
+After you add your stimuli, the **Stimuli** list still shows them in the same subfolders,
+so they stay as sorted as your files are.
+
+![The Stimuli list with a card for each of the subfolders Concave, Irregular, Polygons and Stars, and the number of stimuli in each one.](subfolders-in-stimuli-list.png)
+
+> [!INFO] Just so that you know
+> Once you have added your stimuli, you shouldn't rename their files or the subfolders that hold them.
