@@ -5,11 +5,10 @@ subject: basics
 weight: 30
 ---
 
-When you add stimuli from your own files, the design app copies those files
-into the folder of your experiment.
+The design app picks your stimulus files from the folder of your experiment and its subfolders.
 If you haven't saved your experiment yet, the app asks you to save it first.
 
-![The message that asks you to save the experiment first, because its folder becomes the working folder.](save-first-message.png)
+![The message that asks you to save the experiment first, because the stimulus files are picked from its folder and subfolders.](save-first-message.png)
 
 After you click **OK**, you choose a folder and a name for your experiment file.
 

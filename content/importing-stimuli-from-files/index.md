@@ -16,6 +16,8 @@ You can import three kinds of files:
 - You can [import HTML pages](../importing-html-pages/index.md), such as your instructions.
 - You can [import shape stimuli](../importing-shape-stimuli/index.md), which are simple drawings.
 
+If you have many files, you can sort them first and [import them from subfolders](../importing-stimuli-from-subfolders/index.md).
+
 Each file becomes a stimulus with the name of the file.
 If your new stimuli need the same size,
 you can set it for one of them and [copy it to the others](../copying-properties-to-others/index.md).
