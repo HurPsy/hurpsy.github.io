@@ -13,7 +13,7 @@ or in the [subfolders of that folder](../importing-stimuli-from-subfolders/index
 
 You can select several files at once, so you don't have to add them one by one.
 
-![The file window with eight shape files selected, which are the letters L and T in four positions.](import-shapes.png)
+![The Add shape stimuli window of the design app, with eight shape files ticked, which are the letters L and T in four positions, and the button Add 8 stimuli.](import-shapes.png)
 
 Each file becomes a stimulus with the name of the file.
 Your new shapes keep the proportions of their drawings,
