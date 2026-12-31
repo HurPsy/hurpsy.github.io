@@ -19,10 +19,17 @@ The details column shows the properties you can change for all of them.
 ![The Stimuli list with all six images ticked, and the Edit several column with the width and height of the images.](ticked-images.png)
 
 When you type a new width or height, all the ticked images take it.
-If your images have different sizes and you want to keep the differences,
-you can multiply their sizes by the same factor instead.
+You can also multiply their sizes by the same factor.
 You click the badge next to **Width** or **Height**, and then you choose the factor.
 
 ![The Edit several column with the slider and the box for the factor, and the old and new sizes of the images under them.](size-factor.png)
+
+The factor is most useful when your stimuli have different sizes to start with.
+The boxes for the width and the height then say "varies",
+and each stimulus grows or shrinks in proportion to its own size.
+If your stimuli are in [subfolders](../importing-stimuli-from-subfolders/index.md),
+you can tick a whole subfolder at once.
+
+![The Stimuli list with four ticked subfolders of shapes, and the Edit several column with a factor for shapes of different sizes.](different-sizes.png)
 
 You click **Done** to keep your changes, or **Cancel** to bring back the old values.
