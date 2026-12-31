@@ -9,7 +9,7 @@ A **text box** lets your participants type their answers.
 In the design app, you can also decide which answers it accepts.
 The text box in this picture asks for a four-digit number.
 
-![The text box enter-number in the Questionnaire items list, and its label, placeholder, message and answer limits in the details column.](text-box-for-a-number.png)
+![The text box enter-number selected in the Questionnaire items list, and its label, placeholder, message and answer limits in the details column.](text-box-for-a-number.png)
 
 - **Label** is the text that tells your participants what to enter.
 - **Placeholder** is the hint they see in the box while it is empty.
