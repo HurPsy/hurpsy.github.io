@@ -20,9 +20,10 @@ The details column shows the properties you can change for all of them.
 
 When you type a new width or height, all the ticked images take it.
 You can also multiply their sizes by the same factor.
-You click the badge next to **Width** or **Height**, and then you choose the factor.
+You click the badge next to **Width** or **Height**,
+and then you move the slider or type the factor yourself, such as 2.25.
 
-![The Edit several column with the slider and the box for the factor, and the old and new sizes of the images under them.](size-factor.png)
+![The Stimuli list with all six images ticked, and the Edit several column with a typed factor of 2.25, the slider, and the old and new sizes of the images.](size-factor.png)
 
 The factor is most useful when your stimuli have different sizes to start with.
 The boxes for the width and the height then say "varies",

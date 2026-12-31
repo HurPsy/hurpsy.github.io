@@ -16,4 +16,7 @@ The lock between them [keeps its proportions](../resizing-with-locked-proportion
 
 If your other images need the same size,
 you can [edit them together](../editing-several-stimuli/index.md).
+
+![The Stimuli list with all six images ticked, and the Edit several column with a typed factor of 2.25, the slider, and the old and new sizes of the images.](../editing-several-stimuli/size-factor.png)
+
 You can also click the eye button to [preview your image](../previewing-a-stimulus/index.md).
