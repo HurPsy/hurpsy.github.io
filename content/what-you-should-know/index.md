@@ -48,10 +48,11 @@ The stimuli near the edges may then be cut off.
 
 ## Validation warnings
 
-The [validation](../validation/index.md) in the design app compares your items with the minimum session screen.
-It leaves out the items without a set size, such as most texts, and the members of [exclusion sets](../exclusion-sets/index.md),
-which are known only when a session is built.
-A [preview](../session-preview/index.md) helps you check these yourself.
+The [validation](../validation/index.md) in the design app checks if your items will be placed within the minimum session screen.
+However, its checks will be based on rough estimates for [text stimuli](../text-stimuli/index.md).
+It may also fail to account for members of [exclusion sets](../exclusion-sets/index.md),
+which won't be determined until a session is built.
+A [session preview](../session-preview/index.md) helps you check these yourself.
 
 ## Package checks
 
