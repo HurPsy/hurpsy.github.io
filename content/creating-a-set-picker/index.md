@@ -8,7 +8,7 @@ weight: 40
 [Selection sets](../selection-sets/index.md) come with an extra **[?]** symbol on their item rows in the design app.
 Here, you now have four sets of shape pairs containing the same forms of L and T shapes.
 
-![The Stimulus Sets list with the set LT-shapes and its four selection sets, and the tooltip of the Set picker button.](set-picker-button.png)
+![The Stimulus Sets list with the set LT_shapes and its four selection sets, and the tooltip of the Set picker button.](set-picker-button.png)
 
 If you want any of those four pairs to act as the target selection set, but in different sessions,
 you can create a **set picker**, which is basically a selection set of selection sets.

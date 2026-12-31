@@ -8,9 +8,7 @@ weight: 80
 In the design app, you just click on the minor button **[ · ]** on a parent [collection](../sets/index.md)
 to create a separate subset from it.
 
-![The Stimulus Sets list with the set LT-shapes selected, and the tooltip of the button at the end of its row.](make-subset-button.png)
-
-Here, you see its tooltip, but in a shifted position.
+![The Stimulus Sets list with the set LT-shapes, and the tooltip of the button at the end of its row.](make-subset-button.png)
 
 You can then choose the members of your subset in two ways:
 

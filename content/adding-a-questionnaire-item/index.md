@@ -9,7 +9,7 @@ In the [Item Definitions view](../item-definitions/index.md) of the design app,
 you click **Questionnaire items** and then the button with the blue plus sign.
 You pick the kind of item you need from its menu.
 
-![The Item Definitions column with Questionnaire items selected, and the open menu of the add button, which lists text box, check box, list box and button.](add-questionnaire-item.png)
+![The title row of the Questionnaire items list, and the open menu of the add button, which lists text box, check box, list box and button.](add-questionnaire-item.png)
 
 - With a **[text box](../text-boxes/index.md)**, your participants type their answers.
 - With a **[check box](../check-boxes/index.md)**, they tick to say yes.

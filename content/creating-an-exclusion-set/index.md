@@ -10,7 +10,7 @@ its name will substitute for the member the session builder picks from the set.
 In the case of this **target** set containing all members of its parent collection **Circles**,
 the name represents the one picked for the whole session.
 
-![The Stimulus Sets list with the selection set target selected, the tooltip of the Difference or exclusion set button, and the members and pick rules of target in the details column.](exclusion-set-button.png)
+![The Stimulus Sets list with the selection set target under Circles, and the tooltip of the Difference or exclusion set button.](exclusion-set-button.png)
 
 Now, if you want this target pick to appear alongside the members excluded from the pick,
 you will want to create an [exclusion set](../exclusion-sets/index.md).

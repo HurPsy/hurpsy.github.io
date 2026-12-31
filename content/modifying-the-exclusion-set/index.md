@@ -8,7 +8,7 @@ weight: 40
 As is the custom, you give your [exclusion set](../exclusion-sets/index.md) [a meaningful name](../renaming-by-double-clicking/index.md) in the design app,
 but other than that, you will only decide on the pick renewal frequency.
 
-![The Stimulus Sets list with the exclusion set nonTarget selected under target, and its pick renewal and pick order in the details column.](exclusion-set-properties.png)
+![The new exclusion set under target in the Stimulus Sets list, with the name nonTarget being typed in, and its pick renewal and pick order in the details column, which still shows the name the app gave it.](naming-the-exclusion-set.png)
 
 An exclusion set does not come with members from the outset.
 The session builder will pick one from the **target** set,

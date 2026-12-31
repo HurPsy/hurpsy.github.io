@@ -21,5 +21,5 @@ The two sets under "Circles" show what else a stimulus set can be:
 
 - "target" is a [selection set](../selection-sets/index.md),
   which picks some of its members for your sessions.
-- "non-target" is an [exclusion set](../exclusion-sets/index.md),
+- "nonTarget" is an [exclusion set](../exclusion-sets/index.md),
   which stands for the members that were not picked.
