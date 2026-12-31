@@ -21,3 +21,4 @@ your participants respond to them as usual, but they are still learning the task
 The responses to fake trials are recorded like all the others,
 but the output app keeps them out of the statistics of your real trials.
 You can look at the statistics of fake trials separately.
+You can also [list them by themselves](../run-table-tab/index.md#you-choose-the-trials) in the run table.

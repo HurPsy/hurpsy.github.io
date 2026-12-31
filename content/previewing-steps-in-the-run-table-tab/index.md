@@ -18,3 +18,4 @@ You can also double-click a row of the table to open that trial in the panel.
 ![The open preview panel. The shapes in a step of the third trial are at the top, and the steps of that trial and the list of trials are below them.](open-preview.png)
 
 You go through the steps in the same way as when you [preview a run](../previewing-a-run/index.md).
+The panel can show your pictures once you have [imported the session package](../importing-a-session-package/index.md) of the run.

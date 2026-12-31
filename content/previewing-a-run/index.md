@@ -12,6 +12,7 @@ you can go through the run step by step in the right panel of the output app.
 
 - You select a trial from the list at the bottom, and a step from the row above it.
 - You can also use the arrow buttons to move through the run.
+- When you are looking at the results in a table, you can [open a trial from its row](../previewing-steps-in-the-run-table-tab/index.md).
 - Under the picture, you see the stimuli of the step, the accepted responses and the correct response.
 
 The preview shows what the session planned.

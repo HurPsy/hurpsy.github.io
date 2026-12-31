@@ -32,6 +32,7 @@ subject: apps
 - [You place the blocks side by side to compare them.](../arranging-blocks-in-the-run-table-tab/index.md)
 - [You can add the answers to your questionnaires to the table.](../run-table-tab/index.md)
 - [You link your experiment file, if you want to see the names of your locators.](../output-app-menus/index.md)
+- [You look back at the steps of a trial while you read its results in the table.](../previewing-steps-in-the-run-table-tab/index.md)
 - You go through a run step by step, to see [what the session planned](../previewing-a-run/index.md).
 - You can [replay a run](../replaying-a-run/index.md), which is redrawn from the session
   and the recorded times and responses.

@@ -17,6 +17,7 @@ You will see the [runs you have imported](../importing-runs/index.md) in the **R
   and **Replay** adds [what the participant did](../replaying-a-run/index.md).
 
 Selecting a run here only picks the one you look at.
+You can see its trials one by one in the [**Run table** tab](../run-table-tab/index.md), next to this tab.
 You choose the runs that go into [a file](../exporting-tables/index.md) or [a summary](../exporting-run-summaries/index.md) later, when you make it.
 
 At first, the preview may show only red outlines where the stimuli should be.
