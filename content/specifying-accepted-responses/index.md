@@ -8,7 +8,9 @@ weight: 70
 In the details of a [trial pattern](../adding-a-trial-pattern/index.md) in the design app,
 you will click on the button next to **Accepted responses** to specify the [responses](../responses/index.md)
 accepted by the trials based on that trial pattern.
-*No, we are not entertaining objections to our icon choice.*
+*Our response buttons used to have pencil icons.
+We felt forced to change them.
+Who responds by writing, nowadays?*
 
 ![The Accepted responses and Correct responses rows with faint, disabled buttons, and the tooltip which says to choose the accepted responses and to add responses on the response panel first.](response-buttons-disabled.png)
 
