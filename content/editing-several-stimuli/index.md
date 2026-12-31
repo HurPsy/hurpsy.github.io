@@ -32,4 +32,10 @@ you can tick a whole subfolder at once.
 
 ![The Stimuli list with four ticked subfolders of shapes, and the Edit several column with a factor for shapes of different sizes.](different-sizes.png)
 
+[HTML pages](../html-stimuli/index.md) can also share a font, a font size and a weight.
+What you enter goes to all the ticked pages, so your instructions look alike.
+If you make the letters larger, you can make the pages larger at the same time.
+
+![The Edit several column for five HTML pages, with their font, font size, weight, width and height.](html-pages.png)
+
 You click **Done** to keep your changes, or **Cancel** to bring back the old values.
