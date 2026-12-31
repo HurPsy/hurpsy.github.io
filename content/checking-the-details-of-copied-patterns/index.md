@@ -9,7 +9,7 @@ After you [modify a copied pattern](../modifying-copied-patterns/index.md) in th
 check the details panels, just in case,
 to ensure that the normally hidden properties are set right for the new pattern.
 
-![The open details of the trial pattern single-target-center and of its step pattern, with the tooltip of one of the correct responses.](copied-pattern-details.png)
+![The open details of the trial pattern single-target-center and of its step pattern, with the dropdown list of the correct responses.](copied-pattern-details.png)
 
 In this case, you have produced another single-target trial pattern,
 so the [correct response](../specifying-correct-responses/index.md) choices still apply.
