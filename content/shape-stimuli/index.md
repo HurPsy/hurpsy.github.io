@@ -9,7 +9,7 @@ weight: 35
 A **shape stimulus** shows a simple drawing, such as a letter or a triangle.
 In the design app, you can [import several shapes](../importing-shape-stimuli/index.md) at once.
 
-![The details of the shape stimulus T_lying_left, with its width and height, and the ticked lock between them.](shape-stimulus.png)
+![The Stimuli list with the shape stimulus T_lying_left selected, and its width and height in the details column on the right, with the ticked lock between them.](shape-stimulus.png)
 
 When you select a shape in the list,
 you can set its width and height [in millimeters](../sizes-in-millimeters/index.md).
