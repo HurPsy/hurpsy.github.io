@@ -8,10 +8,13 @@ weight: 95
 The **Run table** tab of the output app shows you what happened in your runs, trial by trial.
 You select [an experiment on the left](../importing-runs/index.md) to see its table.
 
-![The Run table tab, with one row for each trial of the picked run. The lists that choose the rows are above the table, the list of columns is beside it with its tooltip, and the preview of the run is on the right.](run-table.png)
+![The Run table tab, with one row for each trial of the picked run. The lists that choose the rows are above the table, and the list of columns is beside it. The preview panel is folded into a narrow strip on the right, with a tooltip that offers to show it.](folded-preview.png)
 
-*The tooltip was moved up in this picture on purpose, so that it doesn't cover the list of columns.
-In the app, it appears over the list when you point at its heading.*
+You can keep the preview panel folded like this, so that your table has more room.
+When you want to see what was shown in a trial, you click the strip on the right to open the panel.
+The **»** button at the top of the panel folds it again.
+
+![The open preview panel. The shapes in a step of the third trial are at the top, and the steps of that trial and the list of trials are below them.](open-preview.png)
 
 With the first two lists above the table, you decide what its rows are:
 
