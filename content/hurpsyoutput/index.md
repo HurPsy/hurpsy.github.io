@@ -29,7 +29,7 @@ subject: apps
 - [You see your trials or the clicks made in them in a table,
   and you choose, order and rename its columns.](../run-table-tab/index.md)
 - [You limit the table to the answered, the correct or the wrong trials.](../run-table-tab/index.md)
-- [You place the blocks side by side to compare them.](../run-table-tab/index.md)
+- [You place the blocks side by side to compare them.](../arranging-blocks-in-the-run-table-tab/index.md)
 - [You can add the answers to your questionnaires to the table.](../run-table-tab/index.md)
 - [You link your experiment file, if you want to see the names of your locators.](../output-app-menus/index.md)
 - You go through a run step by step, to see [what the session planned](../previewing-a-run/index.md).
