@@ -66,8 +66,9 @@ or keep **All trials** in it.
 When you include your [questionnaire trials](../adding-a-questionnaire-trial/index.md) in the table,
 you can also see the answers to them.
 You will find the answers in the **Questionnaire answers** column, once you tick it in the panel of columns.
+The run in this picture is from another experiment, which starts with three questions.
 
-![The first three rows of a run table. Each row is a questionnaire trial, and the participant's answer is in the Questionnaire Answers column.](questionnaire-answers.png)
+![The run table of another experiment, with the Instructions and questionnaires box and the Questionnaire answers column ticked. The first three rows are questionnaire trials with the participant's answers in the last column, and the instructions under them have no answers.](questionnaire-answers.png)
 
 ## You view the table and preview steps on it
 
