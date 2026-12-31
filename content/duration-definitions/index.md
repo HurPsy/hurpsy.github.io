@@ -27,10 +27,14 @@ and the run app rounds them to the nearest screen refresh.
 
 ## You choose the kind of duration
 
-You can define three kinds of durations:
+You can define two kinds of durations:
 
-- A step can [wait for a response](../waiting-for-a-response/index.md) without a time limit.
 - A [fixed duration](../fixed-durations/index.md) is the same for every step that uses it.
-- A [random duration](../random-durations/index.md) changes from step to step within a range.
+- A [random duration](../random-durations/index.md) varies within the range you specified,
+  so it will be different for each step that uses it.
+
+You could also define a duration that [waits for a response](../waiting-for-a-response/index.md),
+but that would be redundant:
+the design app makes a step without a duration wait until a response.
 
 You can choose the duration that new definitions start with in the [library settings](../library-settings/index.md).

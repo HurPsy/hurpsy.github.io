@@ -10,7 +10,7 @@ A [trial that ends the session](../special-ending-trials/index.md) is one of the
 because your participant only presses a key to leave.
 In the design app, you tick **Fake trial** in the details of such a [trial pattern](../adding-a-trial-pattern/index.md).
 
-![The trial pattern end-of-session, selected in the list of Block-1, with the Fake trial box ticked in its details.](fake-trial.png)
+![The trial pattern end-of-session, selected in the list of Block-1, with the Fake trial box ticked in its details and the tooltip of the box, which says that the trial is not counted in the statistics.](../special-ending-trials/end-of-session-trial.png)
 
 A fake trial pattern has a dashed icon and a slanted name, so you can easily tell it from the others.
 
@@ -20,4 +20,4 @@ your participants respond to them as usual, but they are still learning the task
 
 The responses to fake trials are recorded like all the others,
 but the output app keeps them out of the statistics of your real trials.
-You can look at the fake trials separately.
+You can look at the statistics of fake trials separately.
