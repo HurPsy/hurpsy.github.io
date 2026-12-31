@@ -18,6 +18,7 @@ You could place such a message as a [questionnaire trial](../adding-a-questionna
 but a regular (but fixed) trial pattern will do just as well.
 It must be the last one in the list.
 You just pick a duration definition that makes its step [wait for a response](../waiting-for-a-response/index.md).
+You can also mark it as a [fake trial](../fake-trials/index.md), so that it doesn't count in your response statistics.
 
 It won't be as good as treating your participants to cups of ice cream,
 but you will at least have officially released them
